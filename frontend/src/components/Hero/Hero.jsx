@@ -32,8 +32,8 @@ export default function Hero() {
             Every Sindh Board Class 11 and 12 past paper, sorted by stream and subject.
           </Reveal>
           <Reveal className="hero__actions" delay={460}>
-            <Link to="/papers" className="btn btn--dark">Browse papers <span aria-hidden="true">→</span></Link>
-            <a href="#streams" className="btn btn--glass">Pick your stream</a>
+            <Link to="/papers?class=11" className="btn btn--dark">Class 11 <span aria-hidden="true">→</span></Link>
+            <Link to="/papers?class=12" className="btn btn--glass">Class 12</Link>
           </Reveal>
         </div>
         <div className="hero__media">
