@@ -32,8 +32,18 @@ export default function Hero() {
             Every Sindh Board Class 11 and 12 past paper, sorted by stream and subject.
           </Reveal>
           <Reveal className="hero__actions" delay={460}>
-            <Link to="/papers?class=11" className="btn btn--dark">Class 11 <span aria-hidden="true">→</span></Link>
-            <Link to="/papers?class=12" className="btn btn--glass">Class 12</Link>
+            <div className="hero__class-actions">
+              <Link to="/papers?class=11" className="btn btn--dark">Class 11 <span aria-hidden="true">→</span></Link>
+              <Link to="/papers?class=12" className="btn btn--glass">Class 12</Link>
+            </div>
+            <a
+              className="btn btn--dark hero__whatsapp"
+              href="https://chat.whatsapp.com/EoGU0YdNfqp1HLDVvdeUxj"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Whatsapp <span aria-hidden="true">↗</span>
+            </a>
           </Reveal>
         </div>
         <div className="hero__media">
