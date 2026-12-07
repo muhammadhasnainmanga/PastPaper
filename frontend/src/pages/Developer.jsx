@@ -61,9 +61,19 @@ export default function Developer() {
           {DEV.about.map((p, i) => (
             <Reveal as="p" key={i} delay={120 + i * 100}>{p}</Reveal>
           ))}
-          <Reveal as="a" className="dintrobtn btn btn--dark" href={DEV.profiles[0].url} target="_blank" rel="noopener noreferrer">
-            <Reveal>LinkedIn <Arrow/></Reveal> 
-          </Reveal>
+          <div className="dintro__links">
+            <Reveal as="a" className="dintrobtn btn btn--dark" href={DEV.profiles[0].url} target="_blank" rel="noopener noreferrer">
+              <Reveal>LinkedIn <Arrow/></Reveal>
+            </Reveal>
+            <a
+              className="dintro__whatsapp"
+              href="https://chat.whatsapp.com/EoGU0YdNfqp1HLDVvdeUxj"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Whatsapp <Arrow />
+            </a>
+          </div>
         </div>
         <Reveal variant="fade" delay={200} className="dphoto-wrap"><Photo /></Reveal>
       </div>
