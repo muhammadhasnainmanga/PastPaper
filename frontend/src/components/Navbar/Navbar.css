@@ -109,6 +109,11 @@
     border-radius: 28px;
     animation: sheet-in 0.25s ease;
   }
+  .nav__sheet.glass {
+    background: #fff;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
   .nav__sheet .nav__link {
     padding: 14px 16px;
     font-size: 1.05rem;

@@ -71,7 +71,7 @@ export default function Developer() {
               target="_blank"
               rel="noreferrer"
             >
-              Whatsapp <Arrow />
+              Whatsapp Group <span className="dintro__whatsapp-arrow"><Arrow /></span>
             </a>
           </div>
         </div>

@@ -77,17 +77,19 @@ function buildGroups(items, groupBy, subjectOptions) {
   }));
 }
 
-function Skeleton() {
+function PaperLoader() {
   return (
-    <>
-      {[0, 1].map((i) => (
-        <div key={i} className="pgroup pgroup--skel" style={{ "--i": i }}>
-          <div className="skel skel--title" />
-          <div className="skel skel--row" />
-          <div className="skel skel--row" />
-        </div>
-      ))}
-    </>
+    <div className="paper-loader" role="status" aria-live="polite">
+      <span className="paper-loader__icon" aria-hidden="true">
+        <svg viewBox="0 0 48 40" fill="none">
+          <path d="M24 10.5C19.4 6.9 12.9 6.5 5 8.5v24c7.9-2 14.4-1.6 19 2V10.5Z" />
+          <path d="M24 10.5c4.6-3.6 11.1-4 19-2v24c-7.9-2-14.4-1.6-19 2V10.5Z" />
+          <path d="M24 11v23" />
+        </svg>
+      </span>
+      <span>Finding your papers</span>
+      <span className="paper-loader__dots" aria-hidden="true"><i /><i /><i /></span>
+    </div>
   );
 }
 
@@ -283,7 +285,7 @@ export default function PaperResults() {
       <div
         className={`rgroups${state.status === "refreshing" ? " is-refreshing" : ""}`}
       >
-        {state.status === "loading" && <Skeleton />}
+        {state.status === "loading" && <PaperLoader />}
 
         {state.status === "error" && (
           <div className="rmessage glass">
