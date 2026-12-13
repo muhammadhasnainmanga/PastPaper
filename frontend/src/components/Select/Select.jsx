@@ -16,7 +16,7 @@ function Check() {
 // true on phones: menus open as a bottom sheet instead of a dropdown
 const SHEET_QUERY = '(max-width: 640px)';
 function useIsSheet() {
-  const [isSheet, setIsSheet] = useState(() => window.matchMedia(SHEET_QUERY).matches);
+  const [isSheet, setIsSheet] = useState(() => typeof window !== 'undefined' && window.matchMedia(SHEET_QUERY).matches);
   useEffect(() => {
     const mq = window.matchMedia(SHEET_QUERY);
     const on = () => setIsSheet(mq.matches);

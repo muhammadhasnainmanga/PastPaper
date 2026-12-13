@@ -12,14 +12,14 @@ export default function Hero() {
             <Reveal as="span" variant="line" delay={120}>One Place.</Reveal>
           </h1>
           <Reveal as="p" className="hero__sub" delay={320}>
-            Every Sindh Board Class 11 and 12 past paper, sorted by stream and subject.
+            Karachi Board (BIEK) past papers for Class 11 and 12, sorted by stream and subject.
           </Reveal>
           <Reveal className="hero__actions" delay={460}>
             <div className="hero__class-actions">
               <div className="hero__class-entry">
-                <Link to="/papers?class=11" className="btn btn--dark">Class 11 <span aria-hidden="true">→</span></Link>
+                <Link to="/papers/class-11" className="btn btn--dark">Class 11 <span aria-hidden="true">→</span></Link>
               </div>
-              <Link to="/papers?class=12" className="btn btn--glass">Class 12</Link>
+              <Link to="/papers/class-12" className="btn btn--glass">Class 12</Link>
             </div>
             <a
               className="hero__whatsapp"

@@ -19,9 +19,9 @@ const LETTERS = "ABCDEF";
 
 export default function QuizPlay() {
   useSeo({
-    title: "Past papers | PastPaper",
-    description: "Past papers for your selection.",
-    path: "/papers",
+    title: "MCQ practice session | PastPaper",
+    description: "Practise Karachi Board intermediate MCQs in friendly or exam mode.",
+    path: "/quiz/play",
     noindex: true,
   });
 

@@ -1,0 +1,2672 @@
+{
+  "subjects": [
+    {
+      "classLevel": 11,
+      "slug": "botany",
+      "name": "Botany",
+      "stream": "pre-medical",
+      "papers": [
+        {
+          "year": 2025,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "4c728b69-5f0e-4599-931f-453dc13333e5",
+              "size": 76411,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/4c728b69-5f0e-4599-931f-453dc13333e5/file"
+            },
+            "objective": {
+              "id": "ad58f9b0-4180-401b-9e95-58f2f6a17b1b",
+              "size": 78630,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/ad58f9b0-4180-401b-9e95-58f2f6a17b1b/file"
+            },
+            "full": {
+              "id": "a2854c8f-603c-41eb-974c-88deab8195b1",
+              "size": 81609,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/a2854c8f-603c-41eb-974c-88deab8195b1/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "012a184b-89f5-40c3-9c2d-da0541768e22",
+              "size": 76412,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/012a184b-89f5-40c3-9c2d-da0541768e22/file"
+            },
+            "objective": {
+              "id": "34e88229-29f1-4d05-850a-23d30deb65f6",
+              "size": 78379,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/34e88229-29f1-4d05-850a-23d30deb65f6/file"
+            },
+            "full": {
+              "id": "96122c12-dd45-4df7-b1ac-1bae389ff2b2",
+              "size": 81362,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/96122c12-dd45-4df7-b1ac-1bae389ff2b2/file"
+            }
+          }
+        },
+        {
+          "year": 2023,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "8e28f00b-285c-4718-b3b9-cdd5a1693751",
+              "size": 76824,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/8e28f00b-285c-4718-b3b9-cdd5a1693751/file"
+            },
+            "objective": {
+              "id": "aeb2f0ed-8bc2-44be-bbe6-119311c1081d",
+              "size": 78422,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/aeb2f0ed-8bc2-44be-bbe6-119311c1081d/file"
+            },
+            "full": {
+              "id": "fee5678f-3695-4a48-a032-710086058114",
+              "size": 81815,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/fee5678f-3695-4a48-a032-710086058114/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "269da9ec-edca-447f-89b8-37e87b59bf09",
+              "size": 76526,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/269da9ec-edca-447f-89b8-37e87b59bf09/file"
+            },
+            "objective": {
+              "id": "a4ddb3cd-7b70-4d38-8a7d-f1faaee8064d",
+              "size": 78446,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/a4ddb3cd-7b70-4d38-8a7d-f1faaee8064d/file"
+            },
+            "full": {
+              "id": "46c0f010-05f9-46c2-a327-346c688ec470",
+              "size": 81556,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/46c0f010-05f9-46c2-a327-346c688ec470/file"
+            }
+          }
+        },
+        {
+          "year": 2021,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "67bd548d-d345-4a56-a461-71f35ce5138d",
+              "size": 76413,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/67bd548d-d345-4a56-a461-71f35ce5138d/file"
+            },
+            "objective": {
+              "id": "01315017-9a52-4b1e-8322-ff47bb1b2970",
+              "size": 79056,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/01315017-9a52-4b1e-8322-ff47bb1b2970/file"
+            },
+            "full": {
+              "id": "19d63251-aa47-4ad3-baf5-2f66c055f4d0",
+              "size": 110124,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/19d63251-aa47-4ad3-baf5-2f66c055f4d0/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 11,
+      "slug": "chemistry",
+      "name": "Chemistry",
+      "stream": "pre-medical",
+      "papers": [
+        {
+          "year": 2025,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "f84c1450-26a1-4d1e-acbb-daac9d420e96",
+              "size": 128134,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f84c1450-26a1-4d1e-acbb-daac9d420e96/file"
+            },
+            "objective": {
+              "id": "2538d87d-e497-463b-a471-c907c2656087",
+              "size": 79742,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/2538d87d-e497-463b-a471-c907c2656087/file"
+            },
+            "full": {
+              "id": "5a1f475b-1b75-4742-9614-b3e875383818",
+              "size": 206355,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/5a1f475b-1b75-4742-9614-b3e875383818/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "e25cd6ee-8aa0-45f6-bb9d-104c8a7936aa",
+              "size": 98892,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e25cd6ee-8aa0-45f6-bb9d-104c8a7936aa/file"
+            },
+            "objective": {
+              "id": "0573d4af-02c9-43b6-9a5e-12a39651443e",
+              "size": 80443,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/0573d4af-02c9-43b6-9a5e-12a39651443e/file"
+            },
+            "full": {
+              "id": "baa6208d-bc18-4d1e-b65b-b5843149f5e0",
+              "size": 177858,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/baa6208d-bc18-4d1e-b65b-b5843149f5e0/file"
+            }
+          }
+        },
+        {
+          "year": 2023,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "a019f486-d4fc-43ac-bc41-ea2e637894c1",
+              "size": 108468,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/a019f486-d4fc-43ac-bc41-ea2e637894c1/file"
+            },
+            "objective": {
+              "id": "2a0a6a4b-0657-4cac-b053-a4e09c419235",
+              "size": 98577,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/2a0a6a4b-0657-4cac-b053-a4e09c419235/file"
+            },
+            "full": {
+              "id": "38ce2c37-ba83-4c47-92d2-c69221cacad0",
+              "size": 205527,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/38ce2c37-ba83-4c47-92d2-c69221cacad0/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "6625ed58-3d54-48af-980f-e595edc5aa7c",
+              "size": 127005,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/6625ed58-3d54-48af-980f-e595edc5aa7c/file"
+            },
+            "objective": {
+              "id": "c9c05943-16bf-4b77-8587-bed909868d9d",
+              "size": 102395,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c9c05943-16bf-4b77-8587-bed909868d9d/file"
+            },
+            "full": {
+              "id": "6dcc33a0-4c38-4dba-bae6-f9233d07608a",
+              "size": 227833,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/6dcc33a0-4c38-4dba-bae6-f9233d07608a/file"
+            }
+          }
+        },
+        {
+          "year": 2021,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "2f7cfa4a-01c0-4804-9beb-7ec7802c996a",
+              "size": 127069,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/2f7cfa4a-01c0-4804-9beb-7ec7802c996a/file"
+            },
+            "objective": {
+              "id": "ebc1a9f0-9af4-4700-9c24-a0789888112c",
+              "size": 105003,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/ebc1a9f0-9af4-4700-9c24-a0789888112c/file"
+            },
+            "full": {
+              "id": "7787d561-4252-40af-bcfc-2956893dc69b",
+              "size": 230501,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/7787d561-4252-40af-bcfc-2956893dc69b/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 11,
+      "slug": "computer-science",
+      "name": "Computer Science",
+      "stream": "computer-science",
+      "papers": [
+        {
+          "year": 2025,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "7a01f3a3-3ea6-4cdc-bfb9-1b0f49494b1c",
+              "size": 77021,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/7a01f3a3-3ea6-4cdc-bfb9-1b0f49494b1c/file"
+            },
+            "objective": {
+              "id": "41cbddbb-4be0-4506-8e13-b496d12257c0",
+              "size": 108014,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/41cbddbb-4be0-4506-8e13-b496d12257c0/file"
+            },
+            "full": {
+              "id": "0ea98894-73b2-4e65-a7f9-c5c74aa01ad6",
+              "size": 111415,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/0ea98894-73b2-4e65-a7f9-c5c74aa01ad6/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "df257047-f78a-4a3c-b2f4-0fdc649acae9",
+              "size": 76726,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/df257047-f78a-4a3c-b2f4-0fdc649acae9/file"
+            },
+            "objective": {
+              "id": "38a61695-6519-4e56-b223-cc67ef4e57d2",
+              "size": 106829,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/38a61695-6519-4e56-b223-cc67ef4e57d2/file"
+            },
+            "full": {
+              "id": "5bacb6fe-8217-4ecf-9fd4-403cfcabfa12",
+              "size": 109929,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/5bacb6fe-8217-4ecf-9fd4-403cfcabfa12/file"
+            }
+          }
+        },
+        {
+          "year": 2023,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "1a200fda-d86b-4908-8822-b33d63d7339b",
+              "size": 76717,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/1a200fda-d86b-4908-8822-b33d63d7339b/file"
+            },
+            "objective": {
+              "id": "f1e71c4b-aa19-4f3b-aae2-4f0c33165bf5",
+              "size": 78718,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f1e71c4b-aa19-4f3b-aae2-4f0c33165bf5/file"
+            },
+            "full": {
+              "id": "ae39dbef-ea3b-4d76-86f5-0cf23272f92f",
+              "size": 81810,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/ae39dbef-ea3b-4d76-86f5-0cf23272f92f/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "16405afe-3eb9-4e67-a0f8-77b3a6353702",
+              "size": 76665,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/16405afe-3eb9-4e67-a0f8-77b3a6353702/file"
+            },
+            "objective": {
+              "id": "4c2c27d2-37a5-4f09-aeaf-28d6059ece97",
+              "size": 109812,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/4c2c27d2-37a5-4f09-aeaf-28d6059ece97/file"
+            },
+            "full": {
+              "id": "9e51d0a5-3950-4e44-a8ba-226507d766da",
+              "size": 112858,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/9e51d0a5-3950-4e44-a8ba-226507d766da/file"
+            }
+          }
+        },
+        {
+          "year": 2021,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "57a9a39b-1097-4402-9da9-ed14988af04c",
+              "size": 76398,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/57a9a39b-1097-4402-9da9-ed14988af04c/file"
+            },
+            "objective": {
+              "id": "d13cac7e-f880-4337-a1f4-5015f32c6380",
+              "size": 83369,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/d13cac7e-f880-4337-a1f4-5015f32c6380/file"
+            },
+            "full": {
+              "id": "6fdc7506-0ccf-4f39-b7f5-48a0b3897545",
+              "size": 86161,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/6fdc7506-0ccf-4f39-b7f5-48a0b3897545/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 11,
+      "slug": "english",
+      "name": "English",
+      "stream": "pre-medical",
+      "papers": [
+        {
+          "year": 2025,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "c473558f-e7ca-4ddf-997e-69e8c5174739",
+              "size": 107526,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c473558f-e7ca-4ddf-997e-69e8c5174739/file"
+            },
+            "objective": {
+              "id": "8f2f5bdf-dab9-45af-9878-804766b4d9a4",
+              "size": 106534,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/8f2f5bdf-dab9-45af-9878-804766b4d9a4/file"
+            },
+            "full": {
+              "id": "02949247-befc-4e9b-b102-a2725cdd237e",
+              "size": 212533,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/02949247-befc-4e9b-b102-a2725cdd237e/file"
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "1a35e0f7-ad7a-46f8-b2d8-2259422ed9ee",
+              "size": 106792,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/1a35e0f7-ad7a-46f8-b2d8-2259422ed9ee/file"
+            },
+            "objective": {
+              "id": "9d54c513-e2e3-4a59-ac32-5ece500d3c11",
+              "size": 106801,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/9d54c513-e2e3-4a59-ac32-5ece500d3c11/file"
+            },
+            "full": {
+              "id": "50371666-d2dd-429b-ae2f-3d9622f3aa72",
+              "size": 212066,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/50371666-d2dd-429b-ae2f-3d9622f3aa72/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "61920224-8066-43e8-85ae-a62575fb7d84",
+              "size": 107155,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/61920224-8066-43e8-85ae-a62575fb7d84/file"
+            },
+            "objective": {
+              "id": "755354ac-4348-4936-9b58-7f756bc2f3a8",
+              "size": 106656,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/755354ac-4348-4936-9b58-7f756bc2f3a8/file"
+            },
+            "full": {
+              "id": "627060e0-6da0-452d-a613-ae43211daa3b",
+              "size": 212284,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/627060e0-6da0-452d-a613-ae43211daa3b/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "e40f2db3-23a4-4855-a5c2-5c2936d11476",
+              "size": 106730,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e40f2db3-23a4-4855-a5c2-5c2936d11476/file"
+            },
+            "objective": {
+              "id": "48c4fab1-d955-49ee-b31d-14cb11400bbd",
+              "size": 106751,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/48c4fab1-d955-49ee-b31d-14cb11400bbd/file"
+            },
+            "full": {
+              "id": "c5a34a4b-d56b-4cab-9e10-36510f0edfcb",
+              "size": 211954,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c5a34a4b-d56b-4cab-9e10-36510f0edfcb/file"
+            }
+          }
+        },
+        {
+          "year": 2023,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "d50dc515-bc5a-4900-9438-fa815d3b4afc",
+              "size": 106719,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/d50dc515-bc5a-4900-9438-fa815d3b4afc/file"
+            },
+            "objective": {
+              "id": "d134acb9-5e81-4517-82be-685f9eea59e1",
+              "size": 106913,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/d134acb9-5e81-4517-82be-685f9eea59e1/file"
+            },
+            "full": {
+              "id": "c373c1e7-c4de-41c1-8320-ee3d070a5afe",
+              "size": 212105,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c373c1e7-c4de-41c1-8320-ee3d070a5afe/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "388f2ac5-2c4b-45eb-8f18-81742c70d15b",
+              "size": 111331,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/388f2ac5-2c4b-45eb-8f18-81742c70d15b/file"
+            },
+            "objective": {
+              "id": "8b8b70ba-314e-407f-ae2c-bf5815d27c21",
+              "size": 82324,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/8b8b70ba-314e-407f-ae2c-bf5815d27c21/file"
+            },
+            "full": {
+              "id": "f2b90a19-c7f9-480c-a76e-54cf385c7366",
+              "size": 192161,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f2b90a19-c7f9-480c-a76e-54cf385c7366/file"
+            }
+          }
+        },
+        {
+          "year": 2021,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "f4566d89-540f-4858-a4a8-55d4828cf1ad",
+              "size": 110920,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f4566d89-540f-4858-a4a8-55d4828cf1ad/file"
+            },
+            "objective": {
+              "id": "a54525ef-0075-4f14-9dd6-cfc8357298a8",
+              "size": 112314,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/a54525ef-0075-4f14-9dd6-cfc8357298a8/file"
+            },
+            "full": {
+              "id": "e67b56fc-a2fc-4f4e-ab7b-c3070fd539ed",
+              "size": 221695,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e67b56fc-a2fc-4f4e-ab7b-c3070fd539ed/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 11,
+      "slug": "islamiyat",
+      "name": "Islamiyat",
+      "stream": "pre-medical",
+      "papers": [
+        {
+          "year": 2025,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "3e7f7816-7a2a-4fb9-8be0-ab3839d1266b",
+              "size": 781026,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/3e7f7816-7a2a-4fb9-8be0-ab3839d1266b/file"
+            },
+            "objective": {
+              "id": "9c8a3a37-3d75-4815-abff-1870cbc56400",
+              "size": 545812,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/9c8a3a37-3d75-4815-abff-1870cbc56400/file"
+            },
+            "full": {
+              "id": "2c7e644f-c9ed-4588-a792-8cfe7d497ced",
+              "size": 1325244,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/2c7e644f-c9ed-4588-a792-8cfe7d497ced/file"
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "f7e85186-210b-4422-9c72-f74f22ddf8ec",
+              "size": 776521,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f7e85186-210b-4422-9c72-f74f22ddf8ec/file"
+            },
+            "objective": {
+              "id": "d68f4814-0778-4851-8b74-777b30643103",
+              "size": 531726,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/d68f4814-0778-4851-8b74-777b30643103/file"
+            },
+            "full": {
+              "id": "82702c0a-7e4b-435a-9e76-7449f8ffbb4b",
+              "size": 1300678,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/82702c0a-7e4b-435a-9e76-7449f8ffbb4b/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "468bc73e-1d69-444b-923d-0800ae003ad9",
+              "size": 746412,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/468bc73e-1d69-444b-923d-0800ae003ad9/file"
+            },
+            "objective": {
+              "id": "b9a1a0cc-0f21-4941-b6b4-d891a09362e3",
+              "size": 553839,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/b9a1a0cc-0f21-4941-b6b4-d891a09362e3/file"
+            },
+            "full": {
+              "id": "8b233222-235c-49d5-9a33-0b36a2a46a92",
+              "size": 1283104,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/8b233222-235c-49d5-9a33-0b36a2a46a92/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "a7fa6e91-a44d-4d9c-9972-5eaada9b23bc",
+              "size": 675380,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/a7fa6e91-a44d-4d9c-9972-5eaada9b23bc/file"
+            },
+            "objective": {
+              "id": "c5769375-1baa-4159-9283-ff7cd365aaa0",
+              "size": 546367,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c5769375-1baa-4159-9283-ff7cd365aaa0/file"
+            },
+            "full": {
+              "id": "3fea72f0-1c0a-474a-8d0e-189fec151dc6",
+              "size": 1214914,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/3fea72f0-1c0a-474a-8d0e-189fec151dc6/file"
+            }
+          }
+        },
+        {
+          "year": 2023,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "c1eed1fd-f6a8-4b33-bbd8-532e79acdbfb",
+              "size": 455424,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c1eed1fd-f6a8-4b33-bbd8-532e79acdbfb/file"
+            },
+            "objective": {
+              "id": "6e5464ef-7470-48ff-9b4c-f7f9ca85c7bb",
+              "size": 911354,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/6e5464ef-7470-48ff-9b4c-f7f9ca85c7bb/file"
+            },
+            "full": {
+              "id": "d5d0435d-63e0-4376-905c-c6f3bc7bbbe9",
+              "size": 1366578,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/d5d0435d-63e0-4376-905c-c6f3bc7bbbe9/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "fd078cab-032f-4161-bfb4-f42a62b564ea",
+              "size": 567353,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/fd078cab-032f-4161-bfb4-f42a62b564ea/file"
+            },
+            "objective": {
+              "id": "f70a55a5-f51e-4779-94d9-29fb7839aa61",
+              "size": 1115361,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f70a55a5-f51e-4779-94d9-29fb7839aa61/file"
+            },
+            "full": {
+              "id": "3459e564-49e2-490b-b489-e8e31b528cb0",
+              "size": 1674051,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/3459e564-49e2-490b-b489-e8e31b528cb0/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 11,
+      "slug": "maths",
+      "name": "Maths",
+      "stream": "computer-science",
+      "papers": [
+        {
+          "year": 2025,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "501c0b82-774a-4d13-8fa0-139f29144a96",
+              "size": 121889,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/501c0b82-774a-4d13-8fa0-139f29144a96/file"
+            },
+            "objective": {
+              "id": "21036d13-0a56-4f72-a03f-52d294cd1256",
+              "size": 192212,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/21036d13-0a56-4f72-a03f-52d294cd1256/file"
+            },
+            "full": {
+              "id": "c8bf4b43-a73a-433f-8b8c-708ab8383ba7",
+              "size": 219213,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c8bf4b43-a73a-433f-8b8c-708ab8383ba7/file"
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "e1ceb826-a77d-42f6-bc20-36638c02b878",
+              "size": 132622,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e1ceb826-a77d-42f6-bc20-36638c02b878/file"
+            },
+            "objective": {
+              "id": "8f9ef382-3467-4a06-a8ca-fbcc61bed1af",
+              "size": 193755,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/8f9ef382-3467-4a06-a8ca-fbcc61bed1af/file"
+            },
+            "full": {
+              "id": "61ca380d-3960-49ee-a378-37bb4cc8af7f",
+              "size": 233411,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/61ca380d-3960-49ee-a378-37bb4cc8af7f/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "788f4266-f8c8-40e5-88f3-e413603ae56b",
+              "size": 139174,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/788f4266-f8c8-40e5-88f3-e413603ae56b/file"
+            },
+            "objective": {
+              "id": "04e15d51-ee79-48a5-aeff-544e6d7cb544",
+              "size": 180387,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/04e15d51-ee79-48a5-aeff-544e6d7cb544/file"
+            },
+            "full": {
+              "id": "519599e9-3ca6-404b-bcc7-e14ab2a1b4d1",
+              "size": 226607,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/519599e9-3ca6-404b-bcc7-e14ab2a1b4d1/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "1ab62851-f118-477e-99ed-36b583316fa4",
+              "size": 150585,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/1ab62851-f118-477e-99ed-36b583316fa4/file"
+            },
+            "objective": {
+              "id": "c737da47-202c-4d14-b608-eae2d96c5d5c",
+              "size": 182638,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c737da47-202c-4d14-b608-eae2d96c5d5c/file"
+            },
+            "full": {
+              "id": "559b9a11-6950-4b27-8da8-37402c0e6d3d",
+              "size": 209909,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/559b9a11-6950-4b27-8da8-37402c0e6d3d/file"
+            }
+          }
+        },
+        {
+          "year": 2023,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "b21661d0-b54b-43d2-9b76-46c71eecb8a7",
+              "size": 145355,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/b21661d0-b54b-43d2-9b76-46c71eecb8a7/file"
+            },
+            "objective": {
+              "id": "64d20a64-054f-4568-8a29-e645cb1b13d3",
+              "size": 178562,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/64d20a64-054f-4568-8a29-e645cb1b13d3/file"
+            },
+            "full": {
+              "id": "eb6d89ee-3d57-4be1-b155-5d8b7909beae",
+              "size": 201939,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/eb6d89ee-3d57-4be1-b155-5d8b7909beae/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "60ace827-67a7-420f-b9cf-7ed0acebe5d5",
+              "size": 157180,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/60ace827-67a7-420f-b9cf-7ed0acebe5d5/file"
+            },
+            "objective": {
+              "id": "3aeb8742-1001-452a-a8a6-c58c77d59c79",
+              "size": 191218,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/3aeb8742-1001-452a-a8a6-c58c77d59c79/file"
+            },
+            "full": {
+              "id": "2f182bbd-092a-4362-b515-63ab28e83619",
+              "size": 227093,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/2f182bbd-092a-4362-b515-63ab28e83619/file"
+            }
+          }
+        },
+        {
+          "year": 2021,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "4d05c5bc-8444-4479-949f-adb196705eb9",
+              "size": 137090,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/4d05c5bc-8444-4479-949f-adb196705eb9/file"
+            },
+            "objective": {
+              "id": "2289596f-e388-4534-9b54-031defec87f7",
+              "size": 213303,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/2289596f-e388-4534-9b54-031defec87f7/file"
+            },
+            "full": {
+              "id": "81a88892-446f-447c-9cfd-4fa25886307e",
+              "size": 246723,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/81a88892-446f-447c-9cfd-4fa25886307e/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 11,
+      "slug": "physics",
+      "name": "Physics",
+      "stream": "pre-medical",
+      "papers": [
+        {
+          "year": 2025,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "986bf388-6426-4c7c-9806-874e3ab91961",
+              "size": 107609,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/986bf388-6426-4c7c-9806-874e3ab91961/file"
+            },
+            "objective": {
+              "id": "adcf61e0-2425-4898-ae0f-36bc79571f25",
+              "size": 80103,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/adcf61e0-2425-4898-ae0f-36bc79571f25/file"
+            },
+            "full": {
+              "id": "9080caab-5837-4579-84f8-7e2566b05dde",
+              "size": 112988,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/9080caab-5837-4579-84f8-7e2566b05dde/file"
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "316f1c4f-7c40-470b-a649-922f5a2cc7b4",
+              "size": 106622,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/316f1c4f-7c40-470b-a649-922f5a2cc7b4/file"
+            },
+            "objective": {
+              "id": "0dccbf26-9ea1-4591-8ba5-d31bb0784dc9",
+              "size": 80228,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/0dccbf26-9ea1-4591-8ba5-d31bb0784dc9/file"
+            },
+            "full": {
+              "id": "f8c0646a-90ae-4cc0-b3d9-aa8e03bbf273",
+              "size": 112554,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f8c0646a-90ae-4cc0-b3d9-aa8e03bbf273/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "39a5e580-df47-4568-b7e5-8d305102bfaf",
+              "size": 107058,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/39a5e580-df47-4568-b7e5-8d305102bfaf/file"
+            },
+            "objective": {
+              "id": "6548b347-4b17-43b7-92b0-9de549fff8f8",
+              "size": 80096,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/6548b347-4b17-43b7-92b0-9de549fff8f8/file"
+            },
+            "full": {
+              "id": "a6e2e7f6-a742-4606-abc5-3733369226f0",
+              "size": 112629,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/a6e2e7f6-a742-4606-abc5-3733369226f0/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "3f335d76-80e0-4b3f-aac6-c3a59a57d037",
+              "size": 107761,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/3f335d76-80e0-4b3f-aac6-c3a59a57d037/file"
+            },
+            "objective": {
+              "id": "5d01dff1-cebe-496f-901d-feeb26f85901",
+              "size": 79858,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/5d01dff1-cebe-496f-901d-feeb26f85901/file"
+            },
+            "full": {
+              "id": "e473ff2c-525a-440f-9724-75c7d4a81510",
+              "size": 113547,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e473ff2c-525a-440f-9724-75c7d4a81510/file"
+            }
+          }
+        },
+        {
+          "year": 2023,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "ddacdbfa-8a42-4c5f-a167-7704634f2152",
+              "size": 105607,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/ddacdbfa-8a42-4c5f-a167-7704634f2152/file"
+            },
+            "objective": {
+              "id": "cfcfcd89-81ec-425a-bc22-926f56cdbbbd",
+              "size": 108509,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/cfcfcd89-81ec-425a-bc22-926f56cdbbbd/file"
+            },
+            "full": {
+              "id": "5b6fbb95-e006-4b3f-a8f1-4722130057ca",
+              "size": 111605,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/5b6fbb95-e006-4b3f-a8f1-4722130057ca/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "425cd121-5fc8-44f1-b382-1280ae68ee3a",
+              "size": 106389,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/425cd121-5fc8-44f1-b382-1280ae68ee3a/file"
+            },
+            "objective": {
+              "id": "2ea7f652-6063-4cda-84a0-3d783a4f8664",
+              "size": 82382,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/2ea7f652-6063-4cda-84a0-3d783a4f8664/file"
+            },
+            "full": {
+              "id": "700b90f7-fa03-4fe7-850c-2ce6e5bdf253",
+              "size": 113995,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/700b90f7-fa03-4fe7-850c-2ce6e5bdf253/file"
+            }
+          }
+        },
+        {
+          "year": 2021,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "e6642b93-377c-44d7-9de4-be4b48da0762",
+              "size": 104653,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e6642b93-377c-44d7-9de4-be4b48da0762/file"
+            },
+            "objective": {
+              "id": "51e30571-69e7-4620-836d-4b64d39393fc",
+              "size": 86265,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/51e30571-69e7-4620-836d-4b64d39393fc/file"
+            },
+            "full": {
+              "id": "c03a84aa-f63e-4a60-b629-2e796d5b0d34",
+              "size": 117015,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c03a84aa-f63e-4a60-b629-2e796d5b0d34/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 11,
+      "slug": "urdu",
+      "name": "Urdu",
+      "stream": "pre-medical",
+      "papers": [
+        {
+          "year": 2025,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "8e22edfc-5f91-4468-8fca-ef2d979cdde3",
+              "size": 706723,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/8e22edfc-5f91-4468-8fca-ef2d979cdde3/file"
+            },
+            "objective": {
+              "id": "eded3623-8f5e-426d-9370-1b196ce58b52",
+              "size": 691702,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/eded3623-8f5e-426d-9370-1b196ce58b52/file"
+            },
+            "full": {
+              "id": "d4dd63d8-4328-46b2-8ded-37934d72404d",
+              "size": 1361055,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/d4dd63d8-4328-46b2-8ded-37934d72404d/file"
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "85192033-f623-4d50-abe9-e48d0c46811f",
+              "size": 657395,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/85192033-f623-4d50-abe9-e48d0c46811f/file"
+            },
+            "objective": {
+              "id": "089de603-1f0e-4a8f-8b4e-cd3ee32b09e0",
+              "size": 732550,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/089de603-1f0e-4a8f-8b4e-cd3ee32b09e0/file"
+            },
+            "full": {
+              "id": "414f2207-c00e-42dd-aa86-6f7ef30ab98c",
+              "size": 1360190,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/414f2207-c00e-42dd-aa86-6f7ef30ab98c/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "ccec7ed9-bc49-4905-b810-ff19a1467a70",
+              "size": 697391,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/ccec7ed9-bc49-4905-b810-ff19a1467a70/file"
+            },
+            "objective": {
+              "id": "aec5632f-06ad-47a7-a015-e9b5251c55db",
+              "size": 759797,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/aec5632f-06ad-47a7-a015-e9b5251c55db/file"
+            },
+            "full": {
+              "id": "39d6eff4-59b3-4618-b3eb-e374c237662d",
+              "size": 1419820,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/39d6eff4-59b3-4618-b3eb-e374c237662d/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "3db92587-02d4-42fb-a11a-3c76d7fb1b47",
+              "size": 695837,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/3db92587-02d4-42fb-a11a-3c76d7fb1b47/file"
+            },
+            "objective": {
+              "id": "60df6910-f258-46fb-9a05-f4471c3550fa",
+              "size": 682375,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/60df6910-f258-46fb-9a05-f4471c3550fa/file"
+            },
+            "full": {
+              "id": "30ae4eb4-9b11-4ec9-9c1f-ea9d776239c8",
+              "size": 1348477,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/30ae4eb4-9b11-4ec9-9c1f-ea9d776239c8/file"
+            }
+          }
+        },
+        {
+          "year": 2023,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "ad106f5e-338c-4027-85b2-79ff754a15f9",
+              "size": 659377,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/ad106f5e-338c-4027-85b2-79ff754a15f9/file"
+            },
+            "objective": {
+              "id": "69b15869-3bb3-4279-8ac1-d854235ae81f",
+              "size": 273228,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/69b15869-3bb3-4279-8ac1-d854235ae81f/file"
+            },
+            "full": {
+              "id": "aea412cc-b4d8-4421-a6b2-e72f2c855ace",
+              "size": 902883,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/aea412cc-b4d8-4421-a6b2-e72f2c855ace/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "5db508a4-0ce6-487e-975b-6200ac6334b8",
+              "size": 710585,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/5db508a4-0ce6-487e-975b-6200ac6334b8/file"
+            },
+            "objective": {
+              "id": "69635fde-5ea6-4f46-98f1-0d2f8d3dc5ab",
+              "size": 1292715,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/69635fde-5ea6-4f46-98f1-0d2f8d3dc5ab/file"
+            },
+            "full": {
+              "id": "43f3309a-aed9-4de2-8599-94852613552f",
+              "size": 1974149,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/43f3309a-aed9-4de2-8599-94852613552f/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 11,
+      "slug": "zoology",
+      "name": "Zoology",
+      "stream": "pre-medical",
+      "papers": [
+        {
+          "year": 2025,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "cb679ed7-a2d1-4a72-a09c-39e8c8e9da06",
+              "size": 76777,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/cb679ed7-a2d1-4a72-a09c-39e8c8e9da06/file"
+            },
+            "objective": {
+              "id": "5b3ba73f-fce1-49d1-b18f-3f638f42e9b0",
+              "size": 77308,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/5b3ba73f-fce1-49d1-b18f-3f638f42e9b0/file"
+            },
+            "full": {
+              "id": "38f1b83b-b100-4c5a-827c-f4cb5d3150b7",
+              "size": 80646,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/38f1b83b-b100-4c5a-827c-f4cb5d3150b7/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "82e7254a-1229-43d2-8973-9191e805c0c0",
+              "size": 76617,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/82e7254a-1229-43d2-8973-9191e805c0c0/file"
+            },
+            "objective": {
+              "id": "6865e506-8c76-4552-ad0b-7adc6a21bc86",
+              "size": 77807,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/6865e506-8c76-4552-ad0b-7adc6a21bc86/file"
+            },
+            "full": {
+              "id": "279f8be3-5140-47f3-bd1e-8bd6897efe81",
+              "size": 80986,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/279f8be3-5140-47f3-bd1e-8bd6897efe81/file"
+            }
+          }
+        },
+        {
+          "year": 2023,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "624b84d7-db45-4af2-bed0-0ed170d7ab92",
+              "size": 76384,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/624b84d7-db45-4af2-bed0-0ed170d7ab92/file"
+            },
+            "objective": {
+              "id": "58d9c2a2-b37a-4612-a8e4-c30de4aa3b7c",
+              "size": 78266,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/58d9c2a2-b37a-4612-a8e4-c30de4aa3b7c/file"
+            },
+            "full": {
+              "id": "282023d4-f360-4d30-8aeb-3831aaeeb293",
+              "size": 81236,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/282023d4-f360-4d30-8aeb-3831aaeeb293/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "9a9ee267-da09-4cc1-b0bc-f4250a99ff02",
+              "size": 76323,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/9a9ee267-da09-4cc1-b0bc-f4250a99ff02/file"
+            },
+            "objective": {
+              "id": "7f610861-7dad-4f62-92d7-824307009982",
+              "size": 77411,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/7f610861-7dad-4f62-92d7-824307009982/file"
+            },
+            "full": {
+              "id": "367a3dcc-7d94-4c8d-9ccb-13ca98030021",
+              "size": 80320,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/367a3dcc-7d94-4c8d-9ccb-13ca98030021/file"
+            }
+          }
+        },
+        {
+          "year": 2021,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "b9fc43b9-2a91-4c5f-88a8-a866b0aab92c",
+              "size": 76589,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/b9fc43b9-2a91-4c5f-88a8-a866b0aab92c/file"
+            },
+            "objective": {
+              "id": "0738cc11-37a0-4833-a555-45263c85ed18",
+              "size": 78605,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/0738cc11-37a0-4833-a555-45263c85ed18/file"
+            },
+            "full": {
+              "id": "a55f6ae9-0371-4a34-acbd-674d6a12d1a4",
+              "size": 81768,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/a55f6ae9-0371-4a34-acbd-674d6a12d1a4/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 12,
+      "slug": "botany",
+      "name": "Botany",
+      "stream": "pre-medical",
+      "papers": [
+        {
+          "year": 2026,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "06014e2a-eff2-4644-925d-aba254bb9e33",
+              "size": 76448,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/06014e2a-eff2-4644-925d-aba254bb9e33/file"
+            },
+            "objective": {
+              "id": "f5f9056b-fb66-4774-9154-8550b00e6465",
+              "size": 79041,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f5f9056b-fb66-4774-9154-8550b00e6465/file"
+            },
+            "full": {
+              "id": "48a9996b-f9d2-47a3-b783-a20ce02dd096",
+              "size": 82619,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/48a9996b-f9d2-47a3-b783-a20ce02dd096/file"
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "96f3698b-bda0-4d03-924f-a3c244c587e5",
+              "size": 76152,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/96f3698b-bda0-4d03-924f-a3c244c587e5/file"
+            },
+            "objective": {
+              "id": "fc69c3fb-776a-422b-b913-8005183d2227",
+              "size": 77644,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/fc69c3fb-776a-422b-b913-8005183d2227/file"
+            },
+            "full": {
+              "id": "8f602cf9-3133-4704-9581-32574ecf2936",
+              "size": 81011,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/8f602cf9-3133-4704-9581-32574ecf2936/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "b7325ceb-22d5-451d-9a6e-ac8ae41fa540",
+              "size": 4355,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/b7325ceb-22d5-451d-9a6e-ac8ae41fa540/file"
+            },
+            "objective": {
+              "id": "a67d5ca4-6f99-48ff-9cb6-7ae753490e6d",
+              "size": 6032,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/a67d5ca4-6f99-48ff-9cb6-7ae753490e6d/file"
+            },
+            "full": {
+              "id": "74852329-b0aa-4e54-9199-ef6f46fa6c8c",
+              "size": 9252,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/74852329-b0aa-4e54-9199-ef6f46fa6c8c/file"
+            }
+          }
+        },
+        {
+          "year": 2023,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "2afc1f27-7724-49fa-b4ae-f10db0a2f594",
+              "size": 3598,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/2afc1f27-7724-49fa-b4ae-f10db0a2f594/file"
+            },
+            "objective": {
+              "id": "a447c66c-967a-44ec-9ee6-b15de3383f50",
+              "size": 46133,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/a447c66c-967a-44ec-9ee6-b15de3383f50/file"
+            },
+            "full": {
+              "id": "e8b1488a-7c23-4b3d-be4b-62634be48654",
+              "size": 48555,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e8b1488a-7c23-4b3d-be4b-62634be48654/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "8d5ecfa2-d18b-4f5c-bf75-331b042f1b43",
+              "size": 76247,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/8d5ecfa2-d18b-4f5c-bf75-331b042f1b43/file"
+            },
+            "objective": {
+              "id": "b07a610c-c5ba-4c23-a12e-c7dbb2e3462d",
+              "size": 77760,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/b07a610c-c5ba-4c23-a12e-c7dbb2e3462d/file"
+            },
+            "full": {
+              "id": "2057b791-4cf1-4d9a-a715-2f66ec29f405",
+              "size": 81224,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/2057b791-4cf1-4d9a-a715-2f66ec29f405/file"
+            }
+          }
+        },
+        {
+          "year": 2021,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "0caebe69-6f10-40cf-a3b6-43a8c288d314",
+              "size": 76212,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/0caebe69-6f10-40cf-a3b6-43a8c288d314/file"
+            },
+            "objective": {
+              "id": "ca15c297-0bf3-4356-8c3f-8f2c1b60c6e8",
+              "size": 78528,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/ca15c297-0bf3-4356-8c3f-8f2c1b60c6e8/file"
+            },
+            "full": {
+              "id": "6c49fe45-798e-4fda-b1c0-ce1193d0d2b2",
+              "size": 81955,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/6c49fe45-798e-4fda-b1c0-ce1193d0d2b2/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 12,
+      "slug": "chemistry",
+      "name": "Chemistry",
+      "stream": "pre-medical",
+      "papers": [
+        {
+          "year": 2026,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "005cce67-a4b3-40fd-ab2e-969c5d9e3694",
+              "size": 81522,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/005cce67-a4b3-40fd-ab2e-969c5d9e3694/file"
+            },
+            "objective": {
+              "id": "b8eeb97b-acbb-4756-a78d-d008e641a9f6",
+              "size": 78237,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/b8eeb97b-acbb-4756-a78d-d008e641a9f6/file"
+            },
+            "full": {
+              "id": "ecb8217c-f0da-47ef-ba4c-60da7dbfdb7d",
+              "size": 158349,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/ecb8217c-f0da-47ef-ba4c-60da7dbfdb7d/file"
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "bed9029d-3f9c-4993-a14d-68bd721c8491",
+              "size": 140374,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/bed9029d-3f9c-4993-a14d-68bd721c8491/file"
+            },
+            "objective": {
+              "id": "26dfbeec-c709-4742-bb49-bba6808c5d47",
+              "size": 136058,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/26dfbeec-c709-4742-bb49-bba6808c5d47/file"
+            },
+            "full": {
+              "id": "d457cf79-2fd8-4887-a89b-dd3a7531aa14",
+              "size": 144928,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/d457cf79-2fd8-4887-a89b-dd3a7531aa14/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "7025e533-84b4-451f-8e22-68b1df74407e",
+              "size": 140602,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/7025e533-84b4-451f-8e22-68b1df74407e/file"
+            },
+            "objective": {
+              "id": "71f7d33c-0f69-4bd5-b086-513dc849bf44",
+              "size": 138716,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/71f7d33c-0f69-4bd5-b086-513dc849bf44/file"
+            },
+            "full": {
+              "id": "1304bc16-835e-49e5-ad30-00650f663cf9",
+              "size": 147809,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/1304bc16-835e-49e5-ad30-00650f663cf9/file"
+            }
+          }
+        },
+        {
+          "year": 2021,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "d5563074-a7a8-4b5e-aeaa-60dfab1c18a4",
+              "size": 138499,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/d5563074-a7a8-4b5e-aeaa-60dfab1c18a4/file"
+            },
+            "objective": {
+              "id": "fcdbe7cc-71b8-4cb7-8366-28155eeeba0f",
+              "size": 141107,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/fcdbe7cc-71b8-4cb7-8366-28155eeeba0f/file"
+            },
+            "full": {
+              "id": "9f1614f4-d2f2-456c-bea1-3306dc2d18e5",
+              "size": 148102,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/9f1614f4-d2f2-456c-bea1-3306dc2d18e5/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 12,
+      "slug": "computer-science",
+      "name": "Computer Science",
+      "stream": "computer-science",
+      "papers": [
+        {
+          "year": 2026,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "b10da1d8-05dd-438e-b189-c0a5cfb104db",
+              "size": 81556,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/b10da1d8-05dd-438e-b189-c0a5cfb104db/file"
+            },
+            "objective": {
+              "id": "e926c422-41ac-44ba-9da7-19c3d3893203",
+              "size": 83180,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e926c422-41ac-44ba-9da7-19c3d3893203/file"
+            },
+            "full": {
+              "id": "1f4f5e9f-06a2-48b9-8c09-cdefb36e564c",
+              "size": 91898,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/1f4f5e9f-06a2-48b9-8c09-cdefb36e564c/file"
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "b46d9add-152d-4d98-b33d-d1a05806f46b",
+              "size": 104343,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/b46d9add-152d-4d98-b33d-d1a05806f46b/file"
+            },
+            "objective": {
+              "id": "7e8901c2-0205-4d24-91ca-c010ba62c0c4",
+              "size": 105477,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/7e8901c2-0205-4d24-91ca-c010ba62c0c4/file"
+            },
+            "full": {
+              "id": "17984bc2-6438-4a9c-835d-b03fa3e18c81",
+              "size": 108868,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/17984bc2-6438-4a9c-835d-b03fa3e18c81/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "e9bb20e7-14c2-40dc-bc43-676041e500dc",
+              "size": 4826,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e9bb20e7-14c2-40dc-bc43-676041e500dc/file"
+            },
+            "objective": {
+              "id": "0524abdf-3f42-49bb-a3d5-d0434b4318f2",
+              "size": 5886,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/0524abdf-3f42-49bb-a3d5-d0434b4318f2/file"
+            },
+            "full": {
+              "id": "579d031d-235a-4067-a379-487c8511683a",
+              "size": 9513,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/579d031d-235a-4067-a379-487c8511683a/file"
+            }
+          }
+        },
+        {
+          "year": 2023,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "bd8a0e67-c399-471f-917c-e35996c65618",
+              "size": 103084,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/bd8a0e67-c399-471f-917c-e35996c65618/file"
+            },
+            "objective": {
+              "id": "8d394321-bd43-4935-9d6d-1db2746a541d",
+              "size": 105732,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/8d394321-bd43-4935-9d6d-1db2746a541d/file"
+            },
+            "full": {
+              "id": "5f4e51bb-9552-4c13-9fca-bef2e8240e5e",
+              "size": 107864,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/5f4e51bb-9552-4c13-9fca-bef2e8240e5e/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "0284bd12-ea4b-471e-b72d-bbec86dd24ae",
+              "size": 104057,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/0284bd12-ea4b-471e-b72d-bbec86dd24ae/file"
+            },
+            "objective": {
+              "id": "666c3e55-b73b-4cc7-a4f0-c341ae579256",
+              "size": 108050,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/666c3e55-b73b-4cc7-a4f0-c341ae579256/file"
+            },
+            "full": {
+              "id": "c819480c-a4a0-465b-b99c-86bef42c4077",
+              "size": 111156,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c819480c-a4a0-465b-b99c-86bef42c4077/file"
+            }
+          }
+        },
+        {
+          "year": 2021,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "80a2a089-ab1a-4ceb-b9ee-e142c643668f",
+              "size": 103417,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/80a2a089-ab1a-4ceb-b9ee-e142c643668f/file"
+            },
+            "objective": {
+              "id": "01a6c0fd-b2d3-46a5-95ca-f2568c13d873",
+              "size": 108866,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/01a6c0fd-b2d3-46a5-95ca-f2568c13d873/file"
+            },
+            "full": {
+              "id": "f0e07e47-d86a-4450-8d4a-aa4d7f129296",
+              "size": 111332,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f0e07e47-d86a-4450-8d4a-aa4d7f129296/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 12,
+      "slug": "english",
+      "name": "English",
+      "stream": "pre-medical",
+      "papers": [
+        {
+          "year": 2026,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "47429439-634b-4bea-b659-61a4133f6211",
+              "size": 77951,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/47429439-634b-4bea-b659-61a4133f6211/file"
+            },
+            "objective": {
+              "id": "41569b0e-e548-4b9a-888b-eff5badad808",
+              "size": 79463,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/41569b0e-e548-4b9a-888b-eff5badad808/file"
+            },
+            "full": {
+              "id": "1366ec80-9ccd-43f3-b048-812c42d94de2",
+              "size": 84533,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/1366ec80-9ccd-43f3-b048-812c42d94de2/file"
+            }
+          }
+        },
+        {
+          "year": 2026,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "b0e55b15-fca3-4075-86bb-00f63c345655",
+              "size": 77739,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/b0e55b15-fca3-4075-86bb-00f63c345655/file"
+            },
+            "objective": {
+              "id": "7de04056-7101-48f7-bc56-3a066df7f078",
+              "size": 78729,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/7de04056-7101-48f7-bc56-3a066df7f078/file"
+            },
+            "full": {
+              "id": "9d4578f2-0f73-4e80-b3bd-2fb074195078",
+              "size": 83607,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/9d4578f2-0f73-4e80-b3bd-2fb074195078/file"
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "3f24279c-26e1-45fc-936f-86dc7b55c28b",
+              "size": 106495,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/3f24279c-26e1-45fc-936f-86dc7b55c28b/file"
+            },
+            "objective": {
+              "id": "ffd6e74d-0686-4e99-a012-eaf67eca65fb",
+              "size": 106668,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/ffd6e74d-0686-4e99-a012-eaf67eca65fb/file"
+            },
+            "full": {
+              "id": "9f5653d2-ad6f-4d09-95af-c07566df58cd",
+              "size": 112220,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/9f5653d2-ad6f-4d09-95af-c07566df58cd/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "86b71dbe-b535-4f52-9a79-9e2b3cc196ce",
+              "size": 7193,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/86b71dbe-b535-4f52-9a79-9e2b3cc196ce/file"
+            },
+            "objective": {
+              "id": "e9ed215a-b92e-4074-a9bb-039adc2b18a4",
+              "size": 5884,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e9ed215a-b92e-4074-a9bb-039adc2b18a4/file"
+            },
+            "full": {
+              "id": "1092fec5-8281-4855-b3ec-f25d12c36998",
+              "size": 11942,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/1092fec5-8281-4855-b3ec-f25d12c36998/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "25da83af-0af0-43c7-8d5b-07d4e3db0122",
+              "size": 7203,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/25da83af-0af0-43c7-8d5b-07d4e3db0122/file"
+            },
+            "objective": {
+              "id": "5a66b166-f47e-4194-a3c5-8ad6db817e7f",
+              "size": 6036,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/5a66b166-f47e-4194-a3c5-8ad6db817e7f/file"
+            },
+            "full": {
+              "id": "0e68f5ff-6253-42e4-a300-d6d42de3ab2b",
+              "size": 12068,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/0e68f5ff-6253-42e4-a300-d6d42de3ab2b/file"
+            }
+          }
+        },
+        {
+          "year": 2023,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "6afc180a-47b5-4284-9ee0-21c2a059d562",
+              "size": 105535,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/6afc180a-47b5-4284-9ee0-21c2a059d562/file"
+            },
+            "objective": {
+              "id": "47595880-1cf9-4f35-9718-9fd4fe579d53",
+              "size": 105909,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/47595880-1cf9-4f35-9718-9fd4fe579d53/file"
+            },
+            "full": {
+              "id": "5d603cd9-4153-457c-88a3-13060e3506b1",
+              "size": 110501,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/5d603cd9-4153-457c-88a3-13060e3506b1/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "5204378a-b483-4adc-bf8b-4acb70ddd059",
+              "size": 105620,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/5204378a-b483-4adc-bf8b-4acb70ddd059/file"
+            },
+            "objective": {
+              "id": "04f13508-68d6-45d8-82a0-2fa2af89211a",
+              "size": 109211,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/04f13508-68d6-45d8-82a0-2fa2af89211a/file"
+            },
+            "full": {
+              "id": "3b61d509-0f04-43ea-ba91-5e1626a25462",
+              "size": 113889,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/3b61d509-0f04-43ea-ba91-5e1626a25462/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 12,
+      "slug": "maths",
+      "name": "Maths",
+      "stream": "computer-science",
+      "papers": [
+        {
+          "year": 2026,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "e91de8a1-e4b4-4328-a57d-527349c7501c",
+              "size": 78264,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e91de8a1-e4b4-4328-a57d-527349c7501c/file"
+            },
+            "objective": {
+              "id": "1a503a79-c338-4e0f-9211-c4546f37185e",
+              "size": 80293,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/1a503a79-c338-4e0f-9211-c4546f37185e/file"
+            },
+            "full": {
+              "id": "c0ec81b3-b07b-4587-ad05-69547d3b7be8",
+              "size": 157135,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c0ec81b3-b07b-4587-ad05-69547d3b7be8/file"
+            }
+          }
+        },
+        {
+          "year": 2026,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "c15a2b5b-416c-4ad2-b916-6dba18e91a71",
+              "size": 79666,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c15a2b5b-416c-4ad2-b916-6dba18e91a71/file"
+            },
+            "objective": {
+              "id": "9ed8f17e-9bb7-40a7-a1e3-1ebfa02be74d",
+              "size": 79691,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/9ed8f17e-9bb7-40a7-a1e3-1ebfa02be74d/file"
+            },
+            "full": {
+              "id": "c071a70a-1d36-4626-8eba-b146f421c739",
+              "size": 157930,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c071a70a-1d36-4626-8eba-b146f421c739/file"
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "b3f02b50-fbcf-413c-a75b-14e5ea4dbbb6",
+              "size": 131111,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/b3f02b50-fbcf-413c-a75b-14e5ea4dbbb6/file"
+            },
+            "objective": {
+              "id": "cbb9b0a1-35a4-43d2-8c75-4a607da971fb",
+              "size": 136546,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/cbb9b0a1-35a4-43d2-8c75-4a607da971fb/file"
+            },
+            "full": {
+              "id": "7d60e237-38dd-4855-9ecf-27d64205fc4f",
+              "size": 159548,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/7d60e237-38dd-4855-9ecf-27d64205fc4f/file"
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "37ee7d40-8084-4a3c-a2f3-c88a702ed702",
+              "size": 116740,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/37ee7d40-8084-4a3c-a2f3-c88a702ed702/file"
+            },
+            "objective": {
+              "id": "71a37c9a-c779-4097-9133-0f7c083a17b4",
+              "size": 132758,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/71a37c9a-c779-4097-9133-0f7c083a17b4/file"
+            },
+            "full": {
+              "id": "e0eee92b-b448-4d3a-a652-5ee2c05df0bf",
+              "size": 144977,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e0eee92b-b448-4d3a-a652-5ee2c05df0bf/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "900e4d3d-93d8-43f4-bf6c-a88bbbe1da02",
+              "size": 130150,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/900e4d3d-93d8-43f4-bf6c-a88bbbe1da02/file"
+            },
+            "objective": {
+              "id": "5eb7457f-c458-411e-bd0d-d18d6452d2c3",
+              "size": 144027,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/5eb7457f-c458-411e-bd0d-d18d6452d2c3/file"
+            },
+            "full": {
+              "id": "8359803d-645e-414d-9abf-34c943088663",
+              "size": 169697,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/8359803d-645e-414d-9abf-34c943088663/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "772f375c-8ee3-4613-b360-86564c6647e9",
+              "size": 127413,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/772f375c-8ee3-4613-b360-86564c6647e9/file"
+            },
+            "objective": {
+              "id": "8ebe92a1-76b9-41dc-8d4a-eae6a3320827",
+              "size": 126830,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/8ebe92a1-76b9-41dc-8d4a-eae6a3320827/file"
+            },
+            "full": {
+              "id": "73063228-6287-44b9-8053-edf18427270f",
+              "size": 149384,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/73063228-6287-44b9-8053-edf18427270f/file"
+            }
+          }
+        },
+        {
+          "year": 2023,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "7a14f572-6b36-4e25-9374-edb3a214de50",
+              "size": 132119,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/7a14f572-6b36-4e25-9374-edb3a214de50/file"
+            },
+            "objective": {
+              "id": "b9a34ad3-234c-4d0d-813a-d73e91bd7792",
+              "size": 150699,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/b9a34ad3-234c-4d0d-813a-d73e91bd7792/file"
+            },
+            "full": {
+              "id": "93c385f8-f67b-4b7c-800f-120305870de6",
+              "size": 175179,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/93c385f8-f67b-4b7c-800f-120305870de6/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "7ead22ca-8b40-44d2-9b3d-f96f6b25b6d4",
+              "size": 130064,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/7ead22ca-8b40-44d2-9b3d-f96f6b25b6d4/file"
+            },
+            "objective": {
+              "id": "fe7547aa-6ea6-470c-99e1-3d5fa9616520",
+              "size": 155025,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/fe7547aa-6ea6-470c-99e1-3d5fa9616520/file"
+            },
+            "full": {
+              "id": "39778701-176e-4432-b07a-d668b7a1d3b6",
+              "size": 178881,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/39778701-176e-4432-b07a-d668b7a1d3b6/file"
+            }
+          }
+        },
+        {
+          "year": 2021,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "a573638f-c46a-44d8-a126-6f5d8f7fb5f1",
+              "size": 140512,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/a573638f-c46a-44d8-a126-6f5d8f7fb5f1/file"
+            },
+            "objective": {
+              "id": "2f8e8c4f-685b-4089-ba40-9e82f0e1bea4",
+              "size": 152107,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/2f8e8c4f-685b-4089-ba40-9e82f0e1bea4/file"
+            },
+            "full": {
+              "id": "8bb0775b-2eba-4001-96a6-1696490350c9",
+              "size": 186359,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/8bb0775b-2eba-4001-96a6-1696490350c9/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 12,
+      "slug": "pakistan-studies",
+      "name": "Pakistan Studies",
+      "stream": "pre-medical",
+      "papers": [
+        {
+          "year": 2026,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "7a55a828-b2bd-4616-ba24-5218e38ace18",
+              "size": 75152,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/7a55a828-b2bd-4616-ba24-5218e38ace18/file"
+            },
+            "objective": {
+              "id": "9468ec52-c182-47a4-b9ac-0ad840550906",
+              "size": 76826,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/9468ec52-c182-47a4-b9ac-0ad840550906/file"
+            },
+            "full": {
+              "id": "a0c375d5-7fa5-4989-b115-22947f7c6162",
+              "size": 150543,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/a0c375d5-7fa5-4989-b115-22947f7c6162/file"
+            }
+          }
+        },
+        {
+          "year": 2026,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "4d7fb00f-a01b-4a46-9bde-3cc46bed6cb9",
+              "size": 2757,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/4d7fb00f-a01b-4a46-9bde-3cc46bed6cb9/file"
+            },
+            "objective": {
+              "id": "44681f8d-639e-4e97-8fc4-d2ee672affeb",
+              "size": 4796,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/44681f8d-639e-4e97-8fc4-d2ee672affeb/file"
+            },
+            "full": {
+              "id": "f1033730-219c-437b-bff0-533abf5fcaf6",
+              "size": 6284,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f1033730-219c-437b-bff0-533abf5fcaf6/file"
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "0b0fa0cf-9aba-4bcf-be79-a447485f7db5",
+              "size": 74681,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/0b0fa0cf-9aba-4bcf-be79-a447485f7db5/file"
+            },
+            "objective": {
+              "id": "b20ede7e-062e-4c4e-9397-e3ccaef76215",
+              "size": 75553,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/b20ede7e-062e-4c4e-9397-e3ccaef76215/file"
+            },
+            "full": {
+              "id": "ae9b7469-728b-4b4b-85e8-7c3d698bca6c",
+              "size": 77413,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/ae9b7469-728b-4b4b-85e8-7c3d698bca6c/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "a06a9e16-ee84-4873-9b04-afd03feba28a",
+              "size": 183059,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/a06a9e16-ee84-4873-9b04-afd03feba28a/file"
+            },
+            "objective": {
+              "id": "8f7e57b5-7976-4d3e-afa8-638aed7c0540",
+              "size": 301499,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/8f7e57b5-7976-4d3e-afa8-638aed7c0540/file"
+            },
+            "full": {
+              "id": "f4acb827-29ce-48cd-b64b-3b20be25302c",
+              "size": 420596,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f4acb827-29ce-48cd-b64b-3b20be25302c/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "e3891c17-245c-4875-9c51-939dea8a607d",
+              "size": 189665,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e3891c17-245c-4875-9c51-939dea8a607d/file"
+            },
+            "objective": {
+              "id": "5acc65f2-e7f3-4cd8-81ce-8c7087d295de",
+              "size": 270767,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/5acc65f2-e7f3-4cd8-81ce-8c7087d295de/file"
+            },
+            "full": {
+              "id": "e21648a6-ae00-41c9-acf5-69f83bfc6825",
+              "size": 401057,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e21648a6-ae00-41c9-acf5-69f83bfc6825/file"
+            }
+          }
+        },
+        {
+          "year": 2023,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "d447d604-202d-4bb0-b104-fc605c8b09cc",
+              "size": 74573,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/d447d604-202d-4bb0-b104-fc605c8b09cc/file"
+            },
+            "objective": {
+              "id": "f86dbd62-9c92-431f-a065-50011b4b4fd5",
+              "size": 75449,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f86dbd62-9c92-431f-a065-50011b4b4fd5/file"
+            },
+            "full": {
+              "id": "30479c0f-4518-4f93-9548-f231380faecd",
+              "size": 77201,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/30479c0f-4518-4f93-9548-f231380faecd/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "93c9f162-2b91-4759-a389-d6b8a195114d",
+              "size": 74596,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/93c9f162-2b91-4759-a389-d6b8a195114d/file"
+            },
+            "objective": {
+              "id": "a47fb5c6-2548-44ed-98fb-57368bcadeec",
+              "size": 77772,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/a47fb5c6-2548-44ed-98fb-57368bcadeec/file"
+            },
+            "full": {
+              "id": "dac704b2-562f-4895-a7a8-1abaec69127e",
+              "size": 79548,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/dac704b2-562f-4895-a7a8-1abaec69127e/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 12,
+      "slug": "physics",
+      "name": "Physics",
+      "stream": "pre-medical",
+      "papers": [
+        {
+          "year": 2026,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "957feea6-4956-4c38-8787-73552aa844df",
+              "size": 78411,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/957feea6-4956-4c38-8787-73552aa844df/file"
+            },
+            "objective": {
+              "id": "fc661055-7ec7-49b1-92e0-849497e445b6",
+              "size": 83557,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/fc661055-7ec7-49b1-92e0-849497e445b6/file"
+            },
+            "full": {
+              "id": "214fb91b-701d-4616-9080-27675de62e68",
+              "size": 160551,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/214fb91b-701d-4616-9080-27675de62e68/file"
+            }
+          }
+        },
+        {
+          "year": 2026,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "2fdb7221-185e-4f3f-a289-27ece605ed7d",
+              "size": 79066,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/2fdb7221-185e-4f3f-a289-27ece605ed7d/file"
+            },
+            "objective": {
+              "id": "eb180d55-7d03-455e-87a3-1099c484f775",
+              "size": 80619,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/eb180d55-7d03-455e-87a3-1099c484f775/file"
+            },
+            "full": {
+              "id": "f9cd8607-1f21-459b-bf81-3f4b36c20687",
+              "size": 158266,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f9cd8607-1f21-459b-bf81-3f4b36c20687/file"
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "975f2fee-f9fe-45eb-803d-73e56fdf0279",
+              "size": 108321,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/975f2fee-f9fe-45eb-803d-73e56fdf0279/file"
+            },
+            "objective": {
+              "id": "18bc517c-4ccb-42e2-9261-ba4f364cda94",
+              "size": 109562,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/18bc517c-4ccb-42e2-9261-ba4f364cda94/file"
+            },
+            "full": {
+              "id": "1ccc200b-d11b-4bc9-919f-7c4378e2b641",
+              "size": 113452,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/1ccc200b-d11b-4bc9-919f-7c4378e2b641/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "c68a0def-9674-4304-867a-969e6e170772",
+              "size": 107076,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c68a0def-9674-4304-867a-969e6e170772/file"
+            },
+            "objective": {
+              "id": "07a4b36d-c014-4aba-93d8-35490dbc567d",
+              "size": 107577,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/07a4b36d-c014-4aba-93d8-35490dbc567d/file"
+            },
+            "full": {
+              "id": "36f460e2-7e50-4bd2-8a81-14683a3f1960",
+              "size": 213275,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/36f460e2-7e50-4bd2-8a81-14683a3f1960/file"
+            }
+          }
+        },
+        {
+          "year": 2023,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "9c81ac9c-6e36-4192-a914-5c20103f1982",
+              "size": 110382,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/9c81ac9c-6e36-4192-a914-5c20103f1982/file"
+            },
+            "objective": {
+              "id": "ece9f61b-aa70-4142-a8cf-e6e703e0df1f",
+              "size": 109620,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/ece9f61b-aa70-4142-a8cf-e6e703e0df1f/file"
+            },
+            "full": {
+              "id": "42ea2b31-71a6-4b7b-9616-19a219abfac3",
+              "size": 115424,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/42ea2b31-71a6-4b7b-9616-19a219abfac3/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "ccfe7f03-9278-4f91-bf9d-db7610f147da",
+              "size": 109410,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/ccfe7f03-9278-4f91-bf9d-db7610f147da/file"
+            },
+            "objective": {
+              "id": "628966be-ef60-4dd8-be4f-4923a3a5b0fc",
+              "size": 114999,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/628966be-ef60-4dd8-be4f-4923a3a5b0fc/file"
+            },
+            "full": {
+              "id": "ef7aef4a-72e9-40b6-9c5b-ced0934bc1ce",
+              "size": 118874,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/ef7aef4a-72e9-40b6-9c5b-ced0934bc1ce/file"
+            }
+          }
+        },
+        {
+          "year": 2021,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "8b0090cc-3420-403a-82dc-8b1d69d739fd",
+              "size": 108513,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/8b0090cc-3420-403a-82dc-8b1d69d739fd/file"
+            },
+            "objective": {
+              "id": "e5aa61dc-8a6e-4fe5-9e5e-0ddd206e40fe",
+              "size": 116458,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e5aa61dc-8a6e-4fe5-9e5e-0ddd206e40fe/file"
+            },
+            "full": {
+              "id": "144cb94f-27ce-45ac-b76d-d51f21e78818",
+              "size": 119494,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/144cb94f-27ce-45ac-b76d-d51f21e78818/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 12,
+      "slug": "urdu",
+      "name": "Urdu",
+      "stream": "pre-medical",
+      "papers": [
+        {
+          "year": 2026,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "ec7f2bba-9a79-43b5-a079-742166753193",
+              "size": 2871410,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/ec7f2bba-9a79-43b5-a079-742166753193/file"
+            },
+            "objective": {
+              "id": "e1397a4b-48c1-4a22-8744-70aa5e6b9642",
+              "size": 2865311,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e1397a4b-48c1-4a22-8744-70aa5e6b9642/file"
+            },
+            "full": {
+              "id": "a1db14d6-b757-4307-b82e-a0aab5c86fd5",
+              "size": 5742887,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/a1db14d6-b757-4307-b82e-a0aab5c86fd5/file"
+            }
+          }
+        },
+        {
+          "year": 2026,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "91ec879f-6e52-47a3-be0f-c871cb0c187b",
+              "size": 3177268,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/91ec879f-6e52-47a3-be0f-c871cb0c187b/file"
+            },
+            "objective": {
+              "id": "be67fdd4-097b-4ec1-ad30-c69348d5c9b2",
+              "size": 2864973,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/be67fdd4-097b-4ec1-ad30-c69348d5c9b2/file"
+            },
+            "full": {
+              "id": "50ba1975-8717-4995-98d7-0fbb60af69db",
+              "size": 6048993,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/50ba1975-8717-4995-98d7-0fbb60af69db/file"
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "c3b48adc-9adc-407f-b692-580a6d28eb23",
+              "size": 724430,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c3b48adc-9adc-407f-b692-580a6d28eb23/file"
+            },
+            "objective": {
+              "id": "0fec8563-f209-432b-b39f-e62d3d201263",
+              "size": 724745,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/0fec8563-f209-432b-b39f-e62d3d201263/file"
+            },
+            "full": {
+              "id": "1fb6e70f-1bc4-4f90-88b8-16542eebec52",
+              "size": 1411785,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/1fb6e70f-1bc4-4f90-88b8-16542eebec52/file"
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "f2cec9a9-dff9-4f43-85b3-47857e316160",
+              "size": 761324,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f2cec9a9-dff9-4f43-85b3-47857e316160/file"
+            },
+            "objective": {
+              "id": "f21dd41b-d2aa-4595-bdc2-37aa8a4f9e79",
+              "size": 708761,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f21dd41b-d2aa-4595-bdc2-37aa8a4f9e79/file"
+            },
+            "full": {
+              "id": "19434f99-d6ea-4cc7-856c-5391761384eb",
+              "size": 1440313,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/19434f99-d6ea-4cc7-856c-5391761384eb/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "6ae78c61-9f3e-49ef-b126-f9e9ea013c6e",
+              "size": 751250,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/6ae78c61-9f3e-49ef-b126-f9e9ea013c6e/file"
+            },
+            "objective": {
+              "id": "8a8ccdcd-1c47-438e-8de8-407eb3c4ed0e",
+              "size": 728359,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/8a8ccdcd-1c47-438e-8de8-407eb3c4ed0e/file"
+            },
+            "full": {
+              "id": "e96b8fb2-3c7f-4d6f-972b-5c6c2d2d3513",
+              "size": 1442241,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e96b8fb2-3c7f-4d6f-972b-5c6c2d2d3513/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "2b858d3c-43d8-4019-ad5a-6b4c9e39d6fe",
+              "size": 784907,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/2b858d3c-43d8-4019-ad5a-6b4c9e39d6fe/file"
+            },
+            "objective": {
+              "id": "77bd06c0-28e5-4d68-a763-66f54a58e4d3",
+              "size": 716420,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/77bd06c0-28e5-4d68-a763-66f54a58e4d3/file"
+            },
+            "full": {
+              "id": "dbba2cea-d8ad-4d52-9c3c-c8bb1552c4e5",
+              "size": 1471630,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/dbba2cea-d8ad-4d52-9c3c-c8bb1552c4e5/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "1055c944-231f-4f63-97ed-9eb50bfaac64",
+              "size": 777276,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/1055c944-231f-4f63-97ed-9eb50bfaac64/file"
+            },
+            "objective": {
+              "id": "2dfa4058-8986-4b10-9f9b-9603eb6ec655",
+              "size": 1443422,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/2dfa4058-8986-4b10-9f9b-9603eb6ec655/file"
+            },
+            "full": {
+              "id": "a9137e81-9ec2-4208-b645-342255469205",
+              "size": 2191543,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/a9137e81-9ec2-4208-b645-342255469205/file"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "classLevel": 12,
+      "slug": "zoology",
+      "name": "Zoology",
+      "stream": "pre-medical",
+      "papers": [
+        {
+          "year": 2026,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "08539c2a-471a-4d50-9cb2-26dc5235f281",
+              "size": 76110,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/08539c2a-471a-4d50-9cb2-26dc5235f281/file"
+            },
+            "objective": {
+              "id": "dbac8ffe-acab-4534-91a8-b77f7d0a2d6a",
+              "size": 78196,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/dbac8ffe-acab-4534-91a8-b77f7d0a2d6a/file"
+            },
+            "full": {
+              "id": "fca8235a-1cc2-4feb-8bad-504c07cf9f38",
+              "size": 152902,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/fca8235a-1cc2-4feb-8bad-504c07cf9f38/file"
+            }
+          }
+        },
+        {
+          "year": 2025,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "b939e661-fc7b-4cac-8985-dcbadd309adc",
+              "size": 75257,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/b939e661-fc7b-4cac-8985-dcbadd309adc/file"
+            },
+            "objective": {
+              "id": "4e01e77a-a2e4-46cd-9bda-96de5f475d4c",
+              "size": 77421,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/4e01e77a-a2e4-46cd-9bda-96de5f475d4c/file"
+            },
+            "full": {
+              "id": "3ccb245f-d41c-47ac-9c11-b633a72e2bd6",
+              "size": 79866,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/3ccb245f-d41c-47ac-9c11-b633a72e2bd6/file"
+            }
+          }
+        },
+        {
+          "year": 2024,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "4db0d529-40c7-4eb1-b37d-38d65395ad5c",
+              "size": 4560,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/4db0d529-40c7-4eb1-b37d-38d65395ad5c/file"
+            },
+            "objective": {
+              "id": "63c887ad-c15a-4066-a0ec-3f47312638f1",
+              "size": 6583,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/63c887ad-c15a-4066-a0ec-3f47312638f1/file"
+            },
+            "full": {
+              "id": "ea41d2c4-6555-401c-b7b9-93bd757423dc",
+              "size": 10033,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/ea41d2c4-6555-401c-b7b9-93bd757423dc/file"
+            }
+          }
+        },
+        {
+          "year": 2023,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "8e9a9523-245d-47d9-87b6-4e4b2eda768e",
+              "size": 4855,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/8e9a9523-245d-47d9-87b6-4e4b2eda768e/file"
+            },
+            "objective": {
+              "id": "4e7ff6a8-a0f8-4653-8e6b-8c8c432a2639",
+              "size": 7469,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/4e7ff6a8-a0f8-4653-8e6b-8c8c432a2639/file"
+            },
+            "full": {
+              "id": "2760ef5c-3be3-4a5b-b3f6-aa619d00d620",
+              "size": 11215,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/2760ef5c-3be3-4a5b-b3f6-aa619d00d620/file"
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "04d16dd3-711a-4aea-a8e2-9922933d7e86",
+              "size": 75174,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/04d16dd3-711a-4aea-a8e2-9922933d7e86/file"
+            },
+            "objective": {
+              "id": "232919a2-ab1f-4c48-88f1-76d50f2743ee",
+              "size": 77364,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/232919a2-ab1f-4c48-88f1-76d50f2743ee/file"
+            },
+            "full": {
+              "id": "0b6da3bb-9fc9-4955-81e3-5d3ba88acd37",
+              "size": 79726,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/0b6da3bb-9fc9-4955-81e3-5d3ba88acd37/file"
+            }
+          }
+        },
+        {
+          "year": 2021,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "c78107fb-86ab-4d22-9f8f-3cd92eb84f59",
+              "size": 75193,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c78107fb-86ab-4d22-9f8f-3cd92eb84f59/file"
+            },
+            "objective": {
+              "id": "91a9cb2c-1b31-401b-bdf3-bfb03058e68c",
+              "size": 78004,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/91a9cb2c-1b31-401b-bdf3-bfb03058e68c/file"
+            },
+            "full": {
+              "id": "7bb8d854-2ed3-43aa-8625-cb7580fb341e",
+              "size": 80385,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/7bb8d854-2ed3-43aa-8625-cb7580fb341e/file"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

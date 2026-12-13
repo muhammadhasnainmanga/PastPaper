@@ -36,14 +36,14 @@ function yearsLabel(values) {
   return values.length === 2 ? values.join(", ") : `${values.length} years`;
 }
 
-export default function PaperFinder() {
+export default function PaperFinder({ initialClass }) {
   const navigate = useNavigate();
   const [params] = useSearchParams();
   const [saved] = useState(loadSaved);
 
   // A link from Home wins. If there is none, use what the student picked last time.
   const [classLevel, setClassLevel] = useState(() => {
-    const fromUrl = params.get("class");
+    const fromUrl = initialClass ? String(initialClass) : params.get("class");
     if (CLASS_OPTIONS.some((o) => o.value === fromUrl)) return fromUrl;
     return CLASS_OPTIONS.some((o) => o.value === saved.class)
       ? saved.class
@@ -134,7 +134,9 @@ export default function PaperFinder() {
       subject: validSubject,
     });
     if (years.length) qs.set("years", years.join(","));
-    navigate(`/papers/results?${qs.toString()}`);
+    qs.delete("class");
+    qs.delete("subject");
+    navigate(`/papers/class-${classLevel}/${validSubject}?${qs.toString()}`);
   };
 
   return (

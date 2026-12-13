@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link, Navigate, useSearchParams } from "react-router-dom";
+import { Link, Navigate, useNavigate, useSearchParams } from "react-router-dom";
 import Reveal from "../components/Reveal/Reveal.jsx";
 import PillRow from "../components/PillRow/PillRow.jsx";
 import Segmented from "../components/Segmented/Segmented.jsx";
@@ -93,17 +93,18 @@ function PaperLoader() {
   );
 }
 
-export default function PaperResults() {
+export default function PaperResults({ landing }) {
+  const navigate = useNavigate();
   useSeo({
-    title: "Past papers | PastPaper",
-    description: "Past papers for your selection.",
-    path: "/papers",
-    noindex: true,
+    title: landing ? `Class ${landing.classLevel} ${landing.name} Past Papers | Karachi Board BIEK` : "Past papers | PastPaper",
+    description: landing ? `Karachi Board ${landing.name} past paper PDFs for Class ${landing.classLevel} (${landing.classLevel === 11 ? "XI / HSC I / 1st year" : "XII / HSC II / 2nd year"}). Choose a year and paper type.` : "Past papers for your selection.",
+    path: landing ? `/papers/class-${landing.classLevel}/${landing.slug}` : "/papers/results",
+    noindex: !landing,
   });
 
   const [params, setParams] = useSearchParams();
-  const classLevel = params.get("class");
-  const stream = STREAMS.find((s) => s.id === params.get("stream"));
+  const classLevel = landing ? String(landing.classLevel) : params.get("class");
+  const stream = STREAMS.find((s) => s.id === params.get("stream") && (!landing || s.subjects[landing.classLevel].some((n) => slug(n) === landing.slug))) || (landing ? STREAMS.find((s) => s.id === landing.stream) : null);
   const valid = Boolean(
     stream && CLASSES.some((c) => String(c.value) === classLevel),
   );
@@ -121,7 +122,7 @@ export default function PaperResults() {
   );
 
   const subjectParam =
-    params.get("subject") || (params.get("subjects") || "").split(",")[0];
+    landing?.slug || params.get("subject") || (params.get("subjects") || "").split(",")[0];
   const subject = subjectOptions.find((o) => o.value === subjectParam) || null;
   const ok = valid && Boolean(subject); // class, stream and subject are all good
 
@@ -141,7 +142,12 @@ export default function PaperResults() {
       if (arr.length) next.set(k, arr.join(","));
       else next.delete(k);
     });
-    setParams(next, { replace: true });
+    if (landing && patch.subject?.length) {
+      next.delete("subject");
+      next.delete("subjects");
+      next.set("stream", stream.id);
+      navigate(`/papers/class-${classLevel}/${patch.subject[0]}?${next}`, { replace: true });
+    } else setParams(next, { replace: true });
   };
 
   // view preferences, remembered on this device
@@ -173,9 +179,10 @@ export default function PaperResults() {
   }, [ok, classLevel, stream, subject, yearsSel]);
 
   // data
-  const [state, setState] = useState({ status: "loading", items: [] });
+  const snapshot = useMemo(() => landing && !original ? landing.papers.filter((p) => !yearsSel.length || yearsSel.includes(String(p.year))).map((p) => ({ ...p, subject: landing.slug })) : [], [landing, original, yearsSel]);
+  const [state, setState] = useState(() => ({ status: snapshot.length ? "ready" : "loading", items: snapshot }));
   const [retry, setRetry] = useState(0);
-  const fetchKey = ok ? `${classLevel}|${stream.id}|${subject.value}|${yearsSel.join(',')}|${original ? 1 : 0}` : '';;
+  const fetchKey = ok ? `${classLevel}|${stream.id}|${subject.value}|${yearsSel.join(',')}|${original ? 1 : 0}` : '';
 
   useEffect(() => {
     if (!ok) return undefined;
@@ -195,13 +202,13 @@ export default function PaperResults() {
     })
       .then((data) => setState({ status: "ready", items: data.items }))
       .catch((err) => {
-        if (err.name !== "AbortError") setState({ status: "error", items: [] });
+        if (err.name !== "AbortError") setState(snapshot.length ? { status: "ready", items: snapshot, stale: true } : { status: "error", items: [] });
       });
     return () => ctrl.abort();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [fetchKey, retry]);
 
-  const yearCount = yearsSel.length || YEAR_OPTIONS.length;
+  const yearCount = state.items.length ? new Set(state.items.map((p) => p.year)).size : yearsSel.length || YEAR_OPTIONS.length;
   const total = state.status === 'ready' ? state.items.length : yearCount;
   const groupBy = 'subject';   // one subject per page, so the rows are always its years
 
@@ -226,14 +233,14 @@ export default function PaperResults() {
     if (groups.length <= 1) setCollapsed(new Set());
   }, [groups.length]);
 
-    if (!ok) return <Navigate to={valid ? `/papers?${params.toString()}` : '/papers'} replace />;
+    if (!ok) return <Navigate to={valid ? `/papers?${new URLSearchParams({ class: classLevel, stream: stream?.id || "", subject: subject?.value || "", years: yearsSel.join(",") })}` : '/papers'} replace />;
 
   return (
     <section className="container results">
       <header className="rhead">
       <Reveal className="rhead__top">
         <span className="pill-label">Class {classLevel} · {stream.name}</span>
-        <Link to={`/papers?${params.toString()}`} className="rhead__change">
+        <Link to={`/papers?${new URLSearchParams({ class: classLevel, stream: stream?.id || "", subject: subject?.value || "", years: yearsSel.join(",") })}`} className="rhead__change">
           <EditIcon width={16} height={16} /> Change class or stream
         </Link>
       </Reveal>
@@ -282,6 +289,7 @@ export default function PaperResults() {
             the scanned ones.
           </p>
         )}
+      {state.stale && <p className="rnote">Couldn’t refresh. Showing saved papers.</p>}
       <div
         className={`rgroups${state.status === "refreshing" ? " is-refreshing" : ""}`}
       >
@@ -305,7 +313,7 @@ export default function PaperResults() {
           <div className="rmessage glass">
             <h2>No papers for this selection</h2>
             <p>Try adding more subjects or years.</p>
-            <Link to={`/papers?${params.toString()}`} className="btn btn--dark">
+            <Link to={`/papers?${new URLSearchParams({ class: classLevel, stream: stream?.id || "", subject: subject?.value || "", years: yearsSel.join(",") })}`} className="btn btn--dark">
               Change selection
             </Link>
           </div>

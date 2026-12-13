@@ -20,6 +20,7 @@ export default function Toast() {
   }, []);
 
   // rendered straight into <body>, so it is always fixed to the screen
+  if (typeof document === 'undefined') return null;
   return createPortal(
     <div className={`toast${msg ? ' is-on' : ''}`} role="status" aria-live="polite">{msg}</div>,
     document.body
