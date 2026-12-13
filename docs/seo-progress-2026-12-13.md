@@ -21,7 +21,9 @@ The main journey stays **home CTA → existing filter → paper results → PDF*
 - Verified access to the site's Search Console URL-prefix property using existing DNS ownership.
 - Linked that property to the existing GA4 web stream.
 - Registered `resource_open` as a GA4 key event, once per session, with no default monetary value.
-- Existing sitemap was already successful but contained only four discovered pages. Resubmit the expanded sitemap after deployment is verified.
+- Resubmitted the live sitemap successfully on Dec 13. Search Console now reports 25 discovered pages, up from four. Discovery is not the same as indexing.
+- Homepage indexing request accepted: Google added it to its priority crawl queue.
+- Search Console Queries and Google organic search traffic reports are accessible in GA4. The newly linked report had no data yet.
 
 No additional Tag Manager container is needed for this setup. Creating duplicate tags would complicate measurement.
 
@@ -33,9 +35,15 @@ Search Console showed four total clicks in its overview (not the same confirmed 
 
 ## Validation
 
-Production build and automated SEO checks pass for all 25 sitemap pages: unique titles, matching canonicals, one H1, valid included JSON-LD, local link targets and paper links. Utility routes are noindex. Cloudflare deployment dry-run validates 102 assets. Browser checks verify subject navigation, return to the filter, filter submission, year selection and paper-type selection. Local preview API requests are restricted by the backend's origin policy; the matching catalog fallback works. Live-domain verification is still required after publication.
+Production build and automated SEO checks pass for all 25 sitemap pages: unique titles, matching canonicals, one H1, valid included JSON-LD, local link targets and paper links. Utility routes are noindex. Cloudflare deployment dry-run validates 102 assets. Browser checks verify subject navigation, return to the filter, filter submission, year selection and paper-type selection. Local preview API requests are restricted by the backend's origin policy; the matching catalog fallback works. Live verification confirms all 25 sitemap URLs return HTTP 200 with the correct canonical and rendered HTML; all 18 subject pages contain PDF links. Unknown URLs return HTTP 404, trailing slashes redirect to their canonical form, and legacy query results remain accessible. Live browser checks confirm filter submission and original-paper API results.
 
 An additional dependency audit reports existing React Router advisories whose recommended fix is a major-version upgrade. This needs a separate compatibility-tested maintenance change; the SEO work does not claim to resolve them.
+
+## Deployment and remaining checks
+
+Published commit `2f0f991` to the existing main branch and Cloudflare Worker. Cloudflare build `9fab7943-773d-4a96-aa25-444609660948` completed successfully; deployed version `17d993b0-46b5-45ef-a1e3-518aad4e0d95`. The existing build now uses Node 24 (required by the deployment tooling) and `npm run deploy`. No paid services were added.
+
+The `resource_open` event is implemented and registered as a key event, but end-to-end receipt was not confirmed in GA4 Realtime during the check. Verify its arrival after normal student usage; do not count it as a verified conversion pipeline yet. Search indexing and ranking outcomes also remain pending Google processing.
 
 ## What to do next
 
