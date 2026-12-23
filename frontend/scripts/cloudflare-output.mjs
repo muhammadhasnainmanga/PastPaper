@@ -1,5 +1,5 @@
 import { resolve, sep } from 'node:path';
-import { InputWorkerSchema } from '@cloudflare/config';
+import { WorkerConfigSchema } from '@cloudflare/config';
 import { cleanBuildOutputDir, writeAssets, writeRootConfig, writeWorkerConfig, readBuildOutput } from '@cloudflare/build-output-utils';
 
 // Explicit static routing is required: automatic React detection otherwise
@@ -10,8 +10,8 @@ const output = resolve(root, '.cloudflare/output');
 if (!output.startsWith(resolve(root) + sep)) throw new Error('Invalid build output directory');
 await cleanBuildOutputDir(root);
 await writeAssets({ root, sourceDirectory: resolve(root, 'dist') });
-await writeRootConfig(root, { accountId: 'dc84316f1345dc061a111443718942df' }, { isPreview: false, mode: 'production' });
-await writeWorkerConfig({ root, config: InputWorkerSchema.parse({
+await writeRootConfig({ root, settings: { accountId: 'dc84316f1345dc061a111443718942df' }, buildContext: { isPreview: false, mode: 'production' } });
+await writeWorkerConfig({ root, config: WorkerConfigSchema.parse({
   name: 'pastpaper',
   compatibilityDate: '2026-12-08',
   compatibilityFlags: ['nodejs_compat'],

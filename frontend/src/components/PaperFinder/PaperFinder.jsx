@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { useNavigate, useSearchParams } from "react-router-dom";
+import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import Select from "../Select/Select.jsx";
 import { CLASSES, STREAMS, YEARS, slug } from "../../data/streams.js";
 import "./PaperFinder.css";
@@ -38,24 +38,25 @@ function yearsLabel(values) {
 
 export default function PaperFinder({ initialClass }) {
   const navigate = useNavigate();
+  const location = useLocation();
   const [params] = useSearchParams();
   const [saved] = useState(loadSaved);
 
   // A link from Home wins. If there is none, use what the student picked last time.
   const [classLevel, setClassLevel] = useState(() => {
-    const fromUrl = initialClass ? String(initialClass) : params.get("class");
+    const fromUrl = initialClass ? String(initialClass) : location.state?.classLevel || params.get("class");
     if (CLASS_OPTIONS.some((o) => o.value === fromUrl)) return fromUrl;
     return CLASS_OPTIONS.some((o) => o.value === saved.class)
       ? saved.class
       : "";
   });
   const [streamId, setStreamId] = useState(() => {
-    const fromUrl = params.get("stream");
+    const fromUrl = location.state?.stream || params.get("stream");
     if (STREAMS.some((s) => s.id === fromUrl)) return fromUrl;
     return STREAMS.some((s) => s.id === saved.stream) ? saved.stream : "";
   });
   const [subject, setSubject] = useState(() => {
-    const fromUrl =
+    const fromUrl = location.state?.subject ||
       params.get("subject") || (params.get("subjects") || "").split(",")[0];
     if (fromUrl) return fromUrl;
     // a saved subject only makes sense for the same class and stream
@@ -63,7 +64,7 @@ export default function PaperFinder({ initialClass }) {
     return sameGroup && typeof saved.subject === "string" ? saved.subject : "";
   });
   const [years, setYears] = useState(() => {
-    const fromUrl = (params.get("years") || "")
+    const fromUrl = (location.state?.years?.join(',') || params.get("years") || "")
       .split(",")
       .filter((y) => YEAR_OPTIONS.some((o) => o.value === y));
     if (fromUrl.length) return fromUrl;
@@ -128,15 +129,9 @@ export default function PaperFinder({ initialClass }) {
 
   const submit = () => {
     if (!canView) return;
-    const qs = new URLSearchParams({
-      class: classLevel,
-      stream: streamId,
-      subject: validSubject,
-    });
+    const qs = new URLSearchParams();
     if (years.length) qs.set("years", years.join(","));
-    qs.delete("class");
-    qs.delete("subject");
-    navigate(`/papers/class-${classLevel}/${validSubject}?${qs.toString()}`);
+    navigate(`/papers/class-${classLevel}/${validSubject}${qs.size ? `?${qs}` : ''}`, { state: { stream: streamId } });
   };
 
   return (

@@ -1,20 +1,18 @@
 import { useEffect, useState } from 'react';
+import { Navigate, useLocation, useNavigate, useParams } from 'react-router-dom';
 import Reveal from '../components/Reveal/Reveal.jsx';
 import ClassToggle from '../components/ClassToggle/ClassToggle.jsx';
 import BookCard from '../components/BookCard/BookCard.jsx';
 import Toast from '../components/Toast/Toast.jsx';
 import { fetchBooks } from '../api/books.js';
+import { API_BASE } from '../api/config.js';
+import { SITE } from '../seo/context.js';
+import booksSnapshot from '../data/booksSnapshot.json';
 import { useSeo } from '../hooks/useSeo.js';
+import { booksPath } from '../seo/resourceRoutes.js';
 import './Books.css';
 
 const CLASS_KEY = 'pastpaper:books-class';
-// remembered class, otherwise the class they last used on the papers page
-function startClass() {
-  try {
-    const saved = localStorage.getItem(CLASS_KEY) || JSON.parse(localStorage.getItem('pastpaper:last') || '{}').class;
-    return String(saved) === '12' ? 12 : 11;
-  } catch { return 11; }
-}
 
 function Skeleton() {
   return Array.from({ length: 6 }, (_, i) => (
@@ -27,14 +25,19 @@ function Skeleton() {
 }
 
 export default function Books() {
+  const { classLevel: classSlug } = useParams();
+  const location = useLocation();
+  const navigate = useNavigate();
+  const classLevel = classSlug === 'class-12' ? 12 : 11;
   useSeo({
-    title: 'Sindh Board Books Class 11 & 12: STBB Textbooks PDF',
-    description: 'Free STBB textbooks for Sindh Board Class 11 and 12. Read online or download Physics, Chemistry, Maths and more as PDFs.',
-    path: '/books',
+    title: `Class ${classLevel} Books Sindh Board | STBB Textbooks Free PDF`,
+    description: `Browse Class ${classLevel} Sindh Board textbook PDFs by subject. Read or download available STBB books.`,
+    path: booksPath(classLevel),
   });
 
-  const [classLevel, setClassLevel] = useState(startClass);
-  const [state, setState] = useState({ status: 'loading', items: [] });
+  const [state, setState] = useState(() => ({ status: 'ready', items: (booksSnapshot[classLevel] || []).map((book) => ({
+    ...book, cover: book.cover ? new URL(book.cover, new URL(API_BASE, typeof window === 'undefined' ? SITE : window.location.origin)).toString() : null,
+  })) }));
   const [retry, setRetry] = useState(0);
 
   useEffect(() => {
@@ -47,9 +50,12 @@ export default function Books() {
     setState((s) => ({ status: s.items.length ? 'refreshing' : 'loading', items: s.items }));
     fetchBooks({ classLevel, signal: ctrl.signal })
       .then((data) => setState({ status: 'ready', items: data.items }))
-      .catch((err) => { if (err.name !== 'AbortError') setState({ status: 'error', items: [] }); });
+      .catch((err) => { if (err.name !== 'AbortError') setState((current) => current.items.length
+        ? { status: 'ready', items: current.items } : { status: 'error', items: [] }); });
     return () => ctrl.abort();
   }, [classLevel, retry]);
+
+  if (location.search) return <Navigate to={booksPath(classLevel)} replace />;
 
   return (
     <section className="container books">
@@ -60,7 +66,7 @@ export default function Books() {
           <Reveal as="span" variant="line" delay={160}>Books</Reveal>
         </h1>
         <Reveal as="p" delay={260} className="bhead__sub">Downloadable Free PDFs</Reveal>
-        <Reveal delay={340}><ClassToggle value={classLevel} onChange={setClassLevel} /></Reveal>
+        <Reveal delay={340}><ClassToggle value={classLevel} onChange={(value) => navigate(booksPath(value))} /></Reveal>
       </header>
 
       {state.status === 'loading' && <div className="bgrid"><Skeleton /></div>}

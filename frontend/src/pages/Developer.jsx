@@ -47,6 +47,7 @@ export default function Developer() {
     title: 'About the Developer | PastPaper',
     description: 'The developer behind PastPaper, a free project for the Sindh Board community.',
     path: '/developer',
+    noindex: true,
   });
 
   return (

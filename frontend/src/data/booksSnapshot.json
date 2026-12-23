@@ -1,0 +1,132 @@
+{
+  "11": [
+    {
+      "id": "4f7be62f-cee6-4c3f-83eb-91664b264ced",
+      "title": "Physics",
+      "classLevel": 11,
+      "size": 61406252,
+      "cover": "/api/books/4f7be62f-cee6-4c3f-83eb-91664b264ced/cover"
+    },
+    {
+      "id": "562de706-ca1c-4d52-a2f6-91b90abbf7e5",
+      "title": "Chemistry",
+      "classLevel": 11,
+      "size": 51734215,
+      "cover": "/api/books/562de706-ca1c-4d52-a2f6-91b90abbf7e5/cover"
+    },
+    {
+      "id": "436df41b-91ef-4f58-b60c-85052fcb34f2",
+      "title": "Biology & Zoology",
+      "classLevel": 11,
+      "size": 124932495,
+      "cover": "/api/books/436df41b-91ef-4f58-b60c-85052fcb34f2/cover"
+    },
+    {
+      "id": "3ab92e85-5f70-4865-a5a9-3ec4f8482092",
+      "title": "Maths",
+      "classLevel": 11,
+      "size": 48804700,
+      "cover": "/api/books/3ab92e85-5f70-4865-a5a9-3ec4f8482092/cover"
+    },
+    {
+      "id": "0bd91104-213f-4bb5-acef-2f9d4c663c72",
+      "title": "Computer",
+      "classLevel": 11,
+      "size": 38350662,
+      "cover": "/api/books/0bd91104-213f-4bb5-acef-2f9d4c663c72/cover"
+    },
+    {
+      "id": "2b3f1632-ab6a-4fe1-8063-9e1a704eae7a",
+      "title": "English",
+      "classLevel": 11,
+      "size": 43651524,
+      "cover": "/api/books/2b3f1632-ab6a-4fe1-8063-9e1a704eae7a/cover"
+    },
+    {
+      "id": "11aeb07f-94e9-4ef3-b581-d61e28519410",
+      "title": "Urdu(Normal)",
+      "classLevel": 11,
+      "size": 21172239,
+      "cover": "/api/books/11aeb07f-94e9-4ef3-b581-d61e28519410/cover"
+    },
+    {
+      "id": "6fc3de45-ec95-4fe5-a563-06bd3613fb4e",
+      "title": "Urdu(Asaan)",
+      "classLevel": 11,
+      "size": 33265013,
+      "cover": "/api/books/6fc3de45-ec95-4fe5-a563-06bd3613fb4e/cover"
+    },
+    {
+      "id": "9bd44524-2a9e-4dce-98b6-0d8ec7c4eff7",
+      "title": "Islamiyat",
+      "classLevel": 11,
+      "size": 24999465,
+      "cover": "/api/books/9bd44524-2a9e-4dce-98b6-0d8ec7c4eff7/cover"
+    }
+  ],
+  "12": [
+    {
+      "id": "63414674-9d6b-4fdc-931f-ce5e5e11ecb5",
+      "title": "Physics",
+      "classLevel": 12,
+      "size": 63447720,
+      "cover": "/api/books/63414674-9d6b-4fdc-931f-ce5e5e11ecb5/cover"
+    },
+    {
+      "id": "051c6c21-fd50-4f4c-a2a7-64c6d934a179",
+      "title": "Chemistry",
+      "classLevel": 12,
+      "size": 64177326,
+      "cover": "/api/books/051c6c21-fd50-4f4c-a2a7-64c6d934a179/cover"
+    },
+    {
+      "id": "26b59791-d48a-4af9-b815-337db21d542e",
+      "title": "Biology & Zoology",
+      "classLevel": 12,
+      "size": 100355668,
+      "cover": "/api/books/26b59791-d48a-4af9-b815-337db21d542e/cover"
+    },
+    {
+      "id": "527caa43-0cb0-451e-82ee-aa810f2555b2",
+      "title": "Maths",
+      "classLevel": 12,
+      "size": 69422164,
+      "cover": "/api/books/527caa43-0cb0-451e-82ee-aa810f2555b2/cover"
+    },
+    {
+      "id": "734f2ab8-188d-4a0e-a9c0-653c4cb96f6b",
+      "title": "Computer",
+      "classLevel": 12,
+      "size": 37949651,
+      "cover": "/api/books/734f2ab8-188d-4a0e-a9c0-653c4cb96f6b/cover"
+    },
+    {
+      "id": "7f8ed502-e1bb-423a-a990-94f0d3cb27a8",
+      "title": "English",
+      "classLevel": 12,
+      "size": 44916423,
+      "cover": "/api/books/7f8ed502-e1bb-423a-a990-94f0d3cb27a8/cover"
+    },
+    {
+      "id": "79aef09d-1f89-46fb-8e23-43de628e1251",
+      "title": "Pak Studies",
+      "classLevel": 12,
+      "size": 22256873,
+      "cover": "/api/books/79aef09d-1f89-46fb-8e23-43de628e1251/cover"
+    },
+    {
+      "id": "25f81a46-8f26-4238-860f-21c22d4cf2b8",
+      "title": "Urdu(Normal)",
+      "classLevel": 12,
+      "size": 52091392,
+      "cover": "/api/books/25f81a46-8f26-4238-860f-21c22d4cf2b8/cover"
+    },
+    {
+      "id": "62dd3429-fec8-435f-9fe0-d78cd8183ec3",
+      "title": "Sindhi",
+      "classLevel": 12,
+      "size": 99139800,
+      "cover": "/api/books/62dd3429-fec8-435f-9fe0-d78cd8183ec3/cover"
+    }
+  ]
+}

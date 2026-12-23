@@ -1,0 +1,518 @@
+{
+  "subjects": {
+    "11": [
+      {
+        "slug": "botany",
+        "name": "Botany"
+      },
+      {
+        "slug": "zoology",
+        "name": "Zoology"
+      },
+      {
+        "slug": "physics",
+        "name": "Physics"
+      },
+      {
+        "slug": "chemistry",
+        "name": "Chemistry"
+      },
+      {
+        "slug": "maths",
+        "name": "Maths"
+      },
+      {
+        "slug": "urdu",
+        "name": "Urdu"
+      },
+      {
+        "slug": "english",
+        "name": "English"
+      },
+      {
+        "slug": "computer-science",
+        "name": "Computer Science"
+      },
+      {
+        "slug": "islamiyat",
+        "name": "Islamiyat"
+      }
+    ],
+    "12": [
+      {
+        "slug": "botany",
+        "name": "Botany"
+      },
+      {
+        "slug": "zoology",
+        "name": "Zoology"
+      },
+      {
+        "slug": "physics",
+        "name": "Physics"
+      },
+      {
+        "slug": "chemistry",
+        "name": "Chemistry"
+      },
+      {
+        "slug": "maths",
+        "name": "Maths"
+      },
+      {
+        "slug": "urdu",
+        "name": "Urdu"
+      },
+      {
+        "slug": "english",
+        "name": "English"
+      },
+      {
+        "slug": "computer-science",
+        "name": "Computer Science"
+      },
+      {
+        "slug": "pakistan-studies",
+        "name": "Pakistan Studies"
+      }
+    ]
+  },
+  "sets": {
+    "11/zoology": [
+      {
+        "year": 2026,
+        "count": 16
+      },
+      {
+        "year": 2025,
+        "count": 16
+      },
+      {
+        "year": 2024,
+        "count": 16
+      },
+      {
+        "year": 2023,
+        "count": 15
+      },
+      {
+        "year": 2022,
+        "count": 16
+      },
+      {
+        "year": 2021,
+        "count": 20
+      }
+    ],
+    "11/urdu": [
+      {
+        "year": 2026,
+        "count": 40
+      },
+      {
+        "year": 2025,
+        "count": 40
+      },
+      {
+        "year": 2024,
+        "count": 40
+      },
+      {
+        "year": 2023,
+        "count": 7
+      },
+      {
+        "year": 2022,
+        "count": 40
+      }
+    ],
+    "11/botany": [
+      {
+        "year": 2026,
+        "count": 18
+      },
+      {
+        "year": 2025,
+        "count": 18
+      },
+      {
+        "year": 2024,
+        "count": 18
+      },
+      {
+        "year": 2023,
+        "count": 18
+      },
+      {
+        "year": 2022,
+        "count": 18
+      },
+      {
+        "year": 2021,
+        "count": 22
+      }
+    ],
+    "11/physics": [
+      {
+        "year": 2026,
+        "count": 34
+      },
+      {
+        "year": 2025,
+        "count": 34
+      },
+      {
+        "year": 2024,
+        "count": 34
+      },
+      {
+        "year": 2023,
+        "count": 17
+      },
+      {
+        "year": 2022,
+        "count": 33
+      },
+      {
+        "year": 2021,
+        "count": 42
+      }
+    ],
+    "11/chemistry": [
+      {
+        "year": 2026,
+        "count": 17
+      },
+      {
+        "year": 2025,
+        "count": 14
+      },
+      {
+        "year": 2024,
+        "count": 14
+      },
+      {
+        "year": 2023,
+        "count": 17
+      },
+      {
+        "year": 2022,
+        "count": 33
+      },
+      {
+        "year": 2021,
+        "count": 43
+      }
+    ],
+    "11/maths": [
+      {
+        "year": 2026,
+        "count": 40
+      },
+      {
+        "year": 2025,
+        "count": 40
+      },
+      {
+        "year": 2024,
+        "count": 40
+      },
+      {
+        "year": 2023,
+        "count": 20
+      },
+      {
+        "year": 2022,
+        "count": 40
+      },
+      {
+        "year": 2021,
+        "count": 25
+      }
+    ],
+    "11/english": [
+      {
+        "year": 2026,
+        "count": 40
+      },
+      {
+        "year": 2025,
+        "count": 40
+      },
+      {
+        "year": 2024,
+        "count": 40
+      },
+      {
+        "year": 2023,
+        "count": 20
+      },
+      {
+        "year": 2022,
+        "count": 40
+      },
+      {
+        "year": 2021,
+        "count": 50
+      }
+    ],
+    "12/zoology": [
+      {
+        "year": 2026,
+        "count": 18
+      },
+      {
+        "year": 2025,
+        "count": 18
+      },
+      {
+        "year": 2024,
+        "count": 18
+      },
+      {
+        "year": 2023,
+        "count": 18
+      },
+      {
+        "year": 2022,
+        "count": 18
+      },
+      {
+        "year": 2021,
+        "count": 22
+      }
+    ],
+    "11/computer-science": [
+      {
+        "year": 2026,
+        "count": 15
+      },
+      {
+        "year": 2025,
+        "count": 15
+      },
+      {
+        "year": 2024,
+        "count": 15
+      },
+      {
+        "year": 2023,
+        "count": 15
+      },
+      {
+        "year": 2022,
+        "count": 29
+      },
+      {
+        "year": 2021,
+        "count": 36
+      }
+    ],
+    "12/botany": [
+      {
+        "year": 2026,
+        "count": 16
+      },
+      {
+        "year": 2025,
+        "count": 16
+      },
+      {
+        "year": 2024,
+        "count": 16
+      },
+      {
+        "year": 2023,
+        "count": 16
+      },
+      {
+        "year": 2022,
+        "count": 16
+      },
+      {
+        "year": 2021,
+        "count": 20
+      }
+    ],
+    "11/islamiyat": [
+      {
+        "year": 2026,
+        "count": 20
+      },
+      {
+        "year": 2025,
+        "count": 20
+      },
+      {
+        "year": 2024,
+        "count": 20
+      },
+      {
+        "year": 2023,
+        "count": 20
+      },
+      {
+        "year": 2022,
+        "count": 20
+      }
+    ],
+    "12/physics": [
+      {
+        "year": 2026,
+        "count": 34
+      },
+      {
+        "year": 2025,
+        "count": 17
+      },
+      {
+        "year": 2024,
+        "count": 17
+      },
+      {
+        "year": 2023,
+        "count": 17
+      },
+      {
+        "year": 2022,
+        "count": 33
+      },
+      {
+        "year": 2021,
+        "count": 42
+      }
+    ],
+    "12/chemistry": [
+      {
+        "year": 2026,
+        "count": 17
+      },
+      {
+        "year": 2025,
+        "count": 17
+      },
+      {
+        "year": 2022,
+        "count": 33
+      },
+      {
+        "year": 2021,
+        "count": 43
+      }
+    ],
+    "12/urdu": [
+      {
+        "year": 2026,
+        "count": 40
+      },
+      {
+        "year": 2025,
+        "count": 40
+      },
+      {
+        "year": 2024,
+        "count": 40
+      },
+      {
+        "year": 2022,
+        "count": 40
+      }
+    ],
+    "12/pakistan-studies": [
+      {
+        "year": 2026,
+        "count": 20
+      },
+      {
+        "year": 2025,
+        "count": 10
+      },
+      {
+        "year": 2024,
+        "count": 20
+      },
+      {
+        "year": 2023,
+        "count": 10
+      },
+      {
+        "year": 2022,
+        "count": 20
+      }
+    ],
+    "12/computer-science": [
+      {
+        "year": 2026,
+        "count": 15
+      },
+      {
+        "year": 2025,
+        "count": 15
+      },
+      {
+        "year": 2024,
+        "count": 15
+      },
+      {
+        "year": 2023,
+        "count": 15
+      },
+      {
+        "year": 2022,
+        "count": 29
+      },
+      {
+        "year": 2021,
+        "count": 36
+      }
+    ],
+    "12/english": [
+      {
+        "year": 2026,
+        "count": 40
+      },
+      {
+        "year": 2025,
+        "count": 20
+      },
+      {
+        "year": 2024,
+        "count": 40
+      },
+      {
+        "year": 2023,
+        "count": 20
+      },
+      {
+        "year": 2022,
+        "count": 40
+      }
+    ],
+    "12/maths": [
+      {
+        "year": 2026,
+        "count": 20
+      },
+      {
+        "year": 2025,
+        "count": 37
+      },
+      {
+        "year": 2024,
+        "count": 40
+      },
+      {
+        "year": 2023,
+        "count": 20
+      },
+      {
+        "year": 2022,
+        "count": 29
+      },
+      {
+        "year": 2021,
+        "count": 25
+      }
+    ]
+  }
+}

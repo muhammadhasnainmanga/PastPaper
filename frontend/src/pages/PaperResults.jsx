@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link, Navigate, useNavigate, useSearchParams } from "react-router-dom";
+import { Link, Navigate, useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import Reveal from "../components/Reveal/Reveal.jsx";
 import PillRow from "../components/PillRow/PillRow.jsx";
 import Segmented from "../components/Segmented/Segmented.jsx";
@@ -11,6 +11,7 @@ import { fetchPapers } from "../api/papers.js";
 import "./PaperResults.css";
 import Switch from "../components/Switch/Switch.jsx";
 import { useSeo } from "../hooks/useSeo.js";
+import { subjectYears } from '../seo/catalog.js';
 
 const YEAR_OPTIONS = YEARS.map((y) => ({ value: String(y), label: String(y) }));
 
@@ -95,16 +96,17 @@ function PaperLoader() {
 
 export default function PaperResults({ landing }) {
   const navigate = useNavigate();
+  const location = useLocation();
   useSeo({
-    title: landing ? `Class ${landing.classLevel} ${landing.name} Past Papers | Karachi Board BIEK` : "Past papers | PastPaper",
-    description: landing ? `Karachi Board ${landing.name} past paper PDFs for Class ${landing.classLevel} (${landing.classLevel === 11 ? "XI / HSC I / 1st year" : "XII / HSC II / 2nd year"}). Choose a year and paper type.` : "Past papers for your selection.",
+    title: landing ? `Class ${landing.classLevel} ${landing.name} Past Papers ${subjectYears(landing).at(0)}–${subjectYears(landing).at(-1)} | Sindh Board (BIEK) Free PDF` : "Past papers | PastPaper",
+    description: landing ? `Download free Sindh Board (BIEK) Class ${landing.classLevel} ${landing.name} past paper PDFs for ${subjectYears(landing).join(', ')}. Choose available objective, subjective or full papers.` : "Past papers for your selection.",
     path: landing ? `/papers/class-${landing.classLevel}/${landing.slug}` : "/papers/results",
     noindex: !landing,
   });
 
   const [params, setParams] = useSearchParams();
   const classLevel = landing ? String(landing.classLevel) : params.get("class");
-  const stream = STREAMS.find((s) => s.id === params.get("stream") && (!landing || s.subjects[landing.classLevel].some((n) => slug(n) === landing.slug))) || (landing ? STREAMS.find((s) => s.id === landing.stream) : null);
+  const stream = STREAMS.find((s) => s.id === (location.state?.stream || params.get("stream")) && (!landing || s.subjects[landing.classLevel].some((n) => slug(n) === landing.slug))) || (landing ? STREAMS.find((s) => s.id === landing.stream) : null);
   const valid = Boolean(
     stream && CLASSES.some((c) => String(c.value) === classLevel),
   );
@@ -127,6 +129,14 @@ export default function PaperResults({ landing }) {
   const ok = valid && Boolean(subject); // class, stream and subject are all good
 
   const yearsRaw = params.get("years") || "";
+  useEffect(() => {
+    if (!params.has('stream') || !landing) return;
+    const next = new URLSearchParams(params);
+    const preferredStream = next.get('stream');
+    next.delete('stream');
+    navigate(`${location.pathname}${next.size ? `?${next}` : ''}`, { replace: true,
+      state: { ...location.state, stream: preferredStream } });
+  }, [landing, location.pathname, location.state, navigate, params]);
   const yearsSel = useMemo(
     () =>
       YEAR_OPTIONS.map((o) => o.value).filter((v) =>
@@ -145,9 +155,12 @@ export default function PaperResults({ landing }) {
     if (landing && patch.subject?.length) {
       next.delete("subject");
       next.delete("subjects");
-      next.set("stream", stream.id);
-      navigate(`/papers/class-${classLevel}/${patch.subject[0]}?${next}`, { replace: true });
-    } else setParams(next, { replace: true });
+      next.delete("stream");
+      navigate(`/papers/class-${classLevel}/${patch.subject[0]}${next.size ? `?${next}` : ''}`, { replace: true, state: { stream: stream.id } });
+    } else {
+      next.delete('stream');
+      setParams(next, { replace: true, state: { stream: stream.id } });
+    }
   };
 
   // view preferences, remembered on this device
@@ -233,14 +246,17 @@ export default function PaperResults({ landing }) {
     if (groups.length <= 1) setCollapsed(new Set());
   }, [groups.length]);
 
-    if (!ok) return <Navigate to={valid ? `/papers?${new URLSearchParams({ class: classLevel, stream: stream?.id || "", subject: subject?.value || "", years: yearsSel.join(",") })}` : '/papers'} replace />;
+    if (!ok) return <Navigate to={valid ? `/papers/class-${classLevel}` : '/papers'} state={{ classLevel, stream: stream?.id, subject: subject?.value, years: yearsSel }} replace />;
+    if (!landing) return <Navigate to={`/papers/class-${classLevel}/${subject.value}${yearsSel.length ? `?years=${yearsSel.join(',')}` : ''}`} state={{ stream: stream.id }} replace />;
+
+  const changeSelection = { classLevel, stream: stream.id, subject: subject.value, years: yearsSel };
 
   return (
     <section className="container results">
       <header className="rhead">
       <Reveal className="rhead__top">
         <span className="pill-label">Class {classLevel} · {stream.name}</span>
-        <Link to={`/papers?${new URLSearchParams({ class: classLevel, stream: stream?.id || "", subject: subject?.value || "", years: yearsSel.join(",") })}`} className="rhead__change">
+        <Link to={`/papers/class-${classLevel}`} state={changeSelection} className="rhead__change">
           <EditIcon width={16} height={16} /> Change class or stream
         </Link>
       </Reveal>
@@ -313,7 +329,7 @@ export default function PaperResults({ landing }) {
           <div className="rmessage glass">
             <h2>No papers for this selection</h2>
             <p>Try adding more subjects or years.</p>
-            <Link to={`/papers?${new URLSearchParams({ class: classLevel, stream: stream?.id || "", subject: subject?.value || "", years: yearsSel.join(",") })}`} className="btn btn--dark">
+            <Link to={`/papers/class-${classLevel}`} state={changeSelection} className="btn btn--dark">
               Change selection
             </Link>
           </div>

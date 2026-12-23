@@ -20,7 +20,8 @@ export default function StreamCard({ stream, classLevel, interactive, onLinkClic
           <h3 className="scard__title">{stream.name}</h3>
           <p className="scard__desc">{listSubjects(subjects)}.</p>
           <Link
-            to={`/papers?stream=${stream.id}&class=${classLevel}`}
+            to={`/papers/class-${classLevel}`}
+            state={{ classLevel: String(classLevel), stream: stream.id }}
             className="scard__link"
             tabIndex={interactive ? 0 : -1}
             onClick={onLinkClick}

@@ -9,6 +9,9 @@ const escape = (s) => String(s).replaceAll('&','&amp;').replaceAll('"','&quot;')
 const env = loadEnv('production', process.cwd(), '');
 process.env.VITE_API_URL ||= env.VITE_API_URL || 'https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net';
 await refreshCatalog();
+await import('./refresh-books.mjs');
+await import('./refresh-notes.mjs');
+await import('./refresh-quiz.mjs');
 await build();
 // Keep server build outside the public deployment directory.
 await build({ build: { ssr: 'src/entry-server.jsx', outDir: '.prerender', emptyOutDir: true }, publicDir: false });
@@ -36,15 +39,22 @@ for (const route of [...routes, '/404']) {
   await mkdir(dirname(file), { recursive: true });
   await writeFile(file, page(render(route)));
 }
+// Keep the linked developer page available without placing it in the sitemap.
+{
+  const developer = render('/developer');
+  await writeFile(resolve('dist/developer.html'), page({ ...developer, seo: { ...developer.seo, noindex: true } }));
+}
 // Query-driven tools remain directly reachable with Cloudflare's explicit
 // 404-page routing; do not restore an SPA fallback for these routes.
 for (const [path, title, description] of [
   ['/papers/results', 'Past papers | PastPaper', 'Past papers for your selection.'],
+  ['/notes/results', 'Notes | PastPaper', 'Find Class 11 and 12 notes.'],
   ['/quiz/play', 'MCQ practice session | PastPaper', 'Practise Karachi Board intermediate MCQs in friendly or exam mode.'],
 ]) {
   const file = resolve('dist', `${path.slice(1)}.html`);
   await mkdir(dirname(file), { recursive: true });
   await writeFile(file, page({ html: '', seo: { path, title, description, noindex: true } }));
 }
-await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${routes.map((path) => `  <url><loc>${SITE}${path}</loc></url>`).join('\n')}\n</urlset>\n`);
+const lastmod = new Date().toISOString().slice(0, 10);
+await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${routes.map((path) => `  <url><loc>${SITE}${path}</loc><lastmod>${lastmod}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 console.log(`Prerendered ${routes.length} indexable pages, utility routes and a 404 page.`);

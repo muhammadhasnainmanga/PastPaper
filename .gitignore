@@ -26,5 +26,8 @@ Thumbs.db
 papers-data
 .books-data
 books-data
+.notes-data
+notes-data/*.pdf
+notes-data/cover/
 .papers-data-original
 papers-data-original

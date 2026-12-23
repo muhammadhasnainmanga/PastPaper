@@ -1,8 +1,10 @@
 import { useEffect, useMemo, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Navigate, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import Select from '../components/Select/Select.jsx';
-import { CLASSES } from '../data/streams.js';
+import { CLASSES, slug, STREAMS } from '../data/streams.js';
+import { quizPath } from '../seo/resourceRoutes.js';
 import { fetchSubjects, fetchSets } from '../api/quiz.js';
+import quizSnapshot from '../data/quizSnapshot.json';
 import '../components/PaperFinder/PaperFinder.css';
 import { useSeo } from '../hooks/useSeo.js';
 
@@ -24,22 +26,31 @@ function fallbackClass() {
 const yearsText = (v) => (!v.length ? 'All years' : v.length <= 3 ? v.join(', ') : `${v.length} years`);
 
 export default function Quiz() {
+  const { classLevel: classSlug, subjectSlug } = useParams();
+  const location = useLocation();
+  const [params] = useSearchParams();
+  const routeClass = classSlug?.replace(/^class-/, '');
+  const routeSubject = [...new Set(STREAMS.flatMap((s) => s.subjects[Number(routeClass)] || []))]
+    .find((name) => slug(name) === subjectSlug);
+  const subjectPath = routeSubject ? quizPath(routeClass, subjectSlug) : '/quiz';
   useSeo({
-    title: 'Sindh Board MCQs Class 11 & 12: Objective Quiz Practice',
-    description: 'Practice Sindh Board Class 11 and 12 MCQs from past papers, with instant answers or exam mode.',
-    path: '/quiz',
+    title: routeSubject ? `Class ${routeClass} ${routeSubject} MCQs | Sindh Board (BIEK) Objective Practice` : 'Sindh Board MCQs Class 11 & 12: Objective Quiz Practice',
+    description: routeSubject ? `Practice Class ${routeClass} ${routeSubject} objective MCQs by paper year with answer feedback or exam mode.` : 'Practice Sindh Board Class 11 and 12 MCQs from past papers, with instant answers or exam mode.',
+    path: subjectPath,
+    noindex: Boolean(classSlug && !routeSubject),
   });
 
   const navigate = useNavigate();
   const [saved] = useState(load);
-  const [classLevel, setClassLevel] = useState(() => (CLASS_OPTIONS.some((o) => o.value === saved.class) ? saved.class : fallbackClass()));
-  const [subject, setSubject] = useState(typeof saved.subject === 'string' ? saved.subject : '');
-  const [years, setYears] = useState(Array.isArray(saved.years) ? saved.years : []);
-  const [mode, setMode] = useState(saved.mode === 'exam' ? 'exam' : 'friendly');
+  const [classLevel, setClassLevel] = useState(() => routeSubject ? routeClass : location.state?.classLevel || (CLASS_OPTIONS.some((o) => o.value === saved.class) ? saved.class : fallbackClass()));
+  const [subject, setSubject] = useState(() => routeSubject ? subjectSlug : typeof saved.subject === 'string' ? saved.subject : '');
+  const [years, setYears] = useState(() => location.state?.years || (Array.isArray(saved.years) ? saved.years : []));
+  const [mode, setMode] = useState(() => location.state?.mode || (saved.mode === 'exam' ? 'exam' : 'friendly'));
   const [openKey, setOpenKey] = useState(null);
 
-  const [subjects, setSubjects] = useState({ key: '', items: [], failed: false });
-  const [sets, setSets] = useState({ key: '', items: [] });
+  const [subjects, setSubjects] = useState(() => ({ key: classLevel, items: quizSnapshot.subjects[classLevel] || [], failed: false }));
+  const [sets, setSets] = useState(() => ({ key: classLevel && subject ? `${classLevel}|${subject}` : '',
+    items: quizSnapshot.sets[`${classLevel}/${subject}`] || [] }));
 
   const ctl = (key) => ({
     open: openKey === key,
@@ -55,7 +66,8 @@ export default function Quiz() {
         setSubjects({ key: classLevel, items: d.items, failed: false });
         setSubject((s) => (d.items.some((x) => x.slug === s) ? s : ''));
       })
-      .catch((err) => { if (err.name !== 'AbortError') setSubjects({ key: classLevel, items: [], failed: true }); });
+      .catch((err) => { if (err.name !== 'AbortError') setSubjects((current) => current.key === classLevel && current.items.length
+        ? current : { key: classLevel, items: [], failed: true }); });
     return () => ctrl.abort();
   }, [classLevel]);
 
@@ -100,8 +112,13 @@ export default function Quiz() {
     setSubject('');
     setYears([]);
     setOpenKey('subject'); // guide the student to the next step
+    if (subjectSlug) navigate('/quiz', { state: { classLevel: v, mode } });
   };
-  const onSubject = (v) => { setSubject(v); setYears([]); };
+  const onSubject = (v) => {
+    setSubject(v); setYears([]);
+    if (v) navigate(quizPath(classLevel, v), { state: { mode, years: [] } });
+    else if (subjectSlug) navigate('/quiz', { state: { classLevel, mode } });
+  };
 
   const start = () => {
     if (!ready) return;
@@ -113,6 +130,14 @@ export default function Quiz() {
   const subjectDisabledText = !classLevel ? 'Pick a class first'
     : subjects.failed ? "Couldn't load subjects"
     : subjects.key !== classLevel ? 'Loading subjects…' : 'No quizzes yet';
+
+  const legacyClass = params.get('class');
+  const legacySubject = params.get('subject');
+  const legacyValid = CLASS_OPTIONS.some((o) => o.value === legacyClass) &&
+    [...new Set(STREAMS.flatMap((s) => s.subjects[Number(legacyClass)] || []))].some((name) => slug(name) === legacySubject);
+  if (legacyValid && !subjectSlug) return <Navigate to={quizPath(legacyClass, legacySubject)} replace />;
+  if (params.has('stream')) return <Navigate to={location.pathname} state={location.state} replace />;
+  if (classSlug && !routeSubject) return <Navigate to="/quiz" replace />;
 
   return (
     <section className="container finder-page">

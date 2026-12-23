@@ -16,7 +16,7 @@ export async function fetchBooks({ classLevel, signal }) {
         ...book,
         // The API returns a root-relative path, which would resolve against
         // the Cloudflare frontend host. Resolve it against the Azure API host.
-        cover: book.cover ? new URL(book.cover, API_BASE).toString() : null,
+        cover: book.cover ? new URL(book.cover, new URL(API_BASE, window.location.origin)).toString() : null,
       })),
     };
   }

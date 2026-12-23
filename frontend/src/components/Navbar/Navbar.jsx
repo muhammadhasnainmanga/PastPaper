@@ -5,7 +5,8 @@ import './Navbar.css';
 const LINKS = [
   { to: '/', label: 'Home', end: true },
   { to: '/papers', label: 'Past Papers' },
-  { to: '/books', label: 'Books' },
+  { to: '/books/class-11', label: 'Books' },
+  { to: '/notes', label: 'Notes' },
   { to: '/quiz', label: 'Quiz' },
   { to: '/developer', label: 'Developer' },
 ];

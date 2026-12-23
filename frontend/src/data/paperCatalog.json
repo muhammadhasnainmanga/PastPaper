@@ -7,6 +7,27 @@
       "stream": "pre-medical",
       "papers": [
         {
+          "year": 2026,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "9ac6d011-2c57-439d-bd68-e6a177f0d93c",
+              "size": 23451,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/9ac6d011-2c57-439d-bd68-e6a177f0d93c/file"
+            },
+            "objective": {
+              "id": "282c8373-48c7-4672-bd7c-92d326c36e7e",
+              "size": 28524,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/282c8373-48c7-4672-bd7c-92d326c36e7e/file"
+            },
+            "full": {
+              "id": "6aca02fe-2058-4313-9e5a-5d3e13280202",
+              "size": 31646,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/6aca02fe-2058-4313-9e5a-5d3e13280202/file"
+            }
+          }
+        },
+        {
           "year": 2025,
           "group": null,
           "files": {
@@ -119,6 +140,27 @@
       "name": "Chemistry",
       "stream": "pre-medical",
       "papers": [
+        {
+          "year": 2026,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "cd7702d8-2568-41e1-a6bf-f1773c6f1a03",
+              "size": 36780,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/cd7702d8-2568-41e1-a6bf-f1773c6f1a03/file"
+            },
+            "objective": {
+              "id": "dcf38f76-39bf-46b1-aacd-17ad39a62e44",
+              "size": 124130,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/dcf38f76-39bf-46b1-aacd-17ad39a62e44/file"
+            },
+            "full": {
+              "id": "55a25fa0-3ea6-44f1-b15a-74880de00fdc",
+              "size": 138999,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/55a25fa0-3ea6-44f1-b15a-74880de00fdc/file"
+            }
+          }
+        },
         {
           "year": 2025,
           "group": null,
@@ -233,6 +275,31 @@
       "stream": "computer-science",
       "papers": [
         {
+          "year": 2026,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "0acd09bf-e8ff-4999-8da3-39680ecd64ba",
+              "size": 23410,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/0acd09bf-e8ff-4999-8da3-39680ecd64ba/file"
+            },
+            "objective": {
+              "id": "d8ca03ea-eb44-4072-9601-64272d988eb6",
+              "size": 26142,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/d8ca03ea-eb44-4072-9601-64272d988eb6/file"
+            },
+            "full": {
+              "id": "09bd462f-f7ea-4bf1-a189-1ca117f70d31",
+              "size": 29486,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/09bd462f-f7ea-4bf1-a189-1ca117f70d31/file"
+            }
+          }
+        },
+        {
           "year": 2025,
           "group": null,
           "files": {
@@ -345,6 +412,56 @@
       "name": "English",
       "stream": "pre-medical",
       "papers": [
+        {
+          "year": 2026,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "fad5f465-af5e-47a7-bee1-7c7b542d5a31",
+              "size": 28058,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/fad5f465-af5e-47a7-bee1-7c7b542d5a31/file"
+            },
+            "objective": {
+              "id": "ddbfccb4-bf31-41dc-ad42-a9e5b62f3002",
+              "size": 28827,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/ddbfccb4-bf31-41dc-ad42-a9e5b62f3002/file"
+            },
+            "full": {
+              "id": "fd2c36e3-03fa-4e70-9efa-3c8309afaee2",
+              "size": 35272,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/fd2c36e3-03fa-4e70-9efa-3c8309afaee2/file"
+            }
+          }
+        },
+        {
+          "year": 2026,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "aa13c2ca-35b0-4145-aa19-0908b2661f8b",
+              "size": 29778,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/aa13c2ca-35b0-4145-aa19-0908b2661f8b/file"
+            },
+            "objective": {
+              "id": "2599ce1f-9dbe-4ff8-9cdf-3c4cdf849568",
+              "size": 27000,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/2599ce1f-9dbe-4ff8-9cdf-3c4cdf849568/file"
+            },
+            "full": {
+              "id": "c05bb0d3-2618-4e93-9ec0-b83eacf85504",
+              "size": 36135,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c05bb0d3-2618-4e93-9ec0-b83eacf85504/file"
+            }
+          }
+        },
         {
           "year": 2025,
           "group": {
@@ -517,6 +634,56 @@
       "stream": "pre-medical",
       "papers": [
         {
+          "year": 2026,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "0ac6bf56-dd52-4c0b-80a2-114500de0d3a",
+              "size": 62739,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/0ac6bf56-dd52-4c0b-80a2-114500de0d3a/file"
+            },
+            "objective": {
+              "id": "1949e815-4dc7-451e-8353-1375b0f19b32",
+              "size": 44425,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/1949e815-4dc7-451e-8353-1375b0f19b32/file"
+            },
+            "full": {
+              "id": "dd16e8bb-1c43-4222-aa34-ad737e601c8c",
+              "size": 120766,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/dd16e8bb-1c43-4222-aa34-ad737e601c8c/file"
+            }
+          }
+        },
+        {
+          "year": 2026,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "51becde9-2f1b-4ceb-9bb9-fccdda2daa37",
+              "size": 48353,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/51becde9-2f1b-4ceb-9bb9-fccdda2daa37/file"
+            },
+            "objective": {
+              "id": "723e47f1-534f-406c-ab98-ce50043c4786",
+              "size": 41537,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/723e47f1-534f-406c-ab98-ce50043c4786/file"
+            },
+            "full": {
+              "id": "d83c2187-715e-47bd-90c6-d98340f5f879",
+              "size": 103186,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/d83c2187-715e-47bd-90c6-d98340f5f879/file"
+            }
+          }
+        },
+        {
           "year": 2025,
           "group": {
             "slug": "pre-medical-and-pre-engineering",
@@ -666,6 +833,56 @@
       "name": "Maths",
       "stream": "computer-science",
       "papers": [
+        {
+          "year": 2026,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "d1ce23a8-197f-45ea-b7b2-bed39d9d8779",
+              "size": 36708,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/d1ce23a8-197f-45ea-b7b2-bed39d9d8779/file"
+            },
+            "objective": {
+              "id": "bfdc041e-a5a7-480a-9375-6010f906304b",
+              "size": 147128,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/bfdc041e-a5a7-480a-9375-6010f906304b/file"
+            },
+            "full": {
+              "id": "58888fbd-9fa7-4f8a-8032-89c9940b1df7",
+              "size": 159526,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/58888fbd-9fa7-4f8a-8032-89c9940b1df7/file"
+            }
+          }
+        },
+        {
+          "year": 2026,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "324d9a56-c88b-4bcf-a724-d57a696848d7",
+              "size": 35112,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/324d9a56-c88b-4bcf-a724-d57a696848d7/file"
+            },
+            "objective": {
+              "id": "bb7c6b45-78cc-4015-a434-0676bf0f527b",
+              "size": 143087,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/bb7c6b45-78cc-4015-a434-0676bf0f527b/file"
+            },
+            "full": {
+              "id": "c967c91f-da7c-4ef0-98ff-767ec40a0ee6",
+              "size": 156196,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/c967c91f-da7c-4ef0-98ff-767ec40a0ee6/file"
+            }
+          }
+        },
         {
           "year": 2025,
           "group": {
@@ -838,6 +1055,56 @@
       "stream": "pre-medical",
       "papers": [
         {
+          "year": 2026,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "50c58311-6bbb-4e3b-9871-19ed68421798",
+              "size": 31991,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/50c58311-6bbb-4e3b-9871-19ed68421798/file"
+            },
+            "objective": {
+              "id": "426089b1-c701-4c0b-bed4-7b21e93a837a",
+              "size": 122767,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/426089b1-c701-4c0b-bed4-7b21e93a837a/file"
+            },
+            "full": {
+              "id": "750363f1-70c7-4bcf-8754-a1f0813faa15",
+              "size": 134638,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/750363f1-70c7-4bcf-8754-a1f0813faa15/file"
+            }
+          }
+        },
+        {
+          "year": 2026,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "f6d8cd5a-cdc0-4efb-a74f-cd16e412752a",
+              "size": 29743,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f6d8cd5a-cdc0-4efb-a74f-cd16e412752a/file"
+            },
+            "objective": {
+              "id": "f2b960fd-ca53-4c6a-b612-b104dbb59b4d",
+              "size": 123326,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/f2b960fd-ca53-4c6a-b612-b104dbb59b4d/file"
+            },
+            "full": {
+              "id": "107ca897-8fdd-4204-8abe-7ed1c4fac9cc",
+              "size": 133980,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/107ca897-8fdd-4204-8abe-7ed1c4fac9cc/file"
+            }
+          }
+        },
+        {
           "year": 2025,
           "group": {
             "slug": "pre-medical-and-pre-engineering",
@@ -1009,6 +1276,56 @@
       "stream": "pre-medical",
       "papers": [
         {
+          "year": 2026,
+          "group": {
+            "slug": "pre-medical-and-pre-engineering",
+            "name": "Pre-Medical & Pre-Engineering",
+            "short": "Pre-Med / Pre-Eng"
+          },
+          "files": {
+            "subjective": {
+              "id": "3d127963-4517-45ed-8712-a21f73137be3",
+              "size": 50518,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/3d127963-4517-45ed-8712-a21f73137be3/file"
+            },
+            "objective": {
+              "id": "cfb7e5ee-bbde-4adc-97ff-ca2b32fe0689",
+              "size": 50095,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/cfb7e5ee-bbde-4adc-97ff-ca2b32fe0689/file"
+            },
+            "full": {
+              "id": "78a1bd1c-2de0-4323-b5ab-32cc056a4bca",
+              "size": 114976,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/78a1bd1c-2de0-4323-b5ab-32cc056a4bca/file"
+            }
+          }
+        },
+        {
+          "year": 2026,
+          "group": {
+            "slug": "science-general",
+            "name": "Science General",
+            "short": "Sci. Gen."
+          },
+          "files": {
+            "subjective": {
+              "id": "e9f05dda-92f8-4b70-83a6-6c5a033c5de4",
+              "size": 46833,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/e9f05dda-92f8-4b70-83a6-6c5a033c5de4/file"
+            },
+            "objective": {
+              "id": "53ab2836-dd7c-44b2-b720-5978c9a8a3aa",
+              "size": 46738,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/53ab2836-dd7c-44b2-b720-5978c9a8a3aa/file"
+            },
+            "full": {
+              "id": "9c67aa68-fe89-4d4c-852f-a06b79e326cc",
+              "size": 106932,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/9c67aa68-fe89-4d4c-852f-a06b79e326cc/file"
+            }
+          }
+        },
+        {
           "year": 2025,
           "group": {
             "slug": "pre-medical-and-pre-engineering",
@@ -1158,6 +1475,27 @@
       "name": "Zoology",
       "stream": "pre-medical",
       "papers": [
+        {
+          "year": 2026,
+          "group": null,
+          "files": {
+            "subjective": {
+              "id": "abb510d0-cc62-49b1-ae3c-c5dd287f8ce0",
+              "size": 23785,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/abb510d0-cc62-49b1-ae3c-c5dd287f8ce0/file"
+            },
+            "objective": {
+              "id": "16da6379-08db-448f-91ec-d4ccc5966d74",
+              "size": 26901,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/16da6379-08db-448f-91ec-d4ccc5966d74/file"
+            },
+            "full": {
+              "id": "6c8e1bd2-8c4f-40e8-be95-fc8f0f1ac0f5",
+              "size": 30807,
+              "url": "https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net/api/papers/6c8e1bd2-8c4f-40e8-be95-fc8f0f1ac0f5/file"
+            }
+          }
+        },
         {
           "year": 2025,
           "group": null,

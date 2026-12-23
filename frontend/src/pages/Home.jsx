@@ -4,6 +4,7 @@ import StreamsSection from '../components/StreamsSection/StreamsSection.jsx';
 import { useSeo } from '../hooks/useSeo.js';
 import { warmUpApi } from '../api/config.js';
 import { SITE } from '../seo/context.js';
+import Explore from '../components/Explore/Explore.jsx';
 
 export default function Home() {
   useEffect(() => { void warmUpApi(); }, []);
@@ -19,6 +20,7 @@ export default function Home() {
     <>
       <Hero />
       <StreamsSection />
+      <Explore />
     </>
   );
 }

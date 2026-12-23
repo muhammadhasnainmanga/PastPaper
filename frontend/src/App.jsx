@@ -1,22 +1,18 @@
-import { useEffect } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
+import SmoothScroll from './components/SmoothScroll.jsx';
 import Background from './components/Background/Background.jsx';
 import Navbar from './components/Navbar/Navbar.jsx';
 import Footer from './components/Footer/Footer.jsx';
+import FAQ from './components/FAQ/FAQ.jsx';
 import Home from './pages/Home.jsx';
 import PastPapers from './pages/PastPapers.jsx';
 import PaperResults from './pages/PaperResults.jsx';
 import Developer from './pages/Developer.jsx';
 import Books from './pages/Books.jsx';
+import Notes, { LegacyNotesResults, NotesResults } from './pages/Notes.jsx';
 import Quiz from './pages/Quiz.jsx';
 import QuizPlay from './pages/QuizPlay.jsx';
 import { ClassPapers, SubjectPapers, NotFound } from './pages/StudyPages.jsx';
-
-function ScrollToTop() {
-  const { pathname } = useLocation();
-  useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
-  return null;
-}
 
 export default function App() {
   const location = useLocation();
@@ -24,7 +20,7 @@ export default function App() {
     <>
       <Background />
       <div className="app">
-        <ScrollToTop />
+        <SmoothScroll />
         <Navbar />
         <main key={location.pathname} className="page">
           <Routes>
@@ -37,10 +33,17 @@ export default function App() {
             <Route path="/papers/results" element={<PaperResults />} />
             <Route path="/developer" element={<Developer />} />
             <Route path="/books" element={<Books />} />
+            <Route path="/books/:classLevel" element={<Books />} />
+            <Route path="/notes" element={<Notes />} />
+            <Route path="/notes/results" element={<LegacyNotesResults />} />
+            <Route path="/notes/:classLevel/:subjectSlug" element={<NotesResults />} />
+            <Route path="/notes/:classLevel/:subjectSlug/:view" element={<NotesResults />} />
             <Route path="/quiz" element={<Quiz />} />
+            <Route path="/quiz/:classLevel/:subjectSlug" element={<Quiz />} />
             <Route path="/quiz/play" element={<QuizPlay />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
+          <FAQ key={location.pathname} />
         </main>
         <Footer />
       </div>
