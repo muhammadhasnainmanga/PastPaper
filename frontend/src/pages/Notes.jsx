@@ -104,20 +104,9 @@ export default function Notes() {
   );
 }
 
-const sampleItems = (subject, type, level) => type === 'full'
-  ? [{ title: `${subject} Complete Notes`, chapter: null, sample: true, pdf: '/notes-samples/full-notes.pdf',
-    cover: level === '11' && subject === 'Physics' ? '/notes-samples/full-cover.png' : null }]
-  : [1, 2, 3].map((chapter) => ({
-    title: `${subject} · Chapter ${chapter}`,
-    chapter,
-    sample: true,
-    pdf: '/notes-samples/chapter-notes.pdf',
-    cover: level === '11' && subject === 'Physics' && chapter === 1 ? '/notes-samples/chapter-cover.png' : null,
-  }));
-
 function NoteCard({ item, level, subject }) {
-  const viewUrl = item.sample ? item.pdf : noteOpenUrl(item.id);
-  const downloadUrl = item.sample ? item.pdf : noteDownloadUrl(item.id);
+  const viewUrl = noteOpenUrl(item.id);
+  const downloadUrl = noteDownloadUrl(item.id);
   const detail = item.chapter ? `Chapter ${item.chapter}` : 'Full subject';
   const title = item.chapter
     ? `${/^chapter\s*\d+\b/i.test(item.title) ? item.title : `Chapter ${item.chapter}: ${item.title}`}${/notes pdf$/i.test(item.title) ? '' : ' — Notes PDF'}`
@@ -128,18 +117,18 @@ function NoteCard({ item, level, subject }) {
         {item.cover ? <img className="bcard__cover ncard__image" src={item.cover} alt="" loading="lazy" /> : <span className="ncard__cover">
           <span className="ncard__cover-top">PASTPAPER <span>NOTES</span></span>
           <span className="ncard__cover-main"><small>CLASS {level}</small><strong>{subject}</strong><span>{item.title}</span></span>
-          <span className="ncard__cover-bottom">{item.sample ? 'SAMPLE PREVIEW' : detail.toUpperCase()}</span>
+          <span className="ncard__cover-bottom">{detail.toUpperCase()}</span>
         </span>}
       </a>
       <div className="bcard__info">
         <h3 className="bcard__title">{title}</h3>
-        <p className="bcard__meta">{detail}{item.sample ? ' · sample PDF' : ''}</p>
+        <p className="bcard__meta">{detail}</p>
       </div>
       <div className="bbtn">
         <a className="bbtn__open" href={viewUrl} target="_blank" rel="noopener noreferrer" aria-label={`View ${item.title} PDF`}>
           <span>View</span><span className="bbtn__eye" aria-hidden="true"><EyeIcon width={19} height={19} /></span>
         </a>
-        <a className="bbtn__dl" href={downloadUrl} {...(item.sample ? { download: `${slug(item.title)}-sample.pdf` } : {})} aria-label={`Download ${item.title} PDF`} title="Download PDF">
+        <a className="bbtn__dl" href={downloadUrl} aria-label={`Download ${item.title} PDF`} title="Download PDF">
           <DownloadIcon width={18} height={18} />
         </a>
       </div>
@@ -181,9 +170,7 @@ export function NotesResults() {
       subject: slug(selection.subject), type: selection.type.value, signal: ctrl.signal })
       .then((data) => setNotesState({ status: 'ready', items: data.items }))
       .catch((err) => {
-        if (err.name !== 'AbortError') setNotesState(import.meta.env.DEV
-          ? { status: 'demo', items: sampleItems(selection.subject, selection.type.value, selection.level) }
-          : { status: 'error', items: [] });
+        if (err.name !== 'AbortError') setNotesState({ status: 'error', items: [] });
       });
     return () => ctrl.abort();
     // The selection is represented by fetchKey; object identity changes with URL params.

@@ -29,7 +29,5 @@ books-data
 .notes-data
 notes-data/*.pdf
 notes-data/cover/
-docs/screenshots/
-tmp/seo-screenshots/
 .papers-data-original
 papers-data-original
