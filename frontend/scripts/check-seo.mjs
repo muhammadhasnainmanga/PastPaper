@@ -25,7 +25,8 @@ for (const url of urls) {
       assert.equal(html.split(`href="${href}"`).length - 1, 1, `Explore link missing or duplicated: ${href}`);
     }
   } else if (['/papers', '/notes', '/quiz', '/papers/class-11', '/papers/class-12', '/books/class-11', '/books/class-12'].includes(path) || /^\/quiz\/class-(11|12)\/[a-z-]+$/.test(path)) {
-    assert.equal((html.match(/class="faq__item"/g) || []).length, 4, `Expected four prerendered FAQs: ${url}`);
+    const expectedFaqs = path === '/notes' || path.startsWith('/books/') ? 8 : 4;
+    assert.equal((html.match(/class="faq__item"/g) || []).length, expectedFaqs, `Expected ${expectedFaqs} prerendered FAQs: ${url}`);
     assert.ok(!html.includes('Explore PastPaper'), `Explore should only appear on homepage: ${url}`);
   } else if (/\/papers\/class-\d+\//.test(path)) {
     assert.ok(!html.includes('class="container faq"'), `Paper display page must not show FAQs: ${url}`);

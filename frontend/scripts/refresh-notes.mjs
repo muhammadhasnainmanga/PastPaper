@@ -17,5 +17,5 @@ for (let i = 0; i < jobs.length; i += 6) {
     } catch { /* Notes may not have been published yet. */ }
   }));
 }
-await writeFile('src/data/notesSnapshot.json', `${JSON.stringify(snapshot, null, 2)}\n`);
+await writeFile('src/data/notesSnapshot.json', `${JSON.stringify(Object.fromEntries(Object.entries(snapshot).sort(([a], [b]) => a.localeCompare(b))), null, 2)}\n`);
 console.log(`Refreshed ${Object.keys(snapshot).length} note lists for prerendering.`);

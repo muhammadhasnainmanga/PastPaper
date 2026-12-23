@@ -16,6 +16,7 @@ try {
       snapshot.sets[`${level}/${slug}`] = (await response.json()).items;
     }));
   }
+  snapshot.sets = Object.fromEntries(Object.entries(snapshot.sets).sort(([a], [b]) => a.localeCompare(b)));
   await writeFile('src/data/quizSnapshot.json', `${JSON.stringify(snapshot, null, 2)}\n`);
   console.log('Refreshed quiz subjects and sets for prerendering.');
 } catch (error) {

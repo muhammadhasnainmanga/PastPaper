@@ -57,16 +57,6 @@
       "cover": "/api/notes/e76779e1-381b-46a4-8ca3-721dccfba613/cover"
     }
   ],
-  "11/zoology/full": [
-    {
-      "id": "675775a6-90a8-46e1-a7c9-5870a347cee7",
-      "title": "Zoology Complete Notes",
-      "classLevel": 11,
-      "chapter": null,
-      "size": 482262,
-      "cover": "/api/notes/675775a6-90a8-46e1-a7c9-5870a347cee7/cover"
-    }
-  ],
   "11/botany/full": [
     {
       "id": "8026b6f4-3fec-4ae9-a225-3b822cfe840b",
@@ -75,198 +65,6 @@
       "chapter": null,
       "size": 472482,
       "cover": "/api/notes/8026b6f4-3fec-4ae9-a225-3b822cfe840b/cover"
-    }
-  ],
-  "11/zoology/chapter": [
-    {
-      "id": "57dcced5-fee2-4a15-aca6-f18acf828693",
-      "title": "Biological Molecules",
-      "classLevel": 11,
-      "chapter": 1,
-      "size": 71492,
-      "cover": "/api/notes/57dcced5-fee2-4a15-aca6-f18acf828693/cover"
-    },
-    {
-      "id": "4cdb02fb-7195-4a7b-a615-d00bcb006d68",
-      "title": "Enzymes",
-      "classLevel": 11,
-      "chapter": 2,
-      "size": 60375,
-      "cover": "/api/notes/4cdb02fb-7195-4a7b-a615-d00bcb006d68/cover"
-    },
-    {
-      "id": "bb16a8d2-297b-461a-9362-77a8d6216ed0",
-      "title": "Diversity Among Animals",
-      "classLevel": 11,
-      "chapter": 9,
-      "size": 79117,
-      "cover": "/api/notes/bb16a8d2-297b-461a-9362-77a8d6216ed0/cover"
-    },
-    {
-      "id": "0f6a8c28-aea9-46fd-90de-87d433f9245e",
-      "title": "Holozoic Nutrition",
-      "classLevel": 11,
-      "chapter": 11,
-      "size": 71928,
-      "cover": "/api/notes/0f6a8c28-aea9-46fd-90de-87d433f9245e/cover"
-    },
-    {
-      "id": "c0155b74-6d81-450c-b01a-aa529bd03508",
-      "title": "Circulation",
-      "classLevel": 11,
-      "chapter": 12,
-      "size": 70176,
-      "cover": "/api/notes/c0155b74-6d81-450c-b01a-aa529bd03508/cover"
-    },
-    {
-      "id": "a51eb2fa-2f64-4d36-b0ad-df695e2b98d4",
-      "title": "Immunity",
-      "classLevel": 11,
-      "chapter": 13,
-      "size": 71292,
-      "cover": "/api/notes/a51eb2fa-2f64-4d36-b0ad-df695e2b98d4/cover"
-    },
-    {
-      "id": "090cb417-127a-4f89-915b-a39d9fc30be4",
-      "title": "Gaseous Exchange",
-      "classLevel": 11,
-      "chapter": 14,
-      "size": 68377,
-      "cover": "/api/notes/090cb417-127a-4f89-915b-a39d9fc30be4/cover"
-    }
-  ],
-  "11/physics/full": [
-    {
-      "id": "0d8e7fc2-068e-44b5-a842-845dc778ee2a",
-      "title": "Physics Complete Notes",
-      "classLevel": 11,
-      "chapter": null,
-      "size": 876222,
-      "cover": "/api/notes/0d8e7fc2-068e-44b5-a842-845dc778ee2a/cover"
-    }
-  ],
-  "11/physics/chapter": [
-    {
-      "id": "6d1cb662-831f-4a6f-ae86-fb053a8c3e37",
-      "title": "Physics and Measurements",
-      "classLevel": 11,
-      "chapter": 1,
-      "size": 116372,
-      "cover": "/api/notes/6d1cb662-831f-4a6f-ae86-fb053a8c3e37/cover"
-    },
-    {
-      "id": "d183b609-0e5b-45cd-984b-6d921ba24b1f",
-      "title": "Kinematics",
-      "classLevel": 11,
-      "chapter": 2,
-      "size": 66362,
-      "cover": "/api/notes/d183b609-0e5b-45cd-984b-6d921ba24b1f/cover"
-    },
-    {
-      "id": "6ef85e66-001a-484d-892a-da5b1de0acb0",
-      "title": "Dynamics",
-      "classLevel": 11,
-      "chapter": 3,
-      "size": 66775,
-      "cover": "/api/notes/6ef85e66-001a-484d-892a-da5b1de0acb0/cover"
-    },
-    {
-      "id": "06bf785f-b4f9-43a1-a65e-4a5d938c5e69",
-      "title": "Rotational and Circular Motion",
-      "classLevel": 11,
-      "chapter": 4,
-      "size": 76261,
-      "cover": "/api/notes/06bf785f-b4f9-43a1-a65e-4a5d938c5e69/cover"
-    },
-    {
-      "id": "d7735493-05f1-4e6c-a3cf-31ebf2f3b815",
-      "title": "Work Energy and Power",
-      "classLevel": 11,
-      "chapter": 5,
-      "size": 71682,
-      "cover": "/api/notes/d7735493-05f1-4e6c-a3cf-31ebf2f3b815/cover"
-    },
-    {
-      "id": "33680bbb-b09c-4b78-bb4c-bb5f50f29f06",
-      "title": "Fluid Statics",
-      "classLevel": 11,
-      "chapter": 6,
-      "size": 48120,
-      "cover": "/api/notes/33680bbb-b09c-4b78-bb4c-bb5f50f29f06/cover"
-    },
-    {
-      "id": "d414c375-b1b0-4544-93ed-e057cb941096",
-      "title": "Fluid Dynamics",
-      "classLevel": 11,
-      "chapter": 7,
-      "size": 50923,
-      "cover": "/api/notes/d414c375-b1b0-4544-93ed-e057cb941096/cover"
-    },
-    {
-      "id": "afb4c778-86db-47b9-950e-9706d7f9df3e",
-      "title": "Electric Fields",
-      "classLevel": 11,
-      "chapter": 8,
-      "size": 28029,
-      "cover": "/api/notes/afb4c778-86db-47b9-950e-9706d7f9df3e/cover"
-    },
-    {
-      "id": "8f4cdb62-b152-4175-bca4-c7eba7204eed",
-      "title": "Capacitors",
-      "classLevel": 11,
-      "chapter": 9,
-      "size": 19909,
-      "cover": "/api/notes/8f4cdb62-b152-4175-bca4-c7eba7204eed/cover"
-    },
-    {
-      "id": "4752dc1e-8312-4f58-8102-10501cf01284",
-      "title": "Dc Circuits",
-      "classLevel": 11,
-      "chapter": 10,
-      "size": 82788,
-      "cover": "/api/notes/4752dc1e-8312-4f58-8102-10501cf01284/cover"
-    },
-    {
-      "id": "020479b0-d142-4a5f-836b-32720cab9555",
-      "title": "Oscillations",
-      "classLevel": 11,
-      "chapter": 11,
-      "size": 69484,
-      "cover": "/api/notes/020479b0-d142-4a5f-836b-32720cab9555/cover"
-    },
-    {
-      "id": "33b2b78c-ad4c-472d-9271-8399981540f2",
-      "title": "Acoustics",
-      "classLevel": 11,
-      "chapter": 12,
-      "size": 70818,
-      "cover": "/api/notes/33b2b78c-ad4c-472d-9271-8399981540f2/cover"
-    },
-    {
-      "id": "106ebee5-1175-45f8-8e5c-31a68f4614fa",
-      "title": "Physical Optics",
-      "classLevel": 11,
-      "chapter": 13,
-      "size": 74682,
-      "cover": "/api/notes/106ebee5-1175-45f8-8e5c-31a68f4614fa/cover"
-    },
-    {
-      "id": "b7279d72-9687-4fa9-9ab5-9fc11952bc67",
-      "title": "Communication",
-      "classLevel": 11,
-      "chapter": 14,
-      "size": 56520,
-      "cover": "/api/notes/b7279d72-9687-4fa9-9ab5-9fc11952bc67/cover"
-    }
-  ],
-  "11/chemistry/full": [
-    {
-      "id": "a4faa49c-c8d6-486a-b831-5e0db38c6574",
-      "title": "Chemistry Complete Notes",
-      "classLevel": 11,
-      "chapter": null,
-      "size": 719806,
-      "cover": "/api/notes/a4faa49c-c8d6-486a-b831-5e0db38c6574/cover"
     }
   ],
   "11/chemistry/chapter": [
@@ -365,6 +163,76 @@
       "chapter": 12,
       "size": 56577,
       "cover": "/api/notes/d4ec0cb5-f4e7-429c-9c86-7192be409468/cover"
+    }
+  ],
+  "11/chemistry/full": [
+    {
+      "id": "a4faa49c-c8d6-486a-b831-5e0db38c6574",
+      "title": "Chemistry Complete Notes",
+      "classLevel": 11,
+      "chapter": null,
+      "size": 719806,
+      "cover": "/api/notes/a4faa49c-c8d6-486a-b831-5e0db38c6574/cover"
+    }
+  ],
+  "11/computer-science/chapter": [
+    {
+      "id": "edf9ceb0-4ed4-4dad-9278-fa824cdc80cf",
+      "title": "Computer Systems",
+      "classLevel": 11,
+      "chapter": 1,
+      "size": 32008,
+      "cover": "/api/notes/edf9ceb0-4ed4-4dad-9278-fa824cdc80cf/cover"
+    },
+    {
+      "id": "f07e4cf4-ebc4-4ee2-a5cd-b169858a7aac",
+      "title": "Computational Thinking and Algorithm",
+      "classLevel": 11,
+      "chapter": 2,
+      "size": 51913,
+      "cover": "/api/notes/f07e4cf4-ebc4-4ee2-a5cd-b169858a7aac/cover"
+    },
+    {
+      "id": "bfa41c90-24a5-48f2-9829-f5e74667fbfd",
+      "title": "Programming Fundamentals",
+      "classLevel": 11,
+      "chapter": 3,
+      "size": 70628,
+      "cover": "/api/notes/bfa41c90-24a5-48f2-9829-f5e74667fbfd/cover"
+    },
+    {
+      "id": "2c2a7a4a-1139-49b9-8058-c14816312fea",
+      "title": "Data and Analysis",
+      "classLevel": 11,
+      "chapter": 4,
+      "size": 39911,
+      "cover": "/api/notes/2c2a7a4a-1139-49b9-8058-c14816312fea/cover"
+    },
+    {
+      "id": "9cfc83f0-7e48-4047-80be-3858497c68a6",
+      "title": "Applications and Impacts of Computing",
+      "classLevel": 11,
+      "chapter": 5,
+      "size": 40788,
+      "cover": "/api/notes/9cfc83f0-7e48-4047-80be-3858497c68a6/cover"
+    },
+    {
+      "id": "a07a6877-a044-45f1-83a7-6af34546d9fc",
+      "title": "Digital Literacy",
+      "classLevel": 11,
+      "chapter": 6,
+      "size": 36019,
+      "cover": "/api/notes/a07a6877-a044-45f1-83a7-6af34546d9fc/cover"
+    }
+  ],
+  "11/computer-science/full": [
+    {
+      "id": "a03292ac-49dc-4721-b41e-65ecbe496313",
+      "title": "Computer Science Complete Notes",
+      "classLevel": 11,
+      "chapter": null,
+      "size": 263151,
+      "cover": "/api/notes/a03292ac-49dc-4721-b41e-65ecbe496313/cover"
     }
   ],
   "11/english/chapter": [
@@ -521,14 +389,290 @@
       "cover": "/api/notes/04f187dc-65c1-4f0f-9827-d4c22d12c679/cover"
     }
   ],
-  "11/urdu/full": [
+  "11/english/full": [
     {
-      "id": "1e80ab95-7c7e-40f9-a522-a7a81c4b4e22",
-      "title": "Urdu Complete Notes",
+      "id": "06627ced-f6cc-4805-8571-4f135bd8c327",
+      "title": "English Complete Notes",
       "classLevel": 11,
       "chapter": null,
-      "size": 12555388,
-      "cover": "/api/notes/1e80ab95-7c7e-40f9-a522-a7a81c4b4e22/cover"
+      "size": 2162878,
+      "cover": "/api/notes/06627ced-f6cc-4805-8571-4f135bd8c327/cover"
+    }
+  ],
+  "11/islamiyat/chapter": [
+    {
+      "id": "06157e41-6655-4212-910b-29ca99967c36",
+      "title": "Holy Quran",
+      "classLevel": 11,
+      "chapter": 1,
+      "size": 339948,
+      "cover": "/api/notes/06157e41-6655-4212-910b-29ca99967c36/cover"
+    },
+    {
+      "id": "13cccdf6-6ac1-4251-a009-b6990b4b272b",
+      "title": "Hadith",
+      "classLevel": 11,
+      "chapter": 2,
+      "size": 207560,
+      "cover": "/api/notes/13cccdf6-6ac1-4251-a009-b6990b4b272b/cover"
+    },
+    {
+      "id": "38dfa32e-091f-4155-b156-ee6763f380c0",
+      "title": "Thematic Study",
+      "classLevel": 11,
+      "chapter": 3,
+      "size": 231473,
+      "cover": "/api/notes/38dfa32e-091f-4155-b156-ee6763f380c0/cover"
+    },
+    {
+      "id": "5567f448-7913-49df-aa2c-b71895436d4e",
+      "title": "Mashahir",
+      "classLevel": 11,
+      "chapter": 4,
+      "size": 201541,
+      "cover": "/api/notes/5567f448-7913-49df-aa2c-b71895436d4e/cover"
+    }
+  ],
+  "11/islamiyat/full": [
+    {
+      "id": "c280be60-9bcb-456e-ba97-af5ab43d55d4",
+      "title": "Islamiyat Complete Notes",
+      "classLevel": 11,
+      "chapter": null,
+      "size": 976461,
+      "cover": "/api/notes/c280be60-9bcb-456e-ba97-af5ab43d55d4/cover"
+    }
+  ],
+  "11/maths/chapter": [
+    {
+      "id": "68c1c4b4-be1b-4d3a-bfae-6f03172b5d15",
+      "title": "Complex Numbers Adamjee",
+      "classLevel": 11,
+      "chapter": 1,
+      "size": 7478195,
+      "cover": "/api/notes/68c1c4b4-be1b-4d3a-bfae-6f03172b5d15/cover"
+    },
+    {
+      "id": "ab84c8c6-9579-45c2-a2bc-a98a84281913",
+      "title": "Matrices and Determinants Adamjee",
+      "classLevel": 11,
+      "chapter": 2,
+      "size": 6089840,
+      "cover": "/api/notes/ab84c8c6-9579-45c2-a2bc-a98a84281913/cover"
+    },
+    {
+      "id": "7adc7d02-8328-4329-b95e-44ffbf88328d",
+      "title": "Vectors Adamjee",
+      "classLevel": 11,
+      "chapter": 3,
+      "size": 4962444,
+      "cover": "/api/notes/7adc7d02-8328-4329-b95e-44ffbf88328d/cover"
+    },
+    {
+      "id": "4d650137-8380-48b4-abae-77d1aab380b6",
+      "title": "Sequences and Series Adamjee",
+      "classLevel": 11,
+      "chapter": 4,
+      "size": 6155786,
+      "cover": "/api/notes/4d650137-8380-48b4-abae-77d1aab380b6/cover"
+    },
+    {
+      "id": "d063e1cc-557d-4181-9dce-f26aaa136aeb",
+      "title": "Miscellaneous Series Adamjee",
+      "classLevel": 11,
+      "chapter": 5,
+      "size": 4286473,
+      "cover": "/api/notes/d063e1cc-557d-4181-9dce-f26aaa136aeb/cover"
+    },
+    {
+      "id": "90c95fa1-7d00-4f9f-b15b-4c66f19bdf0d",
+      "title": "Permutation Combination and Probability Adamjee",
+      "classLevel": 11,
+      "chapter": 6,
+      "size": 5341809,
+      "cover": "/api/notes/90c95fa1-7d00-4f9f-b15b-4c66f19bdf0d/cover"
+    },
+    {
+      "id": "9c3ff751-67d6-4988-8b13-3b3327a97c98",
+      "title": "Mathematical Induction and Binomial Theorem Adamjee",
+      "classLevel": 11,
+      "chapter": 7,
+      "size": 6594765,
+      "cover": "/api/notes/9c3ff751-67d6-4988-8b13-3b3327a97c98/cover"
+    },
+    {
+      "id": "1e78a64e-f9d7-480c-8008-b120f078ba12",
+      "title": "Functions and Graphs Adamjee",
+      "classLevel": 11,
+      "chapter": 8,
+      "size": 4952691,
+      "cover": "/api/notes/1e78a64e-f9d7-480c-8008-b120f078ba12/cover"
+    },
+    {
+      "id": "ec16d99e-0353-4835-b31f-39cb9e43fb15",
+      "title": "Linear Programming Adamjee",
+      "classLevel": 11,
+      "chapter": 9,
+      "size": 3408886,
+      "cover": "/api/notes/ec16d99e-0353-4835-b31f-39cb9e43fb15/cover"
+    },
+    {
+      "id": "d5b45986-1442-4d2e-bbd1-7d22b49e5d5a",
+      "title": "Trigonometric Identities of Sum and Difference of Angles Adamjee",
+      "classLevel": 11,
+      "chapter": 10,
+      "size": 4812044,
+      "cover": "/api/notes/d5b45986-1442-4d2e-bbd1-7d22b49e5d5a/cover"
+    },
+    {
+      "id": "17089c35-5ecf-4d4c-afee-448d7400be4b",
+      "title": "Application of Trigonometry Adamjee",
+      "classLevel": 11,
+      "chapter": 11,
+      "size": 5362580,
+      "cover": "/api/notes/17089c35-5ecf-4d4c-afee-448d7400be4b/cover"
+    },
+    {
+      "id": "89b43153-5e58-4a52-a936-2f70167abd72",
+      "title": "Graphs of Trigonometric and Inverse Trigonometric Functions Adamjee",
+      "classLevel": 11,
+      "chapter": 12,
+      "size": 6192414,
+      "cover": "/api/notes/89b43153-5e58-4a52-a936-2f70167abd72/cover"
+    }
+  ],
+  "11/maths/full": [
+    {
+      "id": "ce96328f-02b7-4579-bd21-8dc72276e0ca",
+      "title": "Maths Complete Notes",
+      "classLevel": 11,
+      "chapter": null,
+      "size": 65624572,
+      "cover": "/api/notes/ce96328f-02b7-4579-bd21-8dc72276e0ca/cover"
+    }
+  ],
+  "11/physics/chapter": [
+    {
+      "id": "6d1cb662-831f-4a6f-ae86-fb053a8c3e37",
+      "title": "Physics and Measurements",
+      "classLevel": 11,
+      "chapter": 1,
+      "size": 116372,
+      "cover": "/api/notes/6d1cb662-831f-4a6f-ae86-fb053a8c3e37/cover"
+    },
+    {
+      "id": "d183b609-0e5b-45cd-984b-6d921ba24b1f",
+      "title": "Kinematics",
+      "classLevel": 11,
+      "chapter": 2,
+      "size": 66362,
+      "cover": "/api/notes/d183b609-0e5b-45cd-984b-6d921ba24b1f/cover"
+    },
+    {
+      "id": "6ef85e66-001a-484d-892a-da5b1de0acb0",
+      "title": "Dynamics",
+      "classLevel": 11,
+      "chapter": 3,
+      "size": 66775,
+      "cover": "/api/notes/6ef85e66-001a-484d-892a-da5b1de0acb0/cover"
+    },
+    {
+      "id": "06bf785f-b4f9-43a1-a65e-4a5d938c5e69",
+      "title": "Rotational and Circular Motion",
+      "classLevel": 11,
+      "chapter": 4,
+      "size": 76261,
+      "cover": "/api/notes/06bf785f-b4f9-43a1-a65e-4a5d938c5e69/cover"
+    },
+    {
+      "id": "d7735493-05f1-4e6c-a3cf-31ebf2f3b815",
+      "title": "Work Energy and Power",
+      "classLevel": 11,
+      "chapter": 5,
+      "size": 71682,
+      "cover": "/api/notes/d7735493-05f1-4e6c-a3cf-31ebf2f3b815/cover"
+    },
+    {
+      "id": "33680bbb-b09c-4b78-bb4c-bb5f50f29f06",
+      "title": "Fluid Statics",
+      "classLevel": 11,
+      "chapter": 6,
+      "size": 48120,
+      "cover": "/api/notes/33680bbb-b09c-4b78-bb4c-bb5f50f29f06/cover"
+    },
+    {
+      "id": "d414c375-b1b0-4544-93ed-e057cb941096",
+      "title": "Fluid Dynamics",
+      "classLevel": 11,
+      "chapter": 7,
+      "size": 50923,
+      "cover": "/api/notes/d414c375-b1b0-4544-93ed-e057cb941096/cover"
+    },
+    {
+      "id": "afb4c778-86db-47b9-950e-9706d7f9df3e",
+      "title": "Electric Fields",
+      "classLevel": 11,
+      "chapter": 8,
+      "size": 28029,
+      "cover": "/api/notes/afb4c778-86db-47b9-950e-9706d7f9df3e/cover"
+    },
+    {
+      "id": "8f4cdb62-b152-4175-bca4-c7eba7204eed",
+      "title": "Capacitors",
+      "classLevel": 11,
+      "chapter": 9,
+      "size": 19909,
+      "cover": "/api/notes/8f4cdb62-b152-4175-bca4-c7eba7204eed/cover"
+    },
+    {
+      "id": "4752dc1e-8312-4f58-8102-10501cf01284",
+      "title": "Dc Circuits",
+      "classLevel": 11,
+      "chapter": 10,
+      "size": 82788,
+      "cover": "/api/notes/4752dc1e-8312-4f58-8102-10501cf01284/cover"
+    },
+    {
+      "id": "020479b0-d142-4a5f-836b-32720cab9555",
+      "title": "Oscillations",
+      "classLevel": 11,
+      "chapter": 11,
+      "size": 69484,
+      "cover": "/api/notes/020479b0-d142-4a5f-836b-32720cab9555/cover"
+    },
+    {
+      "id": "33b2b78c-ad4c-472d-9271-8399981540f2",
+      "title": "Acoustics",
+      "classLevel": 11,
+      "chapter": 12,
+      "size": 70818,
+      "cover": "/api/notes/33b2b78c-ad4c-472d-9271-8399981540f2/cover"
+    },
+    {
+      "id": "106ebee5-1175-45f8-8e5c-31a68f4614fa",
+      "title": "Physical Optics",
+      "classLevel": 11,
+      "chapter": 13,
+      "size": 74682,
+      "cover": "/api/notes/106ebee5-1175-45f8-8e5c-31a68f4614fa/cover"
+    },
+    {
+      "id": "b7279d72-9687-4fa9-9ab5-9fc11952bc67",
+      "title": "Communication",
+      "classLevel": 11,
+      "chapter": 14,
+      "size": 56520,
+      "cover": "/api/notes/b7279d72-9687-4fa9-9ab5-9fc11952bc67/cover"
+    }
+  ],
+  "11/physics/full": [
+    {
+      "id": "0d8e7fc2-068e-44b5-a842-845dc778ee2a",
+      "title": "Physics Complete Notes",
+      "classLevel": 11,
+      "chapter": null,
+      "size": 876222,
+      "cover": "/api/notes/0d8e7fc2-068e-44b5-a842-845dc778ee2a/cover"
     }
   ],
   "11/urdu/chapter": [
@@ -885,226 +1029,82 @@
       "cover": "/api/notes/286fc1d5-2912-4764-8e4a-ec1de28a64cd/cover"
     }
   ],
-  "11/english/full": [
+  "11/urdu/full": [
     {
-      "id": "06627ced-f6cc-4805-8571-4f135bd8c327",
-      "title": "English Complete Notes",
+      "id": "1e80ab95-7c7e-40f9-a522-a7a81c4b4e22",
+      "title": "Urdu Complete Notes",
       "classLevel": 11,
       "chapter": null,
-      "size": 2162878,
-      "cover": "/api/notes/06627ced-f6cc-4805-8571-4f135bd8c327/cover"
+      "size": 12555388,
+      "cover": "/api/notes/1e80ab95-7c7e-40f9-a522-a7a81c4b4e22/cover"
     }
   ],
-  "11/computer-science/chapter": [
+  "11/zoology/chapter": [
     {
-      "id": "edf9ceb0-4ed4-4dad-9278-fa824cdc80cf",
-      "title": "Computer Systems",
+      "id": "57dcced5-fee2-4a15-aca6-f18acf828693",
+      "title": "Biological Molecules",
       "classLevel": 11,
       "chapter": 1,
-      "size": 32008,
-      "cover": "/api/notes/edf9ceb0-4ed4-4dad-9278-fa824cdc80cf/cover"
+      "size": 71492,
+      "cover": "/api/notes/57dcced5-fee2-4a15-aca6-f18acf828693/cover"
     },
     {
-      "id": "f07e4cf4-ebc4-4ee2-a5cd-b169858a7aac",
-      "title": "Computational Thinking and Algorithm",
+      "id": "4cdb02fb-7195-4a7b-a615-d00bcb006d68",
+      "title": "Enzymes",
       "classLevel": 11,
       "chapter": 2,
-      "size": 51913,
-      "cover": "/api/notes/f07e4cf4-ebc4-4ee2-a5cd-b169858a7aac/cover"
+      "size": 60375,
+      "cover": "/api/notes/4cdb02fb-7195-4a7b-a615-d00bcb006d68/cover"
     },
     {
-      "id": "bfa41c90-24a5-48f2-9829-f5e74667fbfd",
-      "title": "Programming Fundamentals",
-      "classLevel": 11,
-      "chapter": 3,
-      "size": 70628,
-      "cover": "/api/notes/bfa41c90-24a5-48f2-9829-f5e74667fbfd/cover"
-    },
-    {
-      "id": "2c2a7a4a-1139-49b9-8058-c14816312fea",
-      "title": "Data and Analysis",
-      "classLevel": 11,
-      "chapter": 4,
-      "size": 39911,
-      "cover": "/api/notes/2c2a7a4a-1139-49b9-8058-c14816312fea/cover"
-    },
-    {
-      "id": "9cfc83f0-7e48-4047-80be-3858497c68a6",
-      "title": "Applications and Impacts of Computing",
-      "classLevel": 11,
-      "chapter": 5,
-      "size": 40788,
-      "cover": "/api/notes/9cfc83f0-7e48-4047-80be-3858497c68a6/cover"
-    },
-    {
-      "id": "a07a6877-a044-45f1-83a7-6af34546d9fc",
-      "title": "Digital Literacy",
-      "classLevel": 11,
-      "chapter": 6,
-      "size": 36019,
-      "cover": "/api/notes/a07a6877-a044-45f1-83a7-6af34546d9fc/cover"
-    }
-  ],
-  "11/islamiyat/full": [
-    {
-      "id": "c280be60-9bcb-456e-ba97-af5ab43d55d4",
-      "title": "Islamiyat Complete Notes",
-      "classLevel": 11,
-      "chapter": null,
-      "size": 976461,
-      "cover": "/api/notes/c280be60-9bcb-456e-ba97-af5ab43d55d4/cover"
-    }
-  ],
-  "11/islamiyat/chapter": [
-    {
-      "id": "06157e41-6655-4212-910b-29ca99967c36",
-      "title": "Holy Quran",
-      "classLevel": 11,
-      "chapter": 1,
-      "size": 339948,
-      "cover": "/api/notes/06157e41-6655-4212-910b-29ca99967c36/cover"
-    },
-    {
-      "id": "13cccdf6-6ac1-4251-a009-b6990b4b272b",
-      "title": "Hadith",
-      "classLevel": 11,
-      "chapter": 2,
-      "size": 207560,
-      "cover": "/api/notes/13cccdf6-6ac1-4251-a009-b6990b4b272b/cover"
-    },
-    {
-      "id": "38dfa32e-091f-4155-b156-ee6763f380c0",
-      "title": "Thematic Study",
-      "classLevel": 11,
-      "chapter": 3,
-      "size": 231473,
-      "cover": "/api/notes/38dfa32e-091f-4155-b156-ee6763f380c0/cover"
-    },
-    {
-      "id": "5567f448-7913-49df-aa2c-b71895436d4e",
-      "title": "Mashahir",
-      "classLevel": 11,
-      "chapter": 4,
-      "size": 201541,
-      "cover": "/api/notes/5567f448-7913-49df-aa2c-b71895436d4e/cover"
-    }
-  ],
-  "11/maths/full": [
-    {
-      "id": "ce96328f-02b7-4579-bd21-8dc72276e0ca",
-      "title": "Maths Complete Notes",
-      "classLevel": 11,
-      "chapter": null,
-      "size": 65624572,
-      "cover": "/api/notes/ce96328f-02b7-4579-bd21-8dc72276e0ca/cover"
-    }
-  ],
-  "11/maths/chapter": [
-    {
-      "id": "68c1c4b4-be1b-4d3a-bfae-6f03172b5d15",
-      "title": "Complex Numbers Adamjee",
-      "classLevel": 11,
-      "chapter": 1,
-      "size": 7478195,
-      "cover": "/api/notes/68c1c4b4-be1b-4d3a-bfae-6f03172b5d15/cover"
-    },
-    {
-      "id": "ab84c8c6-9579-45c2-a2bc-a98a84281913",
-      "title": "Matrices and Determinants Adamjee",
-      "classLevel": 11,
-      "chapter": 2,
-      "size": 6089840,
-      "cover": "/api/notes/ab84c8c6-9579-45c2-a2bc-a98a84281913/cover"
-    },
-    {
-      "id": "7adc7d02-8328-4329-b95e-44ffbf88328d",
-      "title": "Vectors Adamjee",
-      "classLevel": 11,
-      "chapter": 3,
-      "size": 4962444,
-      "cover": "/api/notes/7adc7d02-8328-4329-b95e-44ffbf88328d/cover"
-    },
-    {
-      "id": "4d650137-8380-48b4-abae-77d1aab380b6",
-      "title": "Sequences and Series Adamjee",
-      "classLevel": 11,
-      "chapter": 4,
-      "size": 6155786,
-      "cover": "/api/notes/4d650137-8380-48b4-abae-77d1aab380b6/cover"
-    },
-    {
-      "id": "d063e1cc-557d-4181-9dce-f26aaa136aeb",
-      "title": "Miscellaneous Series Adamjee",
-      "classLevel": 11,
-      "chapter": 5,
-      "size": 4286473,
-      "cover": "/api/notes/d063e1cc-557d-4181-9dce-f26aaa136aeb/cover"
-    },
-    {
-      "id": "90c95fa1-7d00-4f9f-b15b-4c66f19bdf0d",
-      "title": "Permutation Combination and Probability Adamjee",
-      "classLevel": 11,
-      "chapter": 6,
-      "size": 5341809,
-      "cover": "/api/notes/90c95fa1-7d00-4f9f-b15b-4c66f19bdf0d/cover"
-    },
-    {
-      "id": "9c3ff751-67d6-4988-8b13-3b3327a97c98",
-      "title": "Mathematical Induction and Binomial Theorem Adamjee",
-      "classLevel": 11,
-      "chapter": 7,
-      "size": 6594765,
-      "cover": "/api/notes/9c3ff751-67d6-4988-8b13-3b3327a97c98/cover"
-    },
-    {
-      "id": "1e78a64e-f9d7-480c-8008-b120f078ba12",
-      "title": "Functions and Graphs Adamjee",
-      "classLevel": 11,
-      "chapter": 8,
-      "size": 4952691,
-      "cover": "/api/notes/1e78a64e-f9d7-480c-8008-b120f078ba12/cover"
-    },
-    {
-      "id": "ec16d99e-0353-4835-b31f-39cb9e43fb15",
-      "title": "Linear Programming Adamjee",
+      "id": "bb16a8d2-297b-461a-9362-77a8d6216ed0",
+      "title": "Diversity Among Animals",
       "classLevel": 11,
       "chapter": 9,
-      "size": 3408886,
-      "cover": "/api/notes/ec16d99e-0353-4835-b31f-39cb9e43fb15/cover"
+      "size": 79117,
+      "cover": "/api/notes/bb16a8d2-297b-461a-9362-77a8d6216ed0/cover"
     },
     {
-      "id": "d5b45986-1442-4d2e-bbd1-7d22b49e5d5a",
-      "title": "Trigonometric Identities of Sum and Difference of Angles Adamjee",
-      "classLevel": 11,
-      "chapter": 10,
-      "size": 4812044,
-      "cover": "/api/notes/d5b45986-1442-4d2e-bbd1-7d22b49e5d5a/cover"
-    },
-    {
-      "id": "17089c35-5ecf-4d4c-afee-448d7400be4b",
-      "title": "Application of Trigonometry Adamjee",
+      "id": "0f6a8c28-aea9-46fd-90de-87d433f9245e",
+      "title": "Holozoic Nutrition",
       "classLevel": 11,
       "chapter": 11,
-      "size": 5362580,
-      "cover": "/api/notes/17089c35-5ecf-4d4c-afee-448d7400be4b/cover"
+      "size": 71928,
+      "cover": "/api/notes/0f6a8c28-aea9-46fd-90de-87d433f9245e/cover"
     },
     {
-      "id": "89b43153-5e58-4a52-a936-2f70167abd72",
-      "title": "Graphs of Trigonometric and Inverse Trigonometric Functions Adamjee",
+      "id": "c0155b74-6d81-450c-b01a-aa529bd03508",
+      "title": "Circulation",
       "classLevel": 11,
       "chapter": 12,
-      "size": 6192414,
-      "cover": "/api/notes/89b43153-5e58-4a52-a936-2f70167abd72/cover"
+      "size": 70176,
+      "cover": "/api/notes/c0155b74-6d81-450c-b01a-aa529bd03508/cover"
+    },
+    {
+      "id": "a51eb2fa-2f64-4d36-b0ad-df695e2b98d4",
+      "title": "Immunity",
+      "classLevel": 11,
+      "chapter": 13,
+      "size": 71292,
+      "cover": "/api/notes/a51eb2fa-2f64-4d36-b0ad-df695e2b98d4/cover"
+    },
+    {
+      "id": "090cb417-127a-4f89-915b-a39d9fc30be4",
+      "title": "Gaseous Exchange",
+      "classLevel": 11,
+      "chapter": 14,
+      "size": 68377,
+      "cover": "/api/notes/090cb417-127a-4f89-915b-a39d9fc30be4/cover"
     }
   ],
-  "11/computer-science/full": [
+  "11/zoology/full": [
     {
-      "id": "a03292ac-49dc-4721-b41e-65ecbe496313",
-      "title": "Computer Science Complete Notes",
+      "id": "675775a6-90a8-46e1-a7c9-5870a347cee7",
+      "title": "Zoology Complete Notes",
       "classLevel": 11,
       "chapter": null,
-      "size": 263151,
-      "cover": "/api/notes/a03292ac-49dc-4721-b41e-65ecbe496313/cover"
+      "size": 482262,
+      "cover": "/api/notes/675775a6-90a8-46e1-a7c9-5870a347cee7/cover"
     }
   ],
   "12/botany/chapter": [
@@ -1157,120 +1157,6 @@
       "cover": "/api/notes/7ba9c38e-3eda-4f70-9289-7dad61e349de/cover"
     }
   ],
-  "12/physics/chapter": [
-    {
-      "id": "fe894893-c295-4251-9dc4-1fd23ca547fc",
-      "title": "Molecular Theory of Gases",
-      "classLevel": 12,
-      "chapter": 15,
-      "size": 70613,
-      "cover": "/api/notes/fe894893-c295-4251-9dc4-1fd23ca547fc/cover"
-    },
-    {
-      "id": "de3abd99-9494-45b3-a30d-031a25edd588",
-      "title": "First Law of Thermodynamics",
-      "classLevel": 12,
-      "chapter": 16,
-      "size": 65147,
-      "cover": "/api/notes/de3abd99-9494-45b3-a30d-031a25edd588/cover"
-    },
-    {
-      "id": "4ba386dd-24ff-48c7-91d0-92280de24a7c",
-      "title": "Second Law of Thermodynamics",
-      "classLevel": 12,
-      "chapter": 17,
-      "size": 69178,
-      "cover": "/api/notes/4ba386dd-24ff-48c7-91d0-92280de24a7c/cover"
-    },
-    {
-      "id": "a511cb8b-8d94-4fff-8d0e-804aec542885",
-      "title": "Magnetic Fields",
-      "classLevel": 12,
-      "chapter": 18,
-      "size": 65400,
-      "cover": "/api/notes/a511cb8b-8d94-4fff-8d0e-804aec542885/cover"
-    },
-    {
-      "id": "184d4789-e38a-41de-b915-fd70e60d51a0",
-      "title": "Electromagnetic Induction",
-      "classLevel": 12,
-      "chapter": 19,
-      "size": 77578,
-      "cover": "/api/notes/184d4789-e38a-41de-b915-fd70e60d51a0/cover"
-    },
-    {
-      "id": "3aaeadb9-44c3-4470-81bb-64f84e06b31c",
-      "title": "Ac Circuits",
-      "classLevel": 12,
-      "chapter": 20,
-      "size": 74461,
-      "cover": "/api/notes/3aaeadb9-44c3-4470-81bb-64f84e06b31c/cover"
-    },
-    {
-      "id": "61900256-410a-4883-8dfe-411776667029",
-      "title": "Physics of Solids",
-      "classLevel": 12,
-      "chapter": 21,
-      "size": 76426,
-      "cover": "/api/notes/61900256-410a-4883-8dfe-411776667029/cover"
-    },
-    {
-      "id": "b1274379-a8f0-43d5-96c9-92728da9b21b",
-      "title": "Solid State Electronics",
-      "classLevel": 12,
-      "chapter": 22,
-      "size": 72280,
-      "cover": "/api/notes/b1274379-a8f0-43d5-96c9-92728da9b21b/cover"
-    },
-    {
-      "id": "29cc611f-ca0d-4733-b979-715351d487dd",
-      "title": "Digital Electronics",
-      "classLevel": 12,
-      "chapter": 23,
-      "size": 55372,
-      "cover": "/api/notes/29cc611f-ca0d-4733-b979-715351d487dd/cover"
-    },
-    {
-      "id": "50afd218-5ebf-4ae7-8e03-9be3d3af3ae6",
-      "title": "Relativity",
-      "classLevel": 12,
-      "chapter": 24,
-      "size": 77638,
-      "cover": "/api/notes/50afd218-5ebf-4ae7-8e03-9be3d3af3ae6/cover"
-    },
-    {
-      "id": "c1ac4bcb-d851-468b-8a09-0794cf2183eb",
-      "title": "Quantum Physics",
-      "classLevel": 12,
-      "chapter": 25,
-      "size": 71462,
-      "cover": "/api/notes/c1ac4bcb-d851-468b-8a09-0794cf2183eb/cover"
-    },
-    {
-      "id": "34eda769-1b74-4676-97e5-ff7a5b581113",
-      "title": "Atomic Physics",
-      "classLevel": 12,
-      "chapter": 26,
-      "size": 76409,
-      "cover": "/api/notes/34eda769-1b74-4676-97e5-ff7a5b581113/cover"
-    },
-    {
-      "id": "deef09a7-bdd6-48a6-9a12-c02bbb7f2f08",
-      "title": "Nuclear Physics",
-      "classLevel": 12,
-      "chapter": 27,
-      "size": 74493,
-      "cover": "/api/notes/deef09a7-bdd6-48a6-9a12-c02bbb7f2f08/cover"
-    },
-    {
-      "id": "5b562174-9f4b-4361-8c1a-a42461a55cc3",
-      "title": "Particle Physics",
-      "classLevel": 12,
-      "chapter": 28,
-      "size": 59364,
-      "cover": "/api/notes/5b562174-9f4b-4361-8c1a-a42461a55cc3/cover"
-    }
-  ],
   "12/botany/full": [
     {
       "id": "b842fda5-4bf3-4868-bd39-118bf7afdd83",
@@ -1279,84 +1165,6 @@
       "chapter": null,
       "size": 452115,
       "cover": "/api/notes/b842fda5-4bf3-4868-bd39-118bf7afdd83/cover"
-    }
-  ],
-  "12/zoology/full": [
-    {
-      "id": "0ae31896-d53a-4ee1-b48e-27bf4a4131d4",
-      "title": "Zoology Complete Notes",
-      "classLevel": 12,
-      "chapter": null,
-      "size": 674353,
-      "cover": "/api/notes/0ae31896-d53a-4ee1-b48e-27bf4a4131d4/cover"
-    }
-  ],
-  "12/zoology/chapter": [
-    {
-      "id": "ccd65f7d-8c3e-4868-989e-de2b54603600",
-      "title": "Homeostasis",
-      "classLevel": 12,
-      "chapter": 15,
-      "size": 102854,
-      "cover": "/api/notes/ccd65f7d-8c3e-4868-989e-de2b54603600/cover"
-    },
-    {
-      "id": "c6c26cbd-8878-42b1-ab89-13194cc27d51",
-      "title": "Support and Movement",
-      "classLevel": 12,
-      "chapter": 16,
-      "size": 100184,
-      "cover": "/api/notes/c6c26cbd-8878-42b1-ab89-13194cc27d51/cover"
-    },
-    {
-      "id": "ce57579b-2124-4c2f-8423-03cf5c5a04dd",
-      "title": "Nervous Coordination",
-      "classLevel": 12,
-      "chapter": 17,
-      "size": 97141,
-      "cover": "/api/notes/ce57579b-2124-4c2f-8423-03cf5c5a04dd/cover"
-    },
-    {
-      "id": "f8268a76-dce1-43a8-8ebc-00d62cf7af60",
-      "title": "Chemical Coordination",
-      "classLevel": 12,
-      "chapter": 18,
-      "size": 100673,
-      "cover": "/api/notes/f8268a76-dce1-43a8-8ebc-00d62cf7af60/cover"
-    },
-    {
-      "id": "28787f6f-a55e-44ed-9f63-5a7b1ac23c06",
-      "title": "Animal Behaviour",
-      "classLevel": 12,
-      "chapter": 19,
-      "size": 94261,
-      "cover": "/api/notes/28787f6f-a55e-44ed-9f63-5a7b1ac23c06/cover"
-    },
-    {
-      "id": "eb38cf0e-f3f3-4dbd-8c96-4c23e96e2850",
-      "title": "Reproduction",
-      "classLevel": 12,
-      "chapter": 20,
-      "size": 95452,
-      "cover": "/api/notes/eb38cf0e-f3f3-4dbd-8c96-4c23e96e2850/cover"
-    },
-    {
-      "id": "424f6b46-0a9e-431d-a2b8-51efdd9a2c61",
-      "title": "Development and Aging",
-      "classLevel": 12,
-      "chapter": 21,
-      "size": 94303,
-      "cover": "/api/notes/424f6b46-0a9e-431d-a2b8-51efdd9a2c61/cover"
-    }
-  ],
-  "12/physics/full": [
-    {
-      "id": "9f204ce8-3556-4b54-93b8-d2854d8f0bc2",
-      "title": "Physics Complete Notes",
-      "classLevel": 12,
-      "chapter": null,
-      "size": 963250,
-      "cover": "/api/notes/9f204ce8-3556-4b54-93b8-d2854d8f0bc2/cover"
     }
   ],
   "12/chemistry/chapter": [
@@ -1473,6 +1281,66 @@
       "chapter": null,
       "size": 939274,
       "cover": "/api/notes/aa11fef3-c9b0-499b-a9f2-7ca3a11b9e68/cover"
+    }
+  ],
+  "12/computer-science/chapter": [
+    {
+      "id": "c75780ad-081d-4dd5-a80a-f54dcd2da2e2",
+      "title": "Computer Systems HCI",
+      "classLevel": 12,
+      "chapter": 1,
+      "size": 36201,
+      "cover": "/api/notes/c75780ad-081d-4dd5-a80a-f54dcd2da2e2/cover"
+    },
+    {
+      "id": "e62b384d-f7bf-465c-815b-dcc5d29a8687",
+      "title": "Computational Thinking Algorithms",
+      "classLevel": 12,
+      "chapter": 2,
+      "size": 34809,
+      "cover": "/api/notes/e62b384d-f7bf-465c-815b-dcc5d29a8687/cover"
+    },
+    {
+      "id": "bc6eced1-1f03-40e1-95e3-9acb01c11abf",
+      "title": "Programming Fundamentals Python",
+      "classLevel": 12,
+      "chapter": 3,
+      "size": 36881,
+      "cover": "/api/notes/bc6eced1-1f03-40e1-95e3-9acb01c11abf/cover"
+    },
+    {
+      "id": "dc1e7caa-dd91-40d0-ac28-044fc69aae95",
+      "title": "Data and Analysis",
+      "classLevel": 12,
+      "chapter": 4,
+      "size": 42413,
+      "cover": "/api/notes/dc1e7caa-dd91-40d0-ac28-044fc69aae95/cover"
+    },
+    {
+      "id": "07c1ee8c-729a-4490-814a-af090a06a7b6",
+      "title": "Applications and Impacts of Computing",
+      "classLevel": 12,
+      "chapter": 5,
+      "size": 40491,
+      "cover": "/api/notes/07c1ee8c-729a-4490-814a-af090a06a7b6/cover"
+    },
+    {
+      "id": "90a9f745-df5b-4a07-9afb-f7f7c1ddb26b",
+      "title": "Entrepreneurship in the Digital Age",
+      "classLevel": 12,
+      "chapter": 6,
+      "size": 38692,
+      "cover": "/api/notes/90a9f745-df5b-4a07-9afb-f7f7c1ddb26b/cover"
+    }
+  ],
+  "12/computer-science/full": [
+    {
+      "id": "a6a35db8-33a0-4937-a7fb-d22d1e0d53bf",
+      "title": "Computer Science Complete Notes",
+      "classLevel": 12,
+      "chapter": null,
+      "size": 221288,
+      "cover": "/api/notes/a6a35db8-33a0-4937-a7fb-d22d1e0d53bf/cover"
     }
   ],
   "12/english/chapter": [
@@ -1597,16 +1465,6 @@
       "cover": "/api/notes/0b713e65-bc41-4865-86bb-a8e606da40c0/cover"
     }
   ],
-  "12/urdu/full": [
-    {
-      "id": "c1f44240-74c2-4ad3-8c1f-478052aab861",
-      "title": "Urdu Complete Notes",
-      "classLevel": 12,
-      "chapter": null,
-      "size": 10835414,
-      "cover": "/api/notes/c1f44240-74c2-4ad3-8c1f-478052aab861/cover"
-    }
-  ],
   "12/english/full": [
     {
       "id": "c5652d60-1df3-4f58-b459-2d7b84704177",
@@ -1615,6 +1473,296 @@
       "chapter": null,
       "size": 793612,
       "cover": "/api/notes/c5652d60-1df3-4f58-b459-2d7b84704177/cover"
+    }
+  ],
+  "12/maths/chapter": [
+    {
+      "id": "cc84e3da-bed2-4fd0-a5bf-ce62f59a52b1",
+      "title": "Functions and Limits Adamjee",
+      "classLevel": 12,
+      "chapter": 2,
+      "size": 5243904,
+      "cover": "/api/notes/cc84e3da-bed2-4fd0-a5bf-ce62f59a52b1/cover"
+    },
+    {
+      "id": "478e8f31-9031-4453-a76b-22ce1fc08c46",
+      "title": "Differentiation Adamjee",
+      "classLevel": 12,
+      "chapter": 3,
+      "size": 8960083,
+      "cover": "/api/notes/478e8f31-9031-4453-a76b-22ce1fc08c46/cover"
+    },
+    {
+      "id": "67740802-76fa-477f-91f7-9c66025b57f8",
+      "title": "Higher Order Derivatives and Applications Adamjee",
+      "classLevel": 12,
+      "chapter": 4,
+      "size": 2199275,
+      "cover": "/api/notes/67740802-76fa-477f-91f7-9c66025b57f8/cover"
+    },
+    {
+      "id": "146b138b-364a-423a-91d0-3fba53d94735",
+      "title": "Differentiation of Vector Functions Adamjee",
+      "classLevel": 12,
+      "chapter": 5,
+      "size": 904978,
+      "cover": "/api/notes/146b138b-364a-423a-91d0-3fba53d94735/cover"
+    },
+    {
+      "id": "dbf69f46-2766-424b-8d0a-5720ede59e24",
+      "title": "Integration Adamjee",
+      "classLevel": 12,
+      "chapter": 6,
+      "size": 7706794,
+      "cover": "/api/notes/dbf69f46-2766-424b-8d0a-5720ede59e24/cover"
+    },
+    {
+      "id": "f61fa3c2-f0ee-4680-a26e-09cab7f1ce6c",
+      "title": "Plane Analytic Geometry Straight Line Adamjee",
+      "classLevel": 12,
+      "chapter": 7,
+      "size": 9657612,
+      "cover": "/api/notes/f61fa3c2-f0ee-4680-a26e-09cab7f1ce6c/cover"
+    },
+    {
+      "id": "600e9534-a8a5-494e-8c8a-38fb0a92c34f",
+      "title": "Circle Adamjee",
+      "classLevel": 12,
+      "chapter": 8,
+      "size": 5545922,
+      "cover": "/api/notes/600e9534-a8a5-494e-8c8a-38fb0a92c34f/cover"
+    },
+    {
+      "id": "0b184062-b4ec-41a3-ac59-0982d27521b9",
+      "title": "Parabola Ellipse and Hyperbola Adamjee",
+      "classLevel": 12,
+      "chapter": 9,
+      "size": 11111706,
+      "cover": "/api/notes/0b184062-b4ec-41a3-ac59-0982d27521b9/cover"
+    },
+    {
+      "id": "788f5e24-bd62-4b7a-8278-d43f95e6323b",
+      "title": "Differential Equations Adamjee",
+      "classLevel": 12,
+      "chapter": 10,
+      "size": 2903238,
+      "cover": "/api/notes/788f5e24-bd62-4b7a-8278-d43f95e6323b/cover"
+    },
+    {
+      "id": "58908506-c85b-4df5-9067-1f2a857c66c7",
+      "title": "Partial Differentiation Adamjee",
+      "classLevel": 12,
+      "chapter": 11,
+      "size": 1266365,
+      "cover": "/api/notes/58908506-c85b-4df5-9067-1f2a857c66c7/cover"
+    },
+    {
+      "id": "35ead3b9-4024-47e8-a430-4e0126d42ba5",
+      "title": "Introduction to Numerical Methods Adamjee",
+      "classLevel": 12,
+      "chapter": 12,
+      "size": 2930435,
+      "cover": "/api/notes/35ead3b9-4024-47e8-a430-4e0126d42ba5/cover"
+    }
+  ],
+  "12/pakistan-studies/chapter": [
+    {
+      "id": "0a6d40be-3991-4091-b45c-79d2e8fad614",
+      "title": "Establishment of Pakistan",
+      "classLevel": 12,
+      "chapter": 1,
+      "size": 107781,
+      "cover": "/api/notes/0a6d40be-3991-4091-b45c-79d2e8fad614/cover"
+    },
+    {
+      "id": "77eed8fb-cbda-44c9-b1bf-a26516e87bb4",
+      "title": "History of Pakistan",
+      "classLevel": 12,
+      "chapter": 2,
+      "size": 46953,
+      "cover": "/api/notes/77eed8fb-cbda-44c9-b1bf-a26516e87bb4/cover"
+    },
+    {
+      "id": "aeb80472-db9b-4ca3-bcc4-2c688a5fc81e",
+      "title": "Establishment of Islamic Democratic State",
+      "classLevel": 12,
+      "chapter": 3,
+      "size": 49049,
+      "cover": "/api/notes/aeb80472-db9b-4ca3-bcc4-2c688a5fc81e/cover"
+    },
+    {
+      "id": "29486cbe-5aee-4894-ab65-4f6c43146951",
+      "title": "Land of Pakistan",
+      "classLevel": 12,
+      "chapter": 4,
+      "size": 83826,
+      "cover": "/api/notes/29486cbe-5aee-4894-ab65-4f6c43146951/cover"
+    },
+    {
+      "id": "4fecf347-f5f9-411f-911c-d5543e2103a6",
+      "title": "Culture of Pakistan",
+      "classLevel": 12,
+      "chapter": 5,
+      "size": 43229,
+      "cover": "/api/notes/4fecf347-f5f9-411f-911c-d5543e2103a6/cover"
+    },
+    {
+      "id": "e93c5bda-860b-4c15-874a-a279861890d5",
+      "title": "Languages of Pakistan",
+      "classLevel": 12,
+      "chapter": 6,
+      "size": 45801,
+      "cover": "/api/notes/e93c5bda-860b-4c15-874a-a279861890d5/cover"
+    },
+    {
+      "id": "ba0fa42b-9bd2-465f-aa83-ac9a5112d484",
+      "title": "Economic Planning and Development",
+      "classLevel": 12,
+      "chapter": 7,
+      "size": 56076,
+      "cover": "/api/notes/ba0fa42b-9bd2-465f-aa83-ac9a5112d484/cover"
+    },
+    {
+      "id": "83c28002-4b0f-42d3-a775-1862300f3e67",
+      "title": "Pakistan and International Community",
+      "classLevel": 12,
+      "chapter": 8,
+      "size": 53285,
+      "cover": "/api/notes/83c28002-4b0f-42d3-a775-1862300f3e67/cover"
+    }
+  ],
+  "12/pakistan-studies/full": [
+    {
+      "id": "d1ce8a35-124a-447d-b978-3f11e9e26f93",
+      "title": "Pakistan Studies Complete Notes",
+      "classLevel": 12,
+      "chapter": null,
+      "size": 473243,
+      "cover": "/api/notes/d1ce8a35-124a-447d-b978-3f11e9e26f93/cover"
+    }
+  ],
+  "12/physics/chapter": [
+    {
+      "id": "fe894893-c295-4251-9dc4-1fd23ca547fc",
+      "title": "Molecular Theory of Gases",
+      "classLevel": 12,
+      "chapter": 15,
+      "size": 70613,
+      "cover": "/api/notes/fe894893-c295-4251-9dc4-1fd23ca547fc/cover"
+    },
+    {
+      "id": "de3abd99-9494-45b3-a30d-031a25edd588",
+      "title": "First Law of Thermodynamics",
+      "classLevel": 12,
+      "chapter": 16,
+      "size": 65147,
+      "cover": "/api/notes/de3abd99-9494-45b3-a30d-031a25edd588/cover"
+    },
+    {
+      "id": "4ba386dd-24ff-48c7-91d0-92280de24a7c",
+      "title": "Second Law of Thermodynamics",
+      "classLevel": 12,
+      "chapter": 17,
+      "size": 69178,
+      "cover": "/api/notes/4ba386dd-24ff-48c7-91d0-92280de24a7c/cover"
+    },
+    {
+      "id": "a511cb8b-8d94-4fff-8d0e-804aec542885",
+      "title": "Magnetic Fields",
+      "classLevel": 12,
+      "chapter": 18,
+      "size": 65400,
+      "cover": "/api/notes/a511cb8b-8d94-4fff-8d0e-804aec542885/cover"
+    },
+    {
+      "id": "184d4789-e38a-41de-b915-fd70e60d51a0",
+      "title": "Electromagnetic Induction",
+      "classLevel": 12,
+      "chapter": 19,
+      "size": 77578,
+      "cover": "/api/notes/184d4789-e38a-41de-b915-fd70e60d51a0/cover"
+    },
+    {
+      "id": "3aaeadb9-44c3-4470-81bb-64f84e06b31c",
+      "title": "Ac Circuits",
+      "classLevel": 12,
+      "chapter": 20,
+      "size": 74461,
+      "cover": "/api/notes/3aaeadb9-44c3-4470-81bb-64f84e06b31c/cover"
+    },
+    {
+      "id": "61900256-410a-4883-8dfe-411776667029",
+      "title": "Physics of Solids",
+      "classLevel": 12,
+      "chapter": 21,
+      "size": 76426,
+      "cover": "/api/notes/61900256-410a-4883-8dfe-411776667029/cover"
+    },
+    {
+      "id": "b1274379-a8f0-43d5-96c9-92728da9b21b",
+      "title": "Solid State Electronics",
+      "classLevel": 12,
+      "chapter": 22,
+      "size": 72280,
+      "cover": "/api/notes/b1274379-a8f0-43d5-96c9-92728da9b21b/cover"
+    },
+    {
+      "id": "29cc611f-ca0d-4733-b979-715351d487dd",
+      "title": "Digital Electronics",
+      "classLevel": 12,
+      "chapter": 23,
+      "size": 55372,
+      "cover": "/api/notes/29cc611f-ca0d-4733-b979-715351d487dd/cover"
+    },
+    {
+      "id": "50afd218-5ebf-4ae7-8e03-9be3d3af3ae6",
+      "title": "Relativity",
+      "classLevel": 12,
+      "chapter": 24,
+      "size": 77638,
+      "cover": "/api/notes/50afd218-5ebf-4ae7-8e03-9be3d3af3ae6/cover"
+    },
+    {
+      "id": "c1ac4bcb-d851-468b-8a09-0794cf2183eb",
+      "title": "Quantum Physics",
+      "classLevel": 12,
+      "chapter": 25,
+      "size": 71462,
+      "cover": "/api/notes/c1ac4bcb-d851-468b-8a09-0794cf2183eb/cover"
+    },
+    {
+      "id": "34eda769-1b74-4676-97e5-ff7a5b581113",
+      "title": "Atomic Physics",
+      "classLevel": 12,
+      "chapter": 26,
+      "size": 76409,
+      "cover": "/api/notes/34eda769-1b74-4676-97e5-ff7a5b581113/cover"
+    },
+    {
+      "id": "deef09a7-bdd6-48a6-9a12-c02bbb7f2f08",
+      "title": "Nuclear Physics",
+      "classLevel": 12,
+      "chapter": 27,
+      "size": 74493,
+      "cover": "/api/notes/deef09a7-bdd6-48a6-9a12-c02bbb7f2f08/cover"
+    },
+    {
+      "id": "5b562174-9f4b-4361-8c1a-a42461a55cc3",
+      "title": "Particle Physics",
+      "classLevel": 12,
+      "chapter": 28,
+      "size": 59364,
+      "cover": "/api/notes/5b562174-9f4b-4361-8c1a-a42461a55cc3/cover"
+    }
+  ],
+  "12/physics/full": [
+    {
+      "id": "9f204ce8-3556-4b54-93b8-d2854d8f0bc2",
+      "title": "Physics Complete Notes",
+      "classLevel": 12,
+      "chapter": null,
+      "size": 963250,
+      "cover": "/api/notes/9f204ce8-3556-4b54-93b8-d2854d8f0bc2/cover"
     }
   ],
   "12/urdu/chapter": [
@@ -1939,230 +2087,82 @@
       "cover": "/api/notes/db381cc4-c7e5-4b4d-9378-5efbbdc8f0eb/cover"
     }
   ],
-  "12/computer-science/full": [
+  "12/urdu/full": [
     {
-      "id": "a6a35db8-33a0-4937-a7fb-d22d1e0d53bf",
-      "title": "Computer Science Complete Notes",
+      "id": "c1f44240-74c2-4ad3-8c1f-478052aab861",
+      "title": "Urdu Complete Notes",
       "classLevel": 12,
       "chapter": null,
-      "size": 221288,
-      "cover": "/api/notes/a6a35db8-33a0-4937-a7fb-d22d1e0d53bf/cover"
+      "size": 10835414,
+      "cover": "/api/notes/c1f44240-74c2-4ad3-8c1f-478052aab861/cover"
     }
   ],
-  "12/pakistan-studies/full": [
+  "12/zoology/chapter": [
     {
-      "id": "d1ce8a35-124a-447d-b978-3f11e9e26f93",
-      "title": "Pakistan Studies Complete Notes",
+      "id": "ccd65f7d-8c3e-4868-989e-de2b54603600",
+      "title": "Homeostasis",
+      "classLevel": 12,
+      "chapter": 15,
+      "size": 102854,
+      "cover": "/api/notes/ccd65f7d-8c3e-4868-989e-de2b54603600/cover"
+    },
+    {
+      "id": "c6c26cbd-8878-42b1-ab89-13194cc27d51",
+      "title": "Support and Movement",
+      "classLevel": 12,
+      "chapter": 16,
+      "size": 100184,
+      "cover": "/api/notes/c6c26cbd-8878-42b1-ab89-13194cc27d51/cover"
+    },
+    {
+      "id": "ce57579b-2124-4c2f-8423-03cf5c5a04dd",
+      "title": "Nervous Coordination",
+      "classLevel": 12,
+      "chapter": 17,
+      "size": 97141,
+      "cover": "/api/notes/ce57579b-2124-4c2f-8423-03cf5c5a04dd/cover"
+    },
+    {
+      "id": "f8268a76-dce1-43a8-8ebc-00d62cf7af60",
+      "title": "Chemical Coordination",
+      "classLevel": 12,
+      "chapter": 18,
+      "size": 100673,
+      "cover": "/api/notes/f8268a76-dce1-43a8-8ebc-00d62cf7af60/cover"
+    },
+    {
+      "id": "28787f6f-a55e-44ed-9f63-5a7b1ac23c06",
+      "title": "Animal Behaviour",
+      "classLevel": 12,
+      "chapter": 19,
+      "size": 94261,
+      "cover": "/api/notes/28787f6f-a55e-44ed-9f63-5a7b1ac23c06/cover"
+    },
+    {
+      "id": "eb38cf0e-f3f3-4dbd-8c96-4c23e96e2850",
+      "title": "Reproduction",
+      "classLevel": 12,
+      "chapter": 20,
+      "size": 95452,
+      "cover": "/api/notes/eb38cf0e-f3f3-4dbd-8c96-4c23e96e2850/cover"
+    },
+    {
+      "id": "424f6b46-0a9e-431d-a2b8-51efdd9a2c61",
+      "title": "Development and Aging",
+      "classLevel": 12,
+      "chapter": 21,
+      "size": 94303,
+      "cover": "/api/notes/424f6b46-0a9e-431d-a2b8-51efdd9a2c61/cover"
+    }
+  ],
+  "12/zoology/full": [
+    {
+      "id": "0ae31896-d53a-4ee1-b48e-27bf4a4131d4",
+      "title": "Zoology Complete Notes",
       "classLevel": 12,
       "chapter": null,
-      "size": 473243,
-      "cover": "/api/notes/d1ce8a35-124a-447d-b978-3f11e9e26f93/cover"
-    }
-  ],
-  "12/computer-science/chapter": [
-    {
-      "id": "c75780ad-081d-4dd5-a80a-f54dcd2da2e2",
-      "title": "Computer Systems HCI",
-      "classLevel": 12,
-      "chapter": 1,
-      "size": 36201,
-      "cover": "/api/notes/c75780ad-081d-4dd5-a80a-f54dcd2da2e2/cover"
-    },
-    {
-      "id": "e62b384d-f7bf-465c-815b-dcc5d29a8687",
-      "title": "Computational Thinking Algorithms",
-      "classLevel": 12,
-      "chapter": 2,
-      "size": 34809,
-      "cover": "/api/notes/e62b384d-f7bf-465c-815b-dcc5d29a8687/cover"
-    },
-    {
-      "id": "bc6eced1-1f03-40e1-95e3-9acb01c11abf",
-      "title": "Programming Fundamentals Python",
-      "classLevel": 12,
-      "chapter": 3,
-      "size": 36881,
-      "cover": "/api/notes/bc6eced1-1f03-40e1-95e3-9acb01c11abf/cover"
-    },
-    {
-      "id": "dc1e7caa-dd91-40d0-ac28-044fc69aae95",
-      "title": "Data and Analysis",
-      "classLevel": 12,
-      "chapter": 4,
-      "size": 42413,
-      "cover": "/api/notes/dc1e7caa-dd91-40d0-ac28-044fc69aae95/cover"
-    },
-    {
-      "id": "07c1ee8c-729a-4490-814a-af090a06a7b6",
-      "title": "Applications and Impacts of Computing",
-      "classLevel": 12,
-      "chapter": 5,
-      "size": 40491,
-      "cover": "/api/notes/07c1ee8c-729a-4490-814a-af090a06a7b6/cover"
-    },
-    {
-      "id": "90a9f745-df5b-4a07-9afb-f7f7c1ddb26b",
-      "title": "Entrepreneurship in the Digital Age",
-      "classLevel": 12,
-      "chapter": 6,
-      "size": 38692,
-      "cover": "/api/notes/90a9f745-df5b-4a07-9afb-f7f7c1ddb26b/cover"
-    }
-  ],
-  "12/maths/chapter": [
-    {
-      "id": "cc84e3da-bed2-4fd0-a5bf-ce62f59a52b1",
-      "title": "Functions and Limits Adamjee",
-      "classLevel": 12,
-      "chapter": 2,
-      "size": 5243904,
-      "cover": "/api/notes/cc84e3da-bed2-4fd0-a5bf-ce62f59a52b1/cover"
-    },
-    {
-      "id": "478e8f31-9031-4453-a76b-22ce1fc08c46",
-      "title": "Differentiation Adamjee",
-      "classLevel": 12,
-      "chapter": 3,
-      "size": 8960083,
-      "cover": "/api/notes/478e8f31-9031-4453-a76b-22ce1fc08c46/cover"
-    },
-    {
-      "id": "67740802-76fa-477f-91f7-9c66025b57f8",
-      "title": "Higher Order Derivatives and Applications Adamjee",
-      "classLevel": 12,
-      "chapter": 4,
-      "size": 2199275,
-      "cover": "/api/notes/67740802-76fa-477f-91f7-9c66025b57f8/cover"
-    },
-    {
-      "id": "146b138b-364a-423a-91d0-3fba53d94735",
-      "title": "Differentiation of Vector Functions Adamjee",
-      "classLevel": 12,
-      "chapter": 5,
-      "size": 904978,
-      "cover": "/api/notes/146b138b-364a-423a-91d0-3fba53d94735/cover"
-    },
-    {
-      "id": "dbf69f46-2766-424b-8d0a-5720ede59e24",
-      "title": "Integration Adamjee",
-      "classLevel": 12,
-      "chapter": 6,
-      "size": 7706794,
-      "cover": "/api/notes/dbf69f46-2766-424b-8d0a-5720ede59e24/cover"
-    },
-    {
-      "id": "f61fa3c2-f0ee-4680-a26e-09cab7f1ce6c",
-      "title": "Plane Analytic Geometry Straight Line Adamjee",
-      "classLevel": 12,
-      "chapter": 7,
-      "size": 9657612,
-      "cover": "/api/notes/f61fa3c2-f0ee-4680-a26e-09cab7f1ce6c/cover"
-    },
-    {
-      "id": "600e9534-a8a5-494e-8c8a-38fb0a92c34f",
-      "title": "Circle Adamjee",
-      "classLevel": 12,
-      "chapter": 8,
-      "size": 5545922,
-      "cover": "/api/notes/600e9534-a8a5-494e-8c8a-38fb0a92c34f/cover"
-    },
-    {
-      "id": "0b184062-b4ec-41a3-ac59-0982d27521b9",
-      "title": "Parabola Ellipse and Hyperbola Adamjee",
-      "classLevel": 12,
-      "chapter": 9,
-      "size": 11111706,
-      "cover": "/api/notes/0b184062-b4ec-41a3-ac59-0982d27521b9/cover"
-    },
-    {
-      "id": "788f5e24-bd62-4b7a-8278-d43f95e6323b",
-      "title": "Differential Equations Adamjee",
-      "classLevel": 12,
-      "chapter": 10,
-      "size": 2903238,
-      "cover": "/api/notes/788f5e24-bd62-4b7a-8278-d43f95e6323b/cover"
-    },
-    {
-      "id": "58908506-c85b-4df5-9067-1f2a857c66c7",
-      "title": "Partial Differentiation Adamjee",
-      "classLevel": 12,
-      "chapter": 11,
-      "size": 1266365,
-      "cover": "/api/notes/58908506-c85b-4df5-9067-1f2a857c66c7/cover"
-    },
-    {
-      "id": "35ead3b9-4024-47e8-a430-4e0126d42ba5",
-      "title": "Introduction to Numerical Methods Adamjee",
-      "classLevel": 12,
-      "chapter": 12,
-      "size": 2930435,
-      "cover": "/api/notes/35ead3b9-4024-47e8-a430-4e0126d42ba5/cover"
-    }
-  ],
-  "12/pakistan-studies/chapter": [
-    {
-      "id": "0a6d40be-3991-4091-b45c-79d2e8fad614",
-      "title": "Establishment of Pakistan",
-      "classLevel": 12,
-      "chapter": 1,
-      "size": 107781,
-      "cover": "/api/notes/0a6d40be-3991-4091-b45c-79d2e8fad614/cover"
-    },
-    {
-      "id": "77eed8fb-cbda-44c9-b1bf-a26516e87bb4",
-      "title": "History of Pakistan",
-      "classLevel": 12,
-      "chapter": 2,
-      "size": 46953,
-      "cover": "/api/notes/77eed8fb-cbda-44c9-b1bf-a26516e87bb4/cover"
-    },
-    {
-      "id": "aeb80472-db9b-4ca3-bcc4-2c688a5fc81e",
-      "title": "Establishment of Islamic Democratic State",
-      "classLevel": 12,
-      "chapter": 3,
-      "size": 49049,
-      "cover": "/api/notes/aeb80472-db9b-4ca3-bcc4-2c688a5fc81e/cover"
-    },
-    {
-      "id": "29486cbe-5aee-4894-ab65-4f6c43146951",
-      "title": "Land of Pakistan",
-      "classLevel": 12,
-      "chapter": 4,
-      "size": 83826,
-      "cover": "/api/notes/29486cbe-5aee-4894-ab65-4f6c43146951/cover"
-    },
-    {
-      "id": "4fecf347-f5f9-411f-911c-d5543e2103a6",
-      "title": "Culture of Pakistan",
-      "classLevel": 12,
-      "chapter": 5,
-      "size": 43229,
-      "cover": "/api/notes/4fecf347-f5f9-411f-911c-d5543e2103a6/cover"
-    },
-    {
-      "id": "e93c5bda-860b-4c15-874a-a279861890d5",
-      "title": "Languages of Pakistan",
-      "classLevel": 12,
-      "chapter": 6,
-      "size": 45801,
-      "cover": "/api/notes/e93c5bda-860b-4c15-874a-a279861890d5/cover"
-    },
-    {
-      "id": "ba0fa42b-9bd2-465f-aa83-ac9a5112d484",
-      "title": "Economic Planning and Development",
-      "classLevel": 12,
-      "chapter": 7,
-      "size": 56076,
-      "cover": "/api/notes/ba0fa42b-9bd2-465f-aa83-ac9a5112d484/cover"
-    },
-    {
-      "id": "83c28002-4b0f-42d3-a775-1862300f3e67",
-      "title": "Pakistan and International Community",
-      "classLevel": 12,
-      "chapter": 8,
-      "size": 53285,
-      "cover": "/api/notes/83c28002-4b0f-42d3-a775-1862300f3e67/cover"
+      "size": 674353,
+      "cover": "/api/notes/0ae31896-d53a-4ee1-b48e-27bf4a4131d4/cover"
     }
   ]
 }
