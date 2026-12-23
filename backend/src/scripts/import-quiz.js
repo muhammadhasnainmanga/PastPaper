@@ -9,7 +9,7 @@ const has = (n) => process.argv.includes(`--${n}`);
 const apply = has('apply');
 const allowDraft = has('allow-draft');   // pilot only: import files that are not marked "reviewed"
 const activate = has('activate');        // make the sets live on the site
-const DIR = arg('dir') || path.join(__dirname, '../../../quiz-data');
+const DIR = arg('dir') || path.join(__dirname, '../../../quiz-data');x
 
 // 12_botany_2025_objective.json  or  11_english_2025_science-general_objective.json  (the _objective part is optional)
 const NAME = /^(11|12)_([a-z-]+)_(\d{4})(?:_([a-z-]+))?\.json$/;

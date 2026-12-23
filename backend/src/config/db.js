@@ -1,8 +1,10 @@
 const { Pool } = require('pg');
 
-// One pool for the whole app. Neon asks for SSL, which comes from ?sslmode=require in the URL.
+// Keep certificate verification explicit when the connection URL uses sslmode=require.
+// Current pg versions verify it already; a future major version will not.
+const connectionString = process.env.DATABASE_URL?.replace(/([?&]sslmode=)require(?=&|$)/i, '$1verify-full');
 const pool = new Pool({
-  connectionString: process.env.DATABASE_URL,
+  connectionString,
   max: 10,                       // maximum open connections
   idleTimeoutMillis: 30000,      // close connections that sit idle for 30 seconds
   connectionTimeoutMillis: 10000 // Neon may need a moment to wake up after a quiet spell

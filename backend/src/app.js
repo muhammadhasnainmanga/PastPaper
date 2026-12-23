@@ -2,8 +2,13 @@ const express = require('express');
 const cors = require('cors');
 const { query } = require('./config/db.js');
 const rateLimit = require('express-rate-limit');
+const helmet = require('helmet');
 
 const app = express();
+app.disable('x-powered-by');
+app.use(helmet({ contentSecurityPolicy: false, crossOriginResourcePolicy: { policy: 'cross-origin' } }));
+const proxyHops = Number(process.env.TRUST_PROXY_HOPS || 0);
+if (Number.isInteger(proxyHops) && proxyHops > 0) app.set('trust proxy', proxyHops);
 
 const origins = (process.env.CORS_ORIGIN || 'http://localhost:5173').split(',').map((s) => s.trim());
 app.use(cors({ origin: origins, methods: ['GET'] }));
@@ -34,6 +39,7 @@ app.use('/api/papers', require('./routes/papers.routes.js'));
 
 //for books
 app.use('/api/books', require('./routes/books.routes.js'));
+app.use('/api/notes', require('./routes/notes.routes.js'));
 
 //for quiz
 app.use('/api/quiz', require('./routes/quiz.routes.js'));

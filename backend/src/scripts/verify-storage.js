@@ -6,10 +6,15 @@ const { fileSize } = require('../services/storage.js');
 async function main() {
   const { rows: papers } = await query('SELECT storage_key AS key, size_bytes AS size FROM papers');
   const { rows: books } = await query('SELECT storage_key AS key, cover_key, size_bytes AS size FROM books');
+  let notes = [];
+  try { ({ rows: notes } = await query('SELECT storage_key AS key, cover_key, size_bytes AS size FROM notes')); }
+  catch (err) { if (err.code !== '42P01') throw err; }
   const checks = [
     ...papers.map((r) => ({ key: r.key, size: Number(r.size) })),
     ...books.map((r) => ({ key: r.key, size: Number(r.size) })),
     ...books.filter((r) => r.cover_key).map((r) => ({ key: r.cover_key, size: null })),
+    ...notes.map((r) => ({ key: r.key, size: Number(r.size) })),
+    ...notes.filter((r) => r.cover_key).map((r) => ({ key: r.cover_key, size: null })),
   ];
 
   const missing = [];

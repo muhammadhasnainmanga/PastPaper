@@ -1,5 +1,5 @@
 const { pipeline } = require('node:stream/promises');
-const { ZipArchive } = require('archiver');
+const { ZipFile } = require('yazl');
 const HttpError = require('../utils/HttpError.js');
 const { downloadName } = require('../utils/paperName.js');
 const { parseListQuery, parseId, parseIds } = require('../validators/papers.validator.js');
@@ -42,52 +42,32 @@ async function zip(req, res, next) {
     res.setHeader('Content-Type', 'application/zip');
     res.setHeader('Content-Disposition', 'attachment; filename="PastPaper-papers.zip"');
 
-    const archive = new ZipArchive({ store: true }); // PDFs are already compressed
-    let clientClosed = false;
-    let responseFinished = false;
+    const archive = new ZipFile();
     const activeStreams = new Set();
-    let resolveClientClosed;
-    const clientClosedSignal = new Promise((resolve) => {
-      resolveClientClosed = resolve;
-    });
-
-    const cleanup = () => {
-      res.removeListener('finish', onFinish);
-      res.removeListener('close', onClose);
-    };
-    const onFinish = () => {
-      responseFinished = true;
-      cleanup();
-    };
     const onClose = () => {
-      // A response also emits "close" after a successful finish. Only abort
-      // the archive when the connection ended before the response completed.
-      if (responseFinished || res.writableFinished) return;
-      clientClosed = true;
+      if (res.writableFinished) return;
       for (const stream of activeStreams) stream.destroy();
-      archive.abort();
-      resolveClientClosed();
-      cleanup();
+      archive.outputStream.destroy();
     };
-    res.once('finish', onFinish);
     res.once('close', onClose);
+    archive.once('error', (err) => archive.outputStream.destroy(err));
 
-    const archiveError = new Promise((_, reject) => {
-      archive.once('error', reject);
-    });
-    archive.pipe(res);
-
-    // add one file at a time, so we never open dozens of storage connections at once
+    // Lazy readers open each storage stream only when the ZIP reaches that entry.
     for (const p of papers) {
-      if (clientClosed) return;
-      const { stream } = await getFileStream(p.storage_key);
-      activeStreams.add(stream);
-      stream.once('close', () => activeStreams.delete(stream));
-      const added = new Promise((resolve) => archive.once('entry', resolve));
-      archive.append(stream, { name: downloadName(p) });
-      await Promise.race([added, clientClosedSignal, archiveError]);
+      archive.addReadStreamLazy(downloadName(p), { compress: false }, (callback) => {
+        getFileStream(p.storage_key)
+          .then(({ stream }) => {
+            if (res.destroyed) { stream.destroy(); return callback(new Error('Client disconnected')); }
+            activeStreams.add(stream);
+            stream.once('close', () => activeStreams.delete(stream));
+            callback(null, stream);
+          })
+          .catch(callback);
+      });
     }
-    if (!clientClosed) await Promise.race([archive.finalize(), archiveError]);
+    archive.end();
+    await pipeline(archive.outputStream, res);
+    res.removeListener('close', onClose);
   } catch (err) {
     if (err.code === 'ERR_STREAM_PREMATURE_CLOSE' || res.destroyed) return;
     if (res.headersSent) return res.destroy(err);

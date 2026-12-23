@@ -59,7 +59,7 @@ async function cover(req, res, next) {
       throw err;
     }
 
-    res.setHeader('Content-Type', file.contentType || 'image/webp');
+    res.setHeader('Content-Type', 'image/webp');
     if (file.size) res.setHeader('Content-Length', file.size);
     res.setHeader('Cache-Control', 'public, max-age=86400');
     res.setHeader('X-Content-Type-Options', 'nosniff');

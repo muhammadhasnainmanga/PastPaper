@@ -12,6 +12,7 @@
     "test:storage": "node src/scripts/test-storage.js",
     "upload:papers": "node src/scripts/upload-paper.js",
     "upload:books": "node src/scripts/upload-books.js",
+    "upload:notes": "node src/scripts/upload-notes.js",
     "import:quiz": "node src/scripts/import-quiz.js",
     "verify:storage": "node src/scripts/verify-storage.js"
   },
@@ -19,17 +20,17 @@
     "@aws-sdk/client-s3": "^3.1147.0",
     "@aws-sdk/lib-storage": "^3.1154.0",
     "@aws-sdk/s3-request-presigner": "^3.1160.0",
-    "archiver": "^8.0.0",
     "cors": "^2.8.6",
     "dotenv": "^18.0.5",
     "express": "^5.2.1",
     "express-rate-limit": "^8.7.1",
     "helmet": "^8.3.0",
     "pg": "^8.23.1",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.5",
+    "yazl": "^3.3.1"
   },
   "devDependencies": {
-    "nodemon": "^3.1.14",
+    "nodemon": "^3.1.11",
     "prettier": "^3.9.9"
   }
 }
