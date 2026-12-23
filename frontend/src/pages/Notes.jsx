@@ -109,7 +109,7 @@ function NoteCard({ item, level, subject }) {
   const downloadUrl = noteDownloadUrl(item.id);
   const detail = item.chapter ? `Chapter ${item.chapter}` : 'Full subject';
   const title = item.chapter
-    ? `${/^chapter\s*\d+\b/i.test(item.title) ? item.title : `Chapter ${item.chapter}: ${item.title}`}${/notes pdf$/i.test(item.title) ? '' : ' — Notes PDF'}`
+    ? /^chapter\s*\d+\b/i.test(item.title) ? item.title : `Chapter ${item.chapter}: ${item.title}`
     : item.title;
   return (
     <article className="bcard ncard">
