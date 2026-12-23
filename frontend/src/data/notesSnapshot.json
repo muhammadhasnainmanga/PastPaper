@@ -1565,6 +1565,16 @@
       "cover": "/api/notes/35ead3b9-4024-47e8-a430-4e0126d42ba5/cover"
     }
   ],
+  "12/maths/full": [
+    {
+      "id": "9dbe9649-13d5-45c1-9d98-2ef4a65cb44b",
+      "title": "Maths Full Notes (Chapters 2–12)",
+      "classLevel": 12,
+      "chapter": null,
+      "size": 58418072,
+      "cover": "/api/notes/9dbe9649-13d5-45c1-9d98-2ef4a65cb44b/cover"
+    }
+  ],
   "12/pakistan-studies/chapter": [
     {
       "id": "0a6d40be-3991-4091-b45c-79d2e8fad614",

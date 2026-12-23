@@ -89,7 +89,10 @@ for (const source of files(fullDir).filter((file) => file.toLowerCase().endsWith
   const name = path.basename(source);
   const match = name.match(/^class-(11|12)-(.+)-full-notes\.pdf$/i);
   if (!match) throw new Error(`Unrecognized full note file: ${name}`);
-  add(Number(match[1]), match[2], 0, `${subjectName(match[2])} Complete Notes`, source);
+  const title = match[1] === '12' && match[2] === 'maths'
+    ? 'Maths Full Notes (Chapters 2–12)'
+    : `${subjectName(match[2])} Complete Notes`;
+  add(Number(match[1]), match[2], 0, title, source);
 }
 for (const cover of files(fullDir).filter((file) => /-full-notes-frontpage\.png$/i.test(file))) {
   const pdf = cover.replace(/-frontpage\.png$/i, '.pdf');

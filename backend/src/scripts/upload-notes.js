@@ -7,6 +7,7 @@ const sharp = require('sharp');
 const { pool, query } = require('../config/db.js');
 
 const apply = process.argv.includes('--apply');
+const only = process.argv.find((arg) => arg.startsWith('--only='))?.slice('--only='.length);
 const dir = path.join(__dirname, '../../../notes-data');
 const coversDir = path.join(dir, 'cover');
 const namePattern = /^(11|12)_([a-z]+(?:-[a-z]+)*)_(full|ch(?:0[1-9]|[1-9][0-9]|[1-9][0-9]{2}))\.pdf$/;
@@ -102,6 +103,7 @@ async function main() {
   for (const stem of covers.keys()) {
     if (!items.some((item) => item.file === `${stem}.pdf`)) problems.push(`cover for ${stem} has no valid matching PDF`);
   }
+  if (only && !items.some((item) => item.file === `${only}.pdf`)) problems.push(`--only=${only}: no matching PDF`);
 
   console.log(`\n${apply ? 'UPLOAD' : 'DRY RUN'}: ${dir}\n`);
   for (const item of items) console.log(`${{ new: '+', changed: '~', unchanged: '=' }[item.status]} ${item.key}  ${mb(item.size)}  ${item.status}  cover: ${item.coverPath ? 'yes' : 'no'}  "${item.title}"`);
@@ -121,7 +123,7 @@ async function main() {
       sha256 = EXCLUDED.sha256, is_active = true, updated_at = now()
     RETURNING (xmax = 0) AS inserted`;
   const done = { added: 0, updated: 0, failed: 0 };
-  for (const item of items) {
+  for (const item of (only ? items.filter((candidate) => candidate.file === `${only}.pdf`) : items)) {
     try {
       if (item.status !== 'unchanged' || !(await fileExists(item.key))) await uploadLarge(item.key, item.full);
       if (item.coverPath) {
