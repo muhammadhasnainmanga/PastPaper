@@ -53,7 +53,7 @@ for (const url of urls) {
   }
   if (/^\/papers\/class-\d+\//.test(path)) assert.match(html, /href="https:\/\/[^\"]+\/api\/papers\/[^\"]+\/file"/, `Subject page missing PDF links: ${url}`);
 }
-for (const path of ['papers/results', 'notes/results', 'quiz/play', 'developer', '404']) {
+for (const path of ['books', 'papers/results', 'notes/results', 'quiz/play', 'developer', '404']) {
   const html = await readFile(`dist/${path}.html`, 'utf8');
   assert.match(html, /name="robots" content="noindex, follow"/);
   assert.ok(!urls.some((u) => new URL(u).pathname === `/${path}`));

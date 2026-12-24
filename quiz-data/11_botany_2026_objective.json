@@ -1,0 +1,250 @@
+{
+  "class": 11,
+  "subject": "botany",
+  "year": 2026,
+  "group": "none",
+  "language": "en",
+  "status": "reviewed",
+  "source": {
+    "file": "11_botany_2026_objective.pdf",
+    "model": "gemini-3.5-flash-lite",
+    "extractedAt": "2026-12-17T22:00:47Z",
+    "answerKeyFound": true
+  },
+  "questions": [
+    {
+      "number": 1,
+      "body": "The organelle in the cell that takes part in detoxification of alcohol:",
+      "options": [
+        "Chloroplast",
+        "Golgi bodies",
+        "Peroxisome",
+        "Mitochondria"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Peroxisomes contain enzymes like catalase that detoxify harmful substances such as alcohol."
+    },
+    {
+      "number": 2,
+      "body": "These are places in the cell wall where deposition of wall material does not take place:",
+      "options": [
+        "Secondary wall",
+        "Plasmodesmata",
+        "Middle lamella",
+        "Prions"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Plasmodesmata lack wall deposition, allowing cytoplasmic transport."
+    },
+    {
+      "number": 3,
+      "body": "$C_{55}H_{72}O_{5}N_{4}Mg$ is the empirical formula of this chlorophyll:",
+      "options": [
+        "Chlorophyll a",
+        "Chlorophyll b",
+        "Chlorophyll c",
+        "Chlorophyll d"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "This specific chemical formula represents Chlorophyll a."
+    },
+    {
+      "number": 4,
+      "body": "Glycolysis takes place in the:",
+      "options": [
+        "Cytosol",
+        "Mitochondria",
+        "Nucleus",
+        "Ribosomes"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Glycolysis occurs in the cytosol of the cell."
+    },
+    {
+      "number": 5,
+      "body": "Bacteriophages escape from the host cell through the activity of this enzyme:",
+      "options": [
+        "Lysozyme",
+        "Ribozyme",
+        "Peroxidase",
+        "Ligase"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Lysozyme breaks bacterial wall during lysis."
+    },
+    {
+      "number": 6,
+      "body": "Aedes mosquito is the vector of this virus:",
+      "options": [
+        "Measles",
+        "Ebola",
+        "Hepatitis",
+        "Dengue"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "Aedes mosquitoes transmit the dengue virus."
+    },
+    {
+      "number": 7,
+      "body": "One of the first chemicals used for disinfection:",
+      "options": [
+        "Phenol",
+        "Silver nitrate",
+        "Halogen",
+        "Aldehydes"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Phenol was Lister's early antiseptic disinfectant."
+    },
+    {
+      "number": 8,
+      "body": "Protoctista having isomorphic alternation of generations:",
+      "options": [
+        "Chlorella",
+        "Ulva",
+        "Euglena",
+        "Phytophthora"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Ulva is a green alga known for having isomorphic alternation of generations."
+    },
+    {
+      "number": 9,
+      "body": "Phytophthora is the cause of this disease:",
+      "options": [
+        "Late blight of tomato",
+        "Late blight of potato",
+        "Early blight of potato",
+        "Early blight of tomato"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Phytophthora infestans causes late blight of potato."
+    },
+    {
+      "number": 10,
+      "body": "Tracheophytes without true roots and leaves are classified into:",
+      "options": [
+        "Pteropsida",
+        "Sphenopsida",
+        "Lycopsida",
+        "Psilopsida"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "Psilopsida represents primitive vascular plants lacking true roots and leaves."
+    },
+    {
+      "number": 11,
+      "body": "Carnivorous plants usually live in soil deficient in this mineral element:",
+      "options": [
+        "Calcium",
+        "Nitrogen",
+        "Magnesium",
+        "Potassium"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Carnivorous plants supplement deficient soil nitrogen."
+    },
+    {
+      "number": 12,
+      "body": "Active transport of sucrose into sieve elements is called:",
+      "options": [
+        "Phloem loading",
+        "Diffusion",
+        "Osmosis",
+        "Phloem unloading"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Loading sugars into sieve elements is phloem loading."
+    },
+    {
+      "number": 13,
+      "body": "Anaerobic bacteria produce these chemicals during respiration, except:",
+      "options": [
+        "Ethanol",
+        "Carbon dioxide",
+        "Water",
+        "Lactic acid"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Water is aerobic, not anaerobic, respiration product."
+    },
+    {
+      "number": 14,
+      "body": "The auxin of higher plants synthesized at the apices of stem and root:",
+      "options": [
+        "PAA",
+        "2,4-D",
+        "IAA",
+        "NAA"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Indole-3-acetic acid (IAA) is the principal natural auxin found in higher plants."
+    },
+    {
+      "number": 15,
+      "body": "The process promoting flowering by cold treatment:",
+      "options": [
+        "Photoperiodism",
+        "Vernalization",
+        "Transpiration",
+        "Ascent of sap"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Vernalization: prolonged cold induces flowering."
+    },
+    {
+      "number": 16,
+      "body": "In banana, flowers are covered by one or many large bracts called:",
+      "options": [
+        "Spadix",
+        "Capitulum",
+        "Spathes",
+        "Palea"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Spathes are large bracts enclosing banana inflorescence."
+    },
+    {
+      "number": 17,
+      "body": "These organelles are involved in photorespiration:",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Photorespiration involves three interconnected organelles: chloroplasts, peroxisomes, and mitochondria."
+    },
+    {
+      "number": 18,
+      "body": "This plant shows heterospory:",
+      "options": [
+        "Marchantia",
+        "Psilotum",
+        "Equisetum",
+        "Selaginella"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "Selaginella produces microspores and megaspores: heterospory."
+    }
+  ]
+}

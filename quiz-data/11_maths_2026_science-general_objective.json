@@ -1,0 +1,276 @@
+{
+  "class": 11,
+  "subject": "maths",
+  "year": 2026,
+  "group": "science-general",
+  "language": "en",
+  "status": "reviewed",
+  "source": {
+    "file": "11_maths_2026_science-general_objective.pdf",
+    "model": "gemini-3.5-flash-lite",
+    "extractedAt": "2026-12-17T22:01:59Z",
+    "answerKeyFound": true
+  },
+  "questions": [
+    {
+      "number": 1,
+      "body": "If $z = 3 + 4i$ then $z + \\bar{z} =$",
+      "options": [
+        "6",
+        "3",
+        "-2",
+        "-3"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "$(3+4i)+(3-4i)=6$."
+    },
+    {
+      "number": 2,
+      "body": "If $z_1 = 2 + 3i$ and $z_2 = 1 - i$, then $|z_1 - z_2| =$",
+      "options": [
+        "$\\sqrt{17}$",
+        "$\\sqrt{15}$",
+        "$\\sqrt{26}$",
+        "26"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "$z_1-z_2=1+4i$; magnitude $\\sqrt{1^2+4^2}=\\sqrt{17}$."
+    },
+    {
+      "number": 3,
+      "body": "The periodic matrix having period 1, then the matrix is said to be a/an:",
+      "options": [
+        "involuntary",
+        "idempotent",
+        "nilpotent",
+        "identity"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Period one gives $A^2=A$: idempotent matrix."
+    },
+    {
+      "number": 4,
+      "body": "If the rank of a matrix is less than the number of rows then it always has:",
+      "options": [
+        "no solution",
+        "many solutions",
+        "unique solution",
+        "trivial solution"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Per key: consistent system, rank deficient, infinitely many solutions."
+    },
+    {
+      "number": 5,
+      "body": "The position vector of the point $(1, 0, 2)$ is:",
+      "options": [
+        "$\\hat{\\imath} + \\hat{\\jmath} + 2\\hat{k}$",
+        "$\\hat{\\imath} + 2\\hat{\\jmath}$",
+        "$2\\hat{\\imath} + 3\\hat{k}$",
+        "$\\hat{\\imath} + 2\\hat{k}$"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "Position vector: $\\hat{\\imath}+0\\hat{\\jmath}+2\\hat{k}=\\hat{\\imath}+2\\hat{k}$."
+    },
+    {
+      "number": 6,
+      "body": "G.M. of $-2$ and $8$ is:",
+      "options": [
+        "4i and -4i",
+        "4 and -4",
+        "16 and -16",
+        "3 and -5"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Geometric Mean = $\\pm\\sqrt{ab} = \\pm\\sqrt{(-2)(8)} = \\pm\\sqrt{-16} = \\pm 4i$."
+    },
+    {
+      "number": 7,
+      "body": "The $n$th term of the sequence $1, 8, 27, 64, ...$ is:",
+      "options": [
+        "n + 1",
+        "n^2",
+        "n^3",
+        "n^2 + 1"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Cubes $1^3,2^3,3^3,\\ldots$ give $n$th term $n^3$."
+    },
+    {
+      "number": 8,
+      "body": "$\\sum_{n=3}^{20} n^0 =$",
+      "options": [
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "$n^0=1$; sum $20-3+1=18$."
+    },
+    {
+      "number": 9,
+      "body": "The factorial form of $12 \\cdot 11 \\cdot 10$ is:",
+      "options": [
+        "$\\frac{12!}{9!}$",
+        "$\\frac{9!}{12!}$",
+        "$\\frac{12!}{9}$",
+        "$\\frac{12}{9!}$"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "$12\\cdot11\\cdot10=12!/9!$."
+    },
+    {
+      "number": 10,
+      "body": "Two coins are tossed together, then the order of the sample space is:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "Two coins: $2^2=4$ outcomes {HH,HT,TH,TT}."
+    },
+    {
+      "number": 11,
+      "body": "The principle of mathematical induction is used for the set of:",
+      "options": [
+        "natural numbers",
+        "even numbers",
+        "integers",
+        "real numbers"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Induction proves statements for all natural numbers."
+    },
+    {
+      "number": 12,
+      "body": "A function $f(x) = |x| - x^2$ is a/an:",
+      "options": [
+        "odd function",
+        "even function",
+        "linear function",
+        "neither even nor odd function"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "$f(-x)=|x|-x^2=f(x)$: even function."
+    },
+    {
+      "number": 13,
+      "body": "Inverse function exists if and only if the function is:",
+      "options": [
+        "bijective",
+        "one-to-one",
+        "onto",
+        "into"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Inverse exists exactly when function is bijective."
+    },
+    {
+      "number": 14,
+      "body": "If $f(x, y) = 5x + 4y$ is an objective function and the corner points of the feasible region are $(5, 4)$, $(0, 0)$, $(4, 0)$ and $(0, 6)$, then the function is maximum at:",
+      "options": [
+        "(5, 4)",
+        "(0, 0)",
+        "(4, 0)",
+        "(0, 6)"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Corner values maximum $41$ at $(5,4)$."
+    },
+    {
+      "number": 15,
+      "body": "If $4x - 3y = 8$ is the corresponding equation of an inequality $4x - 3y \\le 8$, then its $x$-intercept is:",
+      "options": [
+        "$\\frac{8}{3}$",
+        "$\\frac{3}{8}$",
+        "2",
+        "$\\frac{1}{2}$"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Set $y=0$: $4x=8\\Rightarrow x=2$."
+    },
+    {
+      "number": 16,
+      "body": "$\\sin\\left(\\frac{\\pi}{2} + \\theta\\right) =$",
+      "options": [
+        "$\\cos \\theta$",
+        "$\\sin \\theta$",
+        "$-\\cos \\theta$",
+        "$-\\sin \\theta$"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "By standard trigonometric identity, $\\sin(\\frac{\\pi}{2} + \\theta) = \\cos \\theta$."
+    },
+    {
+      "number": 17,
+      "body": "In a $\\triangle ABC$, $a + b =$",
+      "options": [
+        "s + c",
+        "2(s + c)",
+        "2s - c",
+        "s + 2c"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "$2s=a+b+c\\Rightarrow a+b=2s-c$."
+    },
+    {
+      "number": 18,
+      "body": "In $\\triangle ABC$, $r_2 =$",
+      "options": [
+        "$\\frac{\\Delta}{s}$",
+        "$\\frac{\\Delta}{s - a}$",
+        "$\\frac{\\Delta}{s - b}$",
+        "$\\frac{\\Delta}{s - c}$"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Exradius for side $b$: $r_2=\\Delta/(s-b)$."
+    },
+    {
+      "number": 19,
+      "body": "$\\cos\\left(\\sin^{-1} \\frac{1}{\\sqrt{2}}\\right) =$",
+      "options": [
+        "$\\frac{1}{\\sqrt{2}}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{\\sqrt{3}}{2}$",
+        "$\\frac{2}{\\sqrt{3}}$"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Since $\\sin^{-1}(\\frac{1}{\\sqrt{2}}) = \\frac{\\pi}{4}$, we have $\\cos(\\frac{\\pi}{4}) = \\frac{1}{\\sqrt{2}}$."
+    },
+    {
+      "number": 20,
+      "body": "The period of $\\tan \\frac{x}{6}$ is:",
+      "options": [
+        "$\\frac{\\pi}{6}$",
+        "$\\frac{6}{\\pi}$",
+        "$6\\pi$",
+        "$\\frac{1}{6\\pi}$"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Period $\\pi/(1/6)=6\\pi$."
+    }
+  ]
+}

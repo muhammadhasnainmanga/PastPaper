@@ -1,0 +1,224 @@
+{
+  "class": 11,
+  "subject": "zoology",
+  "year": 2026,
+  "group": "none",
+  "language": "en",
+  "status": "reviewed",
+  "source": {
+    "file": "11_zoology_2026_objective.pdf",
+    "model": "gemini-3.5-flash-lite",
+    "extractedAt": "2026-12-17T22:02:39Z",
+    "answerKeyFound": true
+  },
+  "questions": [
+    {
+      "number": 1,
+      "body": "Thecodont teeth are characteristic of:",
+      "options": [
+        "Fish",
+        "Amphibians",
+        "Aves",
+        "Mammals"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "Mammals possess thecodont teeth, which are embedded in sockets within the jawbone."
+    },
+    {
+      "number": 2,
+      "body": "Protostomes and deuterostomes differ in this developmental stage:",
+      "options": [
+        "Blastopore",
+        "Notochord",
+        "Coelom",
+        "Neural tube"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Blastopore becomes mouth in protostomes, anus in deuterostomes."
+    },
+    {
+      "number": 3,
+      "body": "It is commonly called animal starch:",
+      "options": [
+        "Glycogen",
+        "Amylose",
+        "Starch",
+        "Cellulose"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Glycogen is animals' storage carbohydrate, 'animal starch'."
+    },
+    {
+      "number": 4,
+      "body": "This organ functions as an air conditioner:",
+      "options": [
+        "Larynx",
+        "Pharynx",
+        "Nasal chamber",
+        "Trachea"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "The nasal chamber conditions inhaled air by warming, moistening, and filtering it."
+    },
+    {
+      "number": 5,
+      "body": "The main function of an enzyme is to:",
+      "options": [
+        "Increase reaction temperature",
+        "Slow down a chemical reaction",
+        "Speed up a chemical reaction",
+        "Stop a chemical reaction"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Enzymes speed reactions by lowering activation energy."
+    },
+    {
+      "number": 6,
+      "body": "Lymph most closely resembles:",
+      "options": [
+        "Blood",
+        "Urine",
+        "Plasma",
+        "Saliva"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Lymph closely resembles plasma, lacking large proteins."
+    },
+    {
+      "number": 7,
+      "body": "The blood of a grasshopper is known as:",
+      "options": [
+        "Plasma",
+        "Haemolymph",
+        "Serum",
+        "Lymph"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Grasshoppers circulate haemolymph in open system."
+    },
+    {
+      "number": 8,
+      "body": "A foreign substance that can elicit an immune response is called:",
+      "options": [
+        "Antibody",
+        "Hormone",
+        "Antihistamine",
+        "Antigen"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "Antigens trigger immune response and antibody production."
+    },
+    {
+      "number": 9,
+      "body": "The region of an enzyme where the substrate binds is called the:",
+      "options": [
+        "Active site",
+        "Reaction centre",
+        "Binding protein",
+        "Catalytic part"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Substrate binds enzyme's active site."
+    },
+    {
+      "number": 10,
+      "body": "Antibodies are secreted by:",
+      "options": [
+        "T cells",
+        "Plasma cells",
+        "B cells",
+        "Macrophages"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Plasma cells, from activated B cells, secrete antibodies."
+    },
+    {
+      "number": 11,
+      "body": "The most abundant carbohydrate found in nature is:",
+      "options": [
+        "Glucose",
+        "Maltose",
+        "Cellulose",
+        "Glycogen"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Cellulose forms plant walls; nature's most abundant carbohydrate."
+    },
+    {
+      "number": 12,
+      "body": "Gaseous exchange takes place in the:",
+      "options": [
+        "Alveoli",
+        "Pharynx",
+        "Larynx",
+        "Trachea"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Alveoli exchange oxygen and carbon dioxide."
+    },
+    {
+      "number": 13,
+      "body": "Chemicals playing the most important role in digestion are:",
+      "options": [
+        "Hormones",
+        "Enzymes",
+        "Vitamins",
+        "Minerals"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Digestive enzymes break down complex food macromolecules into smaller, absorbable nutrients."
+    },
+    {
+      "number": 14,
+      "body": "Sea cucumber belongs to the phylum:",
+      "options": [
+        "Cnidaria",
+        "Mollusca",
+        "Chordata",
+        "Echinodermata"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "Sea cucumbers are marine animals belonging to the phylum Echinodermata."
+    },
+    {
+      "number": 15,
+      "body": "Average blood pressure is lowest in the:",
+      "options": [
+        "Aorta",
+        "Arterioles",
+        "Capillaries",
+        "Vena cava"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "Pressure lowest in vena cava, farthest from heart."
+    },
+    {
+      "number": 16,
+      "body": "Cells involved in detecting virally infected and tumour cells:",
+      "options": [
+        "NK cells",
+        "TS cells",
+        "TH cells",
+        "B cells"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "NK cells attack virus-infected and tumour cells."
+    }
+  ]
+}

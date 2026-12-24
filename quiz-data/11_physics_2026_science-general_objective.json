@@ -1,0 +1,237 @@
+{
+  "class": 11,
+  "subject": "physics",
+  "year": 2026,
+  "group": "science-general",
+  "language": "en",
+  "status": "reviewed",
+  "source": {
+    "file": "11_physics_2026_science-general_objective.pdf",
+    "model": "gemini-3.5-flash-lite",
+    "extractedAt": "2026-12-17T22:02:13Z",
+    "answerKeyFound": true
+  },
+  "questions": [
+    {
+      "number": 1,
+      "body": "The flux through a surface of area vector $\\mathbf{A}$ in a uniform electric field $\\mathbf{E}$ is maximum when the surface area is:",
+      "options": [
+        "parallel to $\\mathbf{E}$",
+        "perpendicular to $\\mathbf{E}$",
+        "at an angle of $45^{\\circ}$ with $\\mathbf{E}$",
+        "opposite to $\\mathbf{E}$"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "$\\Phi=EA\\cos\\theta$ maximum at $\\theta=0^\\circ$, parallel."
+    },
+    {
+      "number": 2,
+      "body": "A process of superimposing signal frequency on carrier waves is called:",
+      "options": [
+        "Transmission",
+        "Modulation",
+        "Detection",
+        "Reception"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Modulation combines message signal with high-frequency carrier wave."
+    },
+    {
+      "number": 3,
+      "body": "According to Kirchhoff's 2nd rule, the total algebraic sum of potential differences in any closed loop of a circuit is:",
+      "options": [
+        "zero",
+        "positive",
+        "negative",
+        "infinite"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Kirchhoff voltage law: closed-loop potential sum equals zero."
+    },
+    {
+      "number": 4,
+      "body": "Oscillations in which the amplitude gradually decreases over time due to energy loss are called:",
+      "options": [
+        "free oscillations",
+        "forced oscillations",
+        "damped oscillations",
+        "resonance"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Damped oscillations experience energy dissipation, causing the amplitude to decay over time."
+    },
+    {
+      "number": 5,
+      "body": "If dot product of two non-zero vectors vanishes, then vectors are:",
+      "options": [
+        "parallel",
+        "perpendicular",
+        "opposite in direction",
+        "at an angle of $45^{\\circ}$"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Perpendicular vectors: dot product zero, $\\cos90^\\circ=0$."
+    },
+    {
+      "number": 6,
+      "body": "This force is called self-adjusting force:",
+      "options": [
+        "Frictional force",
+        "Tension",
+        "Weight",
+        "Upthrust"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Static friction adjusts, matching applied force until maximum."
+    },
+    {
+      "number": 7,
+      "body": "One radian is approximately equal to:",
+      "options": [
+        "$25^{\\circ}$",
+        "$45^{\\circ}$",
+        "$37^{\\circ}$",
+        "$57.3^{\\circ}$"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "$1 \\text{ radian} = \\frac{180^{\\circ}}{\\pi} \\approx 57.3^{\\circ}$."
+    },
+    {
+      "number": 8,
+      "body": "Work done by a centripetal force is always:",
+      "options": [
+        "maximum",
+        "negative",
+        "zero",
+        "infinite"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Centripetal force perpendicular to velocity, so work zero."
+    },
+    {
+      "number": 9,
+      "body": "When a body is immersed in a liquid, it is lifted by a force equal to the weight of the liquid displaced. This statement is called:",
+      "options": [
+        "Pascal's law",
+        "Archimedes' principle",
+        "Principle of flotation",
+        "Surface tension"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Buoyant force equals weight of displaced fluid."
+    },
+    {
+      "number": 10,
+      "body": "If cross-sectional area of a pipe decreases, the fluid velocity flowing through it:",
+      "options": [
+        "increases",
+        "decreases",
+        "remains the same",
+        "varies randomly"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "$A_1v_1=A_2v_2$: smaller area, greater velocity."
+    },
+    {
+      "number": 11,
+      "body": "The capacity of a parallel plate capacitor is not influenced by:",
+      "options": [
+        "plate thickness",
+        "plate area",
+        "plate separation",
+        "nature of dielectric"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Capacitance ignores plate thickness; depends area, separation, dielectric."
+    },
+    {
+      "number": 12,
+      "body": "Reciprocal of resistance is called:",
+      "options": [
+        "Conductance",
+        "Inductance",
+        "Resonance",
+        "Capacity"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Conductance is the reciprocal of electrical resistance ($G = 1/R$)."
+    },
+    {
+      "number": 13,
+      "body": "For an oscillating body, the product of frequency and time period is:",
+      "options": [
+        "greater than 1",
+        "less than 1",
+        "equal to 1",
+        "zero"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "$f=1/T$, hence $fT=1$."
+    },
+    {
+      "number": 14,
+      "body": "If $V_{\\text{A}}$, $V_{\\text{H}}$ and $V_{\\text{M}}$ are speeds of sound in air, hydrogen and a metal respectively, then:",
+      "options": [
+        "$V_{\\text{A}} > V_{\\text{H}} > V_{\\text{M}}$",
+        "$V_{\\text{M}} > V_{\\text{H}} > V_{\\text{A}}$",
+        "$V_{\\text{H}} > V_{\\text{M}} > V_{\\text{A}}$",
+        "$V_{\\text{H}} > V_{\\text{A}} > V_{\\text{M}}$"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Sound: metal fastest, hydrogen faster than air."
+    },
+    {
+      "number": 15,
+      "body": "When a light wave is reflected from a denser medium, the phase change will be of:",
+      "options": [
+        "$0^{\\circ}$",
+        "$90^{\\circ}$",
+        "$180^{\\circ}$",
+        "$45^{\\circ}$"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Denser-medium reflection causes $180^\\circ$ phase shift."
+    },
+    {
+      "number": 16,
+      "body": "In Young's double slit experiment, the fringe spacing between two consecutive bright or dark fringes is:",
+      "options": [
+        "$\\frac{d\\lambda}{\\lambda}$",
+        "$\\frac{d\\lambda}{L}$",
+        "$\\frac{\\lambda L}{d}$",
+        "$\\lambda d L$"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Fringe width $\\Delta y=\\lambda L/d$."
+    },
+    {
+      "number": 17,
+      "body": "The number of significant figures in $0.28093$ is:",
+      "options": [
+        "8",
+        "7",
+        "6",
+        "5"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "Leading zeros insignificant; five significant figures remain."
+    }
+  ]
+}

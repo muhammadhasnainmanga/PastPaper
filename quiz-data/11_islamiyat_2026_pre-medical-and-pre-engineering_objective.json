@@ -1,0 +1,146 @@
+{
+  "class": 11,
+  "subject": "islamiyat",
+  "year": 2026,
+  "group": "pre-medical-and-pre-engineering",
+  "language": "ur",
+  "status": "reviewed",
+  "source": {
+    "file": "11_islamiyat_2026_pre-medical-and-pre-engineering_objective.pdf",
+    "model": "gemini-3.5-flash-lite",
+    "extractedAt": "2026-12-17T22:01:33Z",
+    "answerKeyFound": true
+  },
+  "questions": [
+    {
+      "number": 1,
+      "body": "حضرت امام ابو حنیفہ سے منسوب کتاب کا نام ہے:",
+      "options": [
+        "المبسوط",
+        "المسند",
+        "الجامع الکبیر",
+        "کتاب الآثار"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "حضرت امام ابو حنیفہ سے منسوب کتاب کتاب الآثار ہے۔"
+    },
+    {
+      "number": 2,
+      "body": "اسلام کا پہلا ماخذ ہے:",
+      "options": [
+        "قرآن",
+        "سنت",
+        "اجماع",
+        "قیاس"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "اسلام کا پہلا اور بنیادی ماخذ قرآن پاک ہے۔"
+    },
+    {
+      "number": 3,
+      "body": "حج کی اقسام ہیں:",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "حج کی تین اقسام (تمتع، قران، اور افراد) ہیں۔"
+    },
+    {
+      "number": 4,
+      "body": "لیلة القدر بہتر ہے:",
+      "options": [
+        "ہزار راتوں سے",
+        "ہزار دنوں سے",
+        "ہزار مہینوں سے",
+        "ہزار سالوں سے"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "لیلۃ القدر ہزار مہینوں سے بہتر ہے۔"
+    },
+    {
+      "number": 5,
+      "body": "تمام اعمال کا دارومدار اس پر ہے:",
+      "options": [
+        "نیت",
+        "نصیب",
+        "ریاء",
+        "تعریف"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "اعمال کا دارومدار نیت پر ہے۔"
+    },
+    {
+      "number": 6,
+      "body": "شرک کی ضد ہے:",
+      "options": [
+        "توحید",
+        "رسالت",
+        "آخرت",
+        "ایمان"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "شرک کا الٹ یا ضد توحید ہے۔"
+    },
+    {
+      "number": 7,
+      "body": "زکوٰۃ کے مصارف ہیں:",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "قرآن مجید میں زکوٰۃ کے آٹھ مصارف بیان کیے گئے ہیں۔"
+    },
+    {
+      "number": 8,
+      "body": "جامع ترمذی کے مؤلف ہیں:",
+      "options": [
+        "امام ابو عیسیٰ",
+        "امام محمد بن اسمعیل",
+        "امام عبد الرحمٰن",
+        "امام ابو عبد اللہ"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "جامع ترمذی کے مؤلف امام ابو عیسیٰ ترمذی ہیں۔"
+    },
+    {
+      "number": 9,
+      "body": "الفرقان کے معنی ہیں:",
+      "options": [
+        "خاص کتاب",
+        "فرق کرنے والی کتاب",
+        "وضاحت کرنے والی کتاب",
+        "نازل کردہ کتاب"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "الفرقان یعنی حق و باطل میں فرق کرنے والی کتاب۔"
+    },
+    {
+      "number": 10,
+      "body": "اخوت کے لغوی معنی ہیں:",
+      "options": [
+        "بہن بھائی بننا",
+        "ایک دوسرے کا بھائی بننا",
+        "ہمدردی کرنا",
+        "رشتہ داری کرنا"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "اخوت کے لغوی معنی ایک دوسرے کا بھائی بننا ہیں۔"
+    }
+  ]
+}

@@ -5,7 +5,7 @@ import { pathToFileURL } from 'node:url';
 import { refreshCatalog } from './refresh-catalog.mjs';
 
 const SITE = 'https://pastpaper.hasnainmanga.dev';
-const escape = (s) => String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const escape = (s) => String(s).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const env = loadEnv('production', process.cwd(), '');
 process.env.VITE_API_URL ||= env.VITE_API_URL || 'https://pastpaper-c9amhhdududhbcgw.eastasia-01.azurewebsites.net';
 await refreshCatalog();
@@ -30,7 +30,7 @@ function page({ html, seo }) {
 <meta property="og:url" content="${escape(url)}" />
 <meta name="twitter:title" content="${escape(seo.title)}" />
 <meta name="twitter:description" content="${escape(seo.description)}" />
-${seo.structuredData ? `<script type="application/ld+json" id="page-schema">${JSON.stringify(seo.structuredData).replaceAll('<','\\u003c')}</script>` : ''}
+${seo.structuredData ? `<script type="application/ld+json" id="page-schema">${JSON.stringify(seo.structuredData).replaceAll('<', '\\u003c')}</script>` : ''}
 <style>#root .reveal--up{opacity:1;transform:none}#root .reveal--line>.reveal__inner{transform:none}</style>`;
   return output.replace('</head>', `${head}\n</head>`).replace('<div id="root"></div>', `<div id="root">${html}</div>`);
 }
@@ -44,9 +44,10 @@ for (const route of [...routes, '/404']) {
   const developer = render('/developer');
   await writeFile(resolve('dist/developer.html'), page({ ...developer, seo: { ...developer.seo, noindex: true } }));
 }
-// Query-driven tools remain directly reachable with Cloudflare's explicit
-// 404-page routing; do not restore an SPA fallback for these routes.
+// Client-side selection and query-driven routes need HTML entry points with
+// Cloudflare's explicit 404-page routing.
 for (const [path, title, description] of [
+  ['/books', 'Books | PastPaper', 'Find Class 11 and 12 books.'],
   ['/papers/results', 'Past papers | PastPaper', 'Past papers for your selection.'],
   ['/notes/results', 'Notes | PastPaper', 'Find Class 11 and 12 notes.'],
   ['/quiz/play', 'MCQ practice session | PastPaper', 'Practise Karachi Board intermediate MCQs in friendly or exam mode.'],

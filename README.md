@@ -34,7 +34,7 @@ Use the subject slug from the past paper filter. Chapters use two or three digit
 }
 ```
 
-From `backend/`, run `npm run upload:notes` to check names, subject/class combinations, PDF signatures, sizes, covers, and changes. It uploads nothing. Run `npm run upload:notes -- --apply` when the dry run is clean. The first apply creates the `notes` table using `backend/migrations/001_notes.sql`, then uploads files and publishes their database rows. Re-running is safe; unchanged PDFs are identified by SHA-256. Covers are optional and converted to WebP. `npm run verify:storage` also checks notes after upload. The API routes `/api/notes`, `/api/notes/:id/file`, `/api/notes/:id/download`, and `/api/notes/:id/cover` serve the uploaded items.
+From `backend/`, run `npm run upload:notes` to check names, subject/class combinations, PDF signatures, sizes, covers, and changes. It uploads nothing. Run `npm run upload:notes -- --apply` when the dry run is clean. The first apply creates the `notes` table, then uploads files and publishes their database rows. Re-running is safe; unchanged PDFs are identified by SHA-256. Covers are optional and converted to WebP. `npm run verify:storage` also checks notes after upload. The API routes `/api/notes`, `/api/notes/:id/file`, `/api/notes/:id/download`, and `/api/notes/:id/cover` serve the uploaded items.
 
 If the API runs behind a trusted reverse proxy, set `TRUST_PROXY_HOPS` to its hop count so rate limits use the visitor IP. Set `CORS_ORIGIN` to the frontend origin in production.
 

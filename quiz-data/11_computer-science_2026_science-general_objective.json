@@ -1,0 +1,211 @@
+{
+  "class": 11,
+  "subject": "computer-science",
+  "year": 2026,
+  "group": "science-general",
+  "language": "en",
+  "status": "reviewed",
+  "source": {
+    "file": "11_computer-science_2026_science-general_objective.pdf",
+    "model": "gemini-3.5-flash-lite",
+    "extractedAt": "2026-12-17T22:01:05Z",
+    "answerKeyFound": true
+  },
+  "questions": [
+    {
+      "number": 1,
+      "body": "This is input and output device:",
+      "options": [
+        "Monitor",
+        "Keyboard",
+        "Touch screen",
+        "Speaker"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Touch screen displays output and accepts input."
+    },
+    {
+      "number": 2,
+      "body": "When a computer is switched off, the data stored in RAM is lost because RAM is a:",
+      "options": [
+        "Permanent memory",
+        "Volatile memory",
+        "Secondary memory",
+        "Non-volatile memory"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "RAM requires power to maintain its stored information, making it volatile memory."
+    },
+    {
+      "number": 3,
+      "body": "An operating system acts as an interface between:",
+      "options": [
+        "User and printer",
+        "User and hardware",
+        "CPU and RAM",
+        "Keyboard and mouse"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "OS interfaces user with computer hardware."
+    },
+    {
+      "number": 4,
+      "body": "This protocol is used to access web pages on the World Wide Web:",
+      "options": [
+        "TCP/IP",
+        "HTTP",
+        "FTP",
+        "RIP"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "HTTP transfers web pages on WWW."
+    },
+    {
+      "number": 5,
+      "body": "A Local Area Network (LAN) is most suitable for connecting computers within:",
+      "options": [
+        "Different countries",
+        "Building",
+        "Entire continent",
+        "Satellite stations"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "LAN connects devices within building."
+    },
+    {
+      "number": 6,
+      "body": "Fiber optic cable transmits data using:",
+      "options": [
+        "Electricity",
+        "Light pulses",
+        "Sound",
+        "Radio waves"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Fiber optics transmit data as light pulses."
+    },
+    {
+      "number": 7,
+      "body": "In star topology, all devices are connected to a:",
+      "options": [
+        "Central hub",
+        "Circular cable",
+        "Single backbone cable",
+        "Server"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Star topology nodes connect to central hub."
+    },
+    {
+      "number": 8,
+      "body": "This is an example of a search engine:",
+      "options": [
+        "Windows",
+        "Linux",
+        "Google",
+        "MS Word"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Google is a widely used web search engine."
+    },
+    {
+      "number": 9,
+      "body": "During the fetch cycle, the address of the next instruction is stored in:",
+      "options": [
+        "IR",
+        "MAR",
+        "Program Counter (PC)",
+        "MBR"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Program Counter holds next instruction's address."
+    },
+    {
+      "number": 10,
+      "body": "MAR stands for:",
+      "options": [
+        "Memory Address Register",
+        "Machine Address Register",
+        "Main Access Register",
+        "Memory Allocation Register"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "MAR stands for Memory Address Register in computer architecture."
+    },
+    {
+      "number": 11,
+      "body": "Communication between a computer and keyboard involves:",
+      "options": [
+        "Simplex",
+        "Half-duplex",
+        "Full-duplex",
+        "Synchronous"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Keyboard sends only: simplex transmission."
+    },
+    {
+      "number": 12,
+      "body": "This is not a network communication device:",
+      "options": [
+        "Router",
+        "Hub",
+        "LAN",
+        "NIC"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "LAN is network type, not device."
+    },
+    {
+      "number": 13,
+      "body": "The part of a computer system that executes the instruction is:",
+      "options": [
+        "CPU",
+        "RAM",
+        "Motherboard",
+        "Bus"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "The Central Processing Unit (CPU) is responsible for executing instructions."
+    },
+    {
+      "number": 14,
+      "body": "This is not an impact printer:",
+      "options": [
+        "Dot Matrix Printer",
+        "Daisy Wheel Printer",
+        "Chain Printer",
+        "Laser Printer"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "Laser printer is non-impact printer."
+    },
+    {
+      "number": 15,
+      "body": "Another name for antivirus is:",
+      "options": [
+        "Vaccine",
+        "Worm",
+        "Trojan horse",
+        "Hacker"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Antivirus is also called vaccine."
+    }
+  ]
+}

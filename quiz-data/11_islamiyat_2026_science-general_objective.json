@@ -1,0 +1,146 @@
+{
+  "class": 11,
+  "subject": "islamiyat",
+  "year": 2026,
+  "group": "science-general",
+  "language": "ur",
+  "status": "reviewed",
+  "source": {
+    "file": "11_islamiyat_2026_science-general_objective.pdf",
+    "model": "gemini-3.5-flash-lite",
+    "extractedAt": "2026-12-17T22:01:37Z",
+    "answerKeyFound": true
+  },
+  "questions": [
+    {
+      "number": 1,
+      "body": "لفظ \"بقرة\" کے معنی ہیں:",
+      "options": [
+        "ہرن",
+        "بھیڑ",
+        "اونٹ",
+        "گائے"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "لفظ ’بقرۃ‘ کے معنی گائے ہیں۔"
+    },
+    {
+      "number": 2,
+      "body": "قرآن کریم کی یہ خوبی اسے دوسری کتابوں سے ممتاز کرتی ہے:",
+      "options": [
+        "حفاظت",
+        "ضخامت",
+        "قدامت",
+        "حدت"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "قرآن کریم کی حفاظت اسے دوسری کتابوں سے ممتاز کرتی ہے۔"
+    },
+    {
+      "number": 3,
+      "body": "حدیث کے مطابق جس نے خاموشی اختیار کی وہ ہے:",
+      "options": [
+        "کامیاب",
+        "ناکام",
+        "گونگا",
+        "بہرہ"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "حدیث کے مطابق جس نے خاموشی اختیار کی وہ کامیاب ہے۔"
+    },
+    {
+      "number": 4,
+      "body": "مصحف عثمانی کی تعداد تھی:",
+      "options": [
+        "۲",
+        "۷",
+        "۸",
+        "۹"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "مصحف عثمانی کی تعداد سات تھی۔"
+    },
+    {
+      "number": 5,
+      "body": "قرآن کے لفظی معنی ہیں:",
+      "options": [
+        "پڑھنا",
+        "سننا",
+        "لکھنا",
+        "بولنا"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "قرآن کے لفظی معنی پڑھنا ہیں۔"
+    },
+    {
+      "number": 6,
+      "body": "اسلام کا دوسرا ماخذ ہے:",
+      "options": [
+        "قرآن",
+        "سنت",
+        "اجماع",
+        "قیاس"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "اسلام کا دوسرا ماخذ سنت ہے۔"
+    },
+    {
+      "number": 7,
+      "body": "حدیث کے مطابق دین نام ہے:",
+      "options": [
+        "عمل کا",
+        "کمانا",
+        "خیر خواہی کا",
+        "علم کا"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "حدیث کے مطابق دین خیر خواہی کا نام ہے۔"
+    },
+    {
+      "number": 8,
+      "body": "اسلام کی پہلی ریاست یہاں قائم ہوئی:",
+      "options": [
+        "مدینہ",
+        "مکہ",
+        "قبا",
+        "طائف"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "اسلام کی پہلی ریاست مدینہ میں قائم ہوئی۔"
+    },
+    {
+      "number": 9,
+      "body": "غزوہ بدر میں مسلمانوں کی کل تعداد تھی:",
+      "options": [
+        "۳۰۳",
+        "۳۰۹",
+        "۳۱۱",
+        "۳۱۳"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "غزوہ بدر میں مسلمانوں کی کل تعداد ۳۱۳ تھی۔"
+    },
+    {
+      "number": 10,
+      "body": "حدیث کے مطابق قرآن ان لہجوں میں نازل ہوا:",
+      "options": [
+        "سات",
+        "آٹھ",
+        "نو",
+        "دس"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "قرآن سات لہجوں میں نازل ہوا۔"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "class": 11,
+  "subject": "chemistry",
+  "year": 2026,
+  "group": "none",
+  "language": "en",
+  "status": "reviewed",
+  "source": {
+    "file": "11_chemistry_2026_objective.pdf",
+    "model": "gemini-3.5-flash-lite",
+    "extractedAt": "2026-12-17T22:00:56Z",
+    "answerKeyFound": true
+  },
+  "questions": [
+    {
+      "number": 1,
+      "body": "The mass of $1.204 \\times 10^{24}$ molecules of $\\text{H}_2\\text{O}$ is equal to:",
+      "options": [
+        "18 g",
+        "36 g",
+        "54 g",
+        "2 g"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "$1.204\\times10^{24}/6.02\\times10^{23}=2$ moles; mass $2\\times18=36$g."
+    },
+    {
+      "number": 2,
+      "body": "The number of significant figures in $870.0$ is:",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Trailing zero after decimal counts; total significant figures equal four."
+    },
+    {
+      "number": 3,
+      "body": "The number of orbitals present in a shell can be determined by this formula:",
+      "options": [
+        "$(2l + 1)$",
+        "$2(2l + 1)$",
+        "$n^2$",
+        "$2n^2$"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Orbitals in a main shell equal $n^2$."
+    },
+    {
+      "number": 4,
+      "body": "The Lyman series of hydrogen spectrum lies in this region:",
+      "options": [
+        "Visible",
+        "Infrared",
+        "Ultraviolet",
+        "Microwave"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Transitions to the ground state ($n=1$) emit photons in the ultraviolet region."
+    },
+    {
+      "number": 5,
+      "body": "This bond formed by head-to-head overlapping of half-filled atomic orbitals is called:",
+      "options": [
+        "Hydrogen bond",
+        "Ionic bond",
+        "Sigma bond",
+        "Pi bond"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Axial or head-to-head overlap forms a sigma ($\\sigma$) bond."
+    },
+    {
+      "number": 6,
+      "body": "A real gas behaves like an ideal gas under these conditions:",
+      "options": [
+        "High pressure and low temperature",
+        "Low pressure and high temperature",
+        "Low pressure and low temperature",
+        "High pressure and high temperature"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Low pressure, high temperature: molecular volume and attractions become negligible."
+    },
+    {
+      "number": 7,
+      "body": "The volume of gas would be theoretically zero at:",
+      "options": [
+        "$0\\text{ }^\\circ\\text{C}$",
+        "$0\\text{ K}$",
+        "$273\\text{ K}$",
+        "$273\\text{ }^\\circ\\text{C}$"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Charles's law gives zero ideal-gas volume at $0\\text{K}$ ($-273.15^\\circ\\text{C}$)."
+    },
+    {
+      "number": 8,
+      "body": "The temperature at which two allotropic forms co-exist in equilibrium is called:",
+      "options": [
+        "Transition temperature",
+        "Critical temperature",
+        "Melting temperature",
+        "Fusion temperature"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "At transition temperature, both allotropes coexist in equilibrium."
+    },
+    {
+      "number": 9,
+      "body": "$K_p = K_c$ when $\\Delta n$ is equal to:",
+      "options": [
+        "1",
+        "0",
+        "$-1$",
+        "2"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "$K_p=K_c(RT)^{\\Delta n}$; when $\\Delta n=0$, $K_p=K_c$."
+    },
+    {
+      "number": 10,
+      "body": "Reactions with high activation energy are:",
+      "options": [
+        "Fast",
+        "Slow",
+        "Moderate",
+        "Reversible"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Higher activation energy: fewer molecules react, so rate decreases."
+    },
+    {
+      "number": 11,
+      "body": "Colloids have the ability to scatter light; this property is known as:",
+      "options": [
+        "Brownian motion",
+        "Absorption",
+        "Tyndall effect",
+        "Coagulation"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Colloidal particles scatter light: this is Tyndall effect."
+    },
+    {
+      "number": 12,
+      "body": "This is an intensive property:",
+      "options": [
+        "Volume",
+        "Density",
+        "Enthalpy",
+        "Entropy"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Density is intensive; volume, enthalpy, entropy are extensive."
+    },
+    {
+      "number": 13,
+      "body": "The oxidation state of $\\text{Cl}$ in $\\text{ClO}_3^-$ is:",
+      "options": [
+        "+1",
+        "+3",
+        "+5",
+        "+7"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "$x+3(-2)=-1\\Rightarrow x=+5$."
+    },
+    {
+      "number": 14,
+      "body": "Galvanized rod of iron is coated with this metal:",
+      "options": [
+        "Nickel",
+        "Zinc",
+        "Chromium",
+        "Platinum"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Galvanization coats iron or steel with protective zinc."
+    },
+    {
+      "number": 15,
+      "body": "This molecule has maximum bond angle:",
+      "options": [
+        "$\\text{CO}_2$",
+        "$\\text{H}_2\\text{O}$",
+        "$\\text{BF}_3$",
+        "$\\text{NH}_3$"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "$\\text{CO}_2$ is linear, bond angle $180^\\circ$, largest here."
+    },
+    {
+      "number": 16,
+      "body": "This is an amphoteric oxide:",
+      "options": [
+        "$\\text{SO}_2$",
+        "$\\text{ZnO}$",
+        "$\\text{K}_2\\text{O}$",
+        "$\\text{P}_2\\text{O}_5$"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "$\\text{ZnO}$ reacts with acids and bases: amphoteric oxide."
+    },
+    {
+      "number": 17,
+      "body": "If $a \\neq b \\neq c$ and $\\alpha = \\gamma = 90^\\circ$ but $\\beta \\neq 90^\\circ$, then the crystal system is:",
+      "options": [
+        "Orthorhombic",
+        "Hexagonal",
+        "Monoclinic",
+        "Triclinic"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Monoclinic: $a\\ne b\\ne c$, $\\alpha=\\gamma=90^\\circ$, $\\beta\\ne90^\\circ$."
+    }
+  ]
+}

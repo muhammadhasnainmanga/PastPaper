@@ -1,0 +1,276 @@
+{
+  "class": 11,
+  "subject": "english",
+  "year": 2026,
+  "group": "pre-medical-and-pre-engineering",
+  "language": "en",
+  "status": "reviewed",
+  "source": {
+    "file": "11_english_2026_pre-medical-and-pre-engineering_objective.pdf",
+    "model": "gemini-3.5-flash-lite",
+    "extractedAt": "2026-12-17T22:01:19Z",
+    "answerKeyFound": true
+  },
+  "questions": [
+    {
+      "number": 1,
+      "body": "Identify the verb that is not regular:",
+      "options": [
+        "play",
+        "give",
+        "spray",
+        "answer"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "'Give' is irregular (gave, given); others add -ed."
+    },
+    {
+      "number": 2,
+      "body": "In the sentence “The mother made an excellent cake,” the underlined verb is:",
+      "options": [
+        "transitive",
+        "intransitive",
+        "modal",
+        "auxiliary"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "'Made' takes direct object 'cake', so transitive."
+    },
+    {
+      "number": 3,
+      "body": "In the sentence “He was running fast,” the underlined verb is:",
+      "options": [
+        "intransitive",
+        "transitive",
+        "auxiliary",
+        "modal"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "The verb 'running' does not take a direct object, making it intransitive."
+    },
+    {
+      "number": 4,
+      "body": "My co-traveller asked me where I would get: (Identify the correct preposition)",
+      "options": [
+        "on",
+        "out",
+        "off",
+        "at"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "'Get off' means leave transport."
+    },
+    {
+      "number": 5,
+      "body": "Among all his cousins, Asif is:",
+      "options": [
+        "tallest",
+        "the tallest",
+        "taller",
+        "tall"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Superlative adjectives referring to a group typically require the definite article 'the'."
+    },
+    {
+      "number": 6,
+      "body": "This is not a national language of Singapore:",
+      "options": [
+        "English",
+        "French",
+        "Chinese",
+        "Malay"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "French is not one of the official or national languages of Singapore."
+    },
+    {
+      "number": 7,
+      "body": "Study of computer science requires the skill of:",
+      "options": [
+        "accounting",
+        "chemistry",
+        "imagination",
+        "logic"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "Computer science relies heavily on logical reasoning and problem-solving skills."
+    },
+    {
+      "number": 8,
+      "body": "Civilized man has lost this strength:",
+      "options": [
+        "aboriginal",
+        "original",
+        "real",
+        "physical"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Based on the text, civilized man has lost aboriginal strength."
+    },
+    {
+      "number": 9,
+      "body": "According to Quaid-e-Azam Muhammad Ali Jinnah, the poisonous thing is:",
+      "options": [
+        "black-marketing",
+        "bribery",
+        "corruption",
+        "nepotism"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Quaid-e-Azam highlighted corruption as one of the major curses and poisonous things."
+    },
+    {
+      "number": 10,
+      "body": "The sage gave advice to his students that:",
+      "options": [
+        "property can be made",
+        "riches can be relied upon",
+        "silver and gold are necessary",
+        "profession is wealth"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "According to the lesson, the sage advised that profession/skill is true wealth."
+    },
+    {
+      "number": 11,
+      "body": "The spaceship landed in Mrs. Spelding’s:",
+      "options": [
+        "rose garden",
+        "petunia bed",
+        "greenhouse",
+        "vegetable garden"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Spaceship landed in Mrs. Spelding's rose garden."
+    },
+    {
+      "number": 12,
+      "body": "John could not use the telephone because:",
+      "options": [
+        "Kreton had cut communication",
+        "Powers declared martial law",
+        "Ellen forbade him",
+        "Spelding would not give him permission"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Powers declared martial law and restricted communications."
+    },
+    {
+      "number": 13,
+      "body": "The first person who arrived to investigate the spaceship was:",
+      "options": [
+        "Powers",
+        "John",
+        "Laurent",
+        "neighbour"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "General Powers was the first military official to arrive and investigate."
+    },
+    {
+      "number": 14,
+      "body": "Kreton placed an invisible wall around his spaceship because:",
+      "options": [
+        "the army told him to",
+        "the army was going to take it apart",
+        "Earth’s atmosphere was damaging it",
+        "his own people had suggested it"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Kreton protected his spaceship because the military intended to take it apart."
+    },
+    {
+      "number": 15,
+      "body": "Spelding criticizes John for growing:",
+      "options": [
+        "American walnuts",
+        "English walnuts",
+        "Swiss walnuts",
+        "German walnuts"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "John is criticized for growing English walnuts."
+    },
+    {
+      "number": 16,
+      "body": "Lucy Gray’s parents became certain of their death when they saw her:",
+      "options": [
+        "body",
+        "shoes",
+        "footprints",
+        "lantern"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Parents traced Lucy's footprints to bridge."
+    },
+    {
+      "number": 17,
+      "body": "“Ozymandias” is a poem depicting that life is:",
+      "options": [
+        "beautiful",
+        "transient",
+        "attractive",
+        "alluring"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "The poem highlights the impermanence (transience) of human power and pride."
+    },
+    {
+      "number": 18,
+      "body": "The moral of the poem “Don’t Quit” is that we should:",
+      "options": [
+        "face challenges of life",
+        "enjoy success",
+        "run away from life’s hardships",
+        "only think positively"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "The poem encourages perseverance and facing life's challenges without giving up."
+    },
+    {
+      "number": 19,
+      "body": "A happy man’s days are:",
+      "options": [
+        "joyful",
+        "harmful",
+        "playful",
+        "harmless"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "Wotton calls happy man's days harmless."
+    },
+    {
+      "number": 20,
+      "body": "In the poem “Good Timber,” the poet discusses themes of:",
+      "options": [
+        "nature, wealth and defect",
+        "power, relationship and hope",
+        "nature, struggle and fulfillment",
+        "nature, nurture and chaos"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "The poem uses nature metaphors to discuss struggle, resilience, and personal fulfillment."
+    }
+  ]
+}

@@ -15,6 +15,25 @@ const coverPattern = /^(11|12)_([a-z]+(?:-[a-z]+)*)_(full|ch(?:0[1-9]|[1-9][0-9]
 const maxPdf = 250 * 1024 * 1024;
 const maxCover = 10 * 1024 * 1024;
 const mb = (bytes) => `${(bytes / 1024 / 1024).toFixed(1)} MB`;
+const notesSchema = `
+CREATE TABLE IF NOT EXISTS notes (
+  id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+  class_level smallint NOT NULL CHECK (class_level IN (11, 12)),
+  subject_id smallint NOT NULL REFERENCES subjects(id),
+  chapter_number smallint NOT NULL DEFAULT 0 CHECK (chapter_number BETWEEN 0 AND 999),
+  title text NOT NULL CHECK (length(trim(title)) BETWEEN 1 AND 160),
+  storage_key text NOT NULL,
+  cover_key text,
+  size_bytes bigint NOT NULL CHECK (size_bytes > 0),
+  sha256 char(64) NOT NULL,
+  is_active boolean NOT NULL DEFAULT true,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  updated_at timestamptz NOT NULL DEFAULT now(),
+  UNIQUE (class_level, subject_id, chapter_number)
+);
+CREATE INDEX IF NOT EXISTS notes_public_list_idx
+  ON notes (class_level, subject_id, chapter_number)
+  WHERE is_active;`;
 
 async function sha256(file) {
   const hash = createHash('sha256');
@@ -45,7 +64,7 @@ async function main() {
   try {
     ({ rows: existing } = await query('SELECT class_level, subject_id, chapter_number, sha256 FROM notes'));
   } catch (err) {
-    if (err.code !== '42P01') throw err; // migration is installed on the first --apply
+    if (err.code !== '42P01') throw err; // table is created on the first --apply
   }
   const have = new Map(existing.map((row) => [`${row.class_level}_${row.subject_id}_${row.chapter_number}`, row.sha256]));
 
@@ -112,8 +131,8 @@ async function main() {
   if (!apply) { console.log('Nothing uploaded. Add --apply when ready.'); return problems.length ? 1 : 0; }
   if (problems.length) { console.log('Fix the problems first. Nothing uploaded.'); return 1; }
 
-  // Only --apply changes the database or bucket. This migration is safe to repeat.
-  await query(fs.readFileSync(path.join(__dirname, '../../migrations/001_notes.sql'), 'utf8'));
+  // Only --apply changes the database or bucket. Schema creation is safe to repeat.
+  await query(notesSchema);
   const { uploadLarge, uploadFile, fileExists } = require('../services/storage.js');
   const upsert = `INSERT INTO notes (class_level, subject_id, chapter_number, title, storage_key, cover_key, size_bytes, sha256)
     VALUES ($1,$2,$3,$4,$5,$6,$7,$8)

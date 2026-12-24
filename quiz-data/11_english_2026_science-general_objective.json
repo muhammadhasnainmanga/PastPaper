@@ -1,0 +1,276 @@
+{
+  "class": 11,
+  "subject": "english",
+  "year": 2026,
+  "group": "science-general",
+  "language": "en",
+  "status": "reviewed",
+  "source": {
+    "file": "11_english_2026_science-general_objective.pdf",
+    "model": "gemini-3.5-flash-lite",
+    "extractedAt": "2026-12-17T22:01:27Z",
+    "answerKeyFound": true
+  },
+  "questions": [
+    {
+      "number": 1,
+      "body": "In the sentence 'The baby cried loudly', the underlined verb is:",
+      "options": [
+        "transitive",
+        "intransitive",
+        "auxiliary",
+        "modal"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "The verb 'cried' does not take a direct object, making it intransitive."
+    },
+    {
+      "number": 2,
+      "body": "In the sentence 'She wrote a letter', the underlined verb is:",
+      "options": [
+        "transitive",
+        "intransitive",
+        "auxiliary",
+        "modal"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "The verb 'wrote' takes a direct object 'a letter', making it transitive."
+    },
+    {
+      "number": 3,
+      "body": "The prefix 'dis' in the word 'disagree' means:",
+      "options": [
+        "again",
+        "not",
+        "before",
+        "under"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "The prefix 'dis-' denotes negation or reversal."
+    },
+    {
+      "number": 4,
+      "body": "This suffix can be added to the word 'kind' to make a noun:",
+      "options": [
+        "ness",
+        "less",
+        "ful",
+        "able"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Adding '-ness' to 'kind' forms the noun 'kindness'."
+    },
+    {
+      "number": 5,
+      "body": "Choose the irregular verb from the following:",
+      "options": [
+        "jump",
+        "talk",
+        "break",
+        "work"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "The past tense of 'break' is 'broke', making it an irregular verb."
+    },
+    {
+      "number": 6,
+      "body": "General Powers thinks Kreton is a:",
+      "options": [
+        "friend",
+        "spy",
+        "magician",
+        "relative"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "General Powers suspects Kreton is a spy."
+    },
+    {
+      "number": 7,
+      "body": "The dialogue 'He has no get-up-and-go', uttered by Spelding is to criticize:",
+      "options": [
+        "Kreton",
+        "Ellen",
+        "John",
+        "Aide"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Spelding criticizes John for lacking drive and ambition."
+    },
+    {
+      "number": 8,
+      "body": "Kreton's spaceship was of this shape:",
+      "options": [
+        "trapezoid",
+        "rhombus",
+        "elliptical",
+        "square"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Kreton's spaceship is described as an elliptical flying object."
+    },
+    {
+      "number": 9,
+      "body": "Kreton appears to be in his:",
+      "options": [
+        "thirties",
+        "forties",
+        "fifties",
+        "sixties"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Kreton's physical appearance is described as being in his forties."
+    },
+    {
+      "number": 10,
+      "body": "'A Visit to a Small Planet', a small planet refer to the:",
+      "options": [
+        "Mars",
+        "Jupiter",
+        "Moon",
+        "Earth"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "The title refers to Earth as the small planet visited by Kreton."
+    },
+    {
+      "number": 11,
+      "body": "'City of Lions' is the title of this modern country:",
+      "options": [
+        "Malaysia",
+        "Indonesia",
+        "Thailand",
+        "Singapore"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "Singapore translates from Sanskrit as the Lion City."
+    },
+    {
+      "number": 12,
+      "body": "According to the author Emerson, envy is:",
+      "options": [
+        "bliss",
+        "suicide",
+        "generosity",
+        "ignorance"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "In his essay, Emerson famously stated that 'envy is ignorance'."
+    },
+    {
+      "number": 13,
+      "body": "Loisel gives Mathilde 400 francs to:",
+      "options": [
+        "go to theatre",
+        "buy jewellery",
+        "help her friend",
+        "buy outfits"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "Loisel gives Mathilde money to buy a party dress."
+    },
+    {
+      "number": 14,
+      "body": "A group of people travelling together is called a:",
+      "options": [
+        "sage",
+        "caravan",
+        "crew",
+        "school"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "A group of travelers journeying together is a caravan."
+    },
+    {
+      "number": 15,
+      "body": "Quaid-e-Azam calls the event of split of India as an unprecedented revolution which was:",
+      "options": [
+        "cyclonic",
+        "hurricane",
+        "huge",
+        "big"
+      ],
+      "correct": "A",
+      "answerSource": "key",
+      "explanation": "Quaid-e-Azam described the partition as a cyclonic revolution."
+    },
+    {
+      "number": 16,
+      "body": "'Good Timber' does not grow with:",
+      "options": [
+        "storms",
+        "rain",
+        "ease",
+        "sun"
+      ],
+      "correct": "C",
+      "answerSource": "key",
+      "explanation": "Strong trees grow through hardship, not ease."
+    },
+    {
+      "number": 17,
+      "body": "The word 'ascetics' in the poem Surr Khahori means:",
+      "options": [
+        "rich people",
+        "holy men",
+        "soldiers",
+        "traders"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Ascetics refer to holy men who practice severe self-discipline."
+    },
+    {
+      "number": 18,
+      "body": "The poem 'Ozymandias' is a / an:",
+      "options": [
+        "song",
+        "sonnet",
+        "epic",
+        "elegy"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "'Ozymandias' by Percy Bysshe Shelley is structured as a 14-line sonnet."
+    },
+    {
+      "number": 19,
+      "body": "The setting of the poem 'Lucy Gray' is in / at a:",
+      "options": [
+        "busy city",
+        "lonesome wild",
+        "garden",
+        "seashore"
+      ],
+      "correct": "B",
+      "answerSource": "key",
+      "explanation": "Lucy Gray is lost in lonesome wild during snowstorm."
+    },
+    {
+      "number": 20,
+      "body": "King John told the Abbot if he failed to answer his questions, he would be:",
+      "options": [
+        "poisoned",
+        "fined",
+        "banished",
+        "beheaded"
+      ],
+      "correct": "D",
+      "answerSource": "key",
+      "explanation": "King John threatened beheading if Abbot failed questions."
+    }
+  ]
+}
