@@ -3,7 +3,7 @@ import { subjectsFor, subjectPath } from '../../seo/catalog.js';
 import './Explore.css';
 
 const resources = [
-  ['Past Papers', '/papers'], ['Books', '/books/class-11'], ['Notes', '/notes'], ['MCQs / Quiz', '/quiz'],
+  ['Past Papers', '/papers'], ['Books', '/books'], ['Notes', '/notes'], ['MCQs / Quiz', '/quiz'],
 ];
 const order = ['botany', 'zoology', 'physics', 'chemistry', 'maths', 'computer-science', 'urdu', 'english', 'islamiyat', 'pakistan-studies'];
 

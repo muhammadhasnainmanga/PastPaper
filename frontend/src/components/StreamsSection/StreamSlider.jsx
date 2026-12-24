@@ -5,8 +5,8 @@ import { useReveal } from '../../hooks/useReveal.js';
 import '../Reveal/Reveal.css';
 const SWIPE_PX = 45;
 
-export default function StreamSlider({ streams, classLevel }) {
-  const [index, setIndex] = useState(0);
+export default function StreamSlider({ streams, classLevel, initialStreamId, onStreamChange }) {
+  const [index, setIndex] = useState(() => Math.max(0, streams.findIndex((stream) => stream.id === initialStreamId)));
   const [revealRef, shown] = useReveal();
   const [wrapIdx, setWrapIdx] = useState(null);
   const wrapTimer = useRef(null); 
@@ -15,6 +15,7 @@ export default function StreamSlider({ streams, classLevel }) {
 
   const goTo = (next) => {
   if (next === index) return;
+  onStreamChange?.(streams[next].id);
   const step = (next - index + total) % total === 1 ? 1 : -1;
   setWrapIdx((index - step + total) % total);   // the card that jumps sides
   clearTimeout(wrapTimer.current);

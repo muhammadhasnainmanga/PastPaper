@@ -10,6 +10,7 @@ import { API_BASE } from '../api/config.js';
 import { SITE } from '../seo/context.js';
 import notesSnapshot from '../data/notesSnapshot.json';
 import { noteSelection, notesPath } from '../seo/resourceRoutes.js';
+import { readSharedFilters, saveSharedFilters } from '../utils/sharedFilters.js';
 import '../components/PaperFinder/PaperFinder.css';
 import '../components/ClassToggle/ClassToggle.css';
 import './Books.css';
@@ -21,6 +22,34 @@ const TYPE_OPTIONS = [
   { value: 'full', label: 'Full Notes' },
   { value: 'chapter', label: 'Chapter-Wise' },
 ];
+const NOTES_KEY = 'pastpaper:notes-last';
+
+function savedObject(key) {
+  try { return JSON.parse(localStorage.getItem(key) || '{}') || {}; }
+  catch { return {}; }
+}
+
+function initialFilters(location, params) {
+  const notes = savedObject(NOTES_KEY);
+  const shared = readSharedFilters();
+
+  const requestedClass = location.state?.classLevel || params.get('class');
+  const classLevel = [requestedClass, shared.classLevel]
+    .map(String).find((value) => CLASS_OPTIONS.some((option) => option.value === value)) || '';
+  const requestedStream = location.state?.stream || params.get('stream');
+  const streamId = [requestedStream, shared.streamId]
+    .find((value) => STREAMS.some((stream) => stream.id === value)) || '';
+  const stream = STREAMS.find((item) => item.id === streamId);
+  const requestedSubject = location.state?.subject || params.get('subject');
+  const savedSubject = notes.subjectContext === `${classLevel}|${streamId}` ||
+    (notes.class === classLevel && notes.stream === streamId) ? notes.subject : '';
+  const candidateSubject = requestedSubject || savedSubject;
+  const subject = stream?.subjects[Number(classLevel)]?.some((name) => slug(name) === candidateSubject)
+    ? candidateSubject : '';
+  const requestedType = location.state?.type || params.get('type');
+  const type = [requestedType, notes.type].find((value) => TYPE_OPTIONS.some((option) => option.value === value)) || '';
+  return { classLevel, streamId, subject, type };
+}
 
 function validSelection(params) {
   const level = params.get('class');
@@ -45,10 +74,11 @@ export default function Notes() {
   const navigate = useNavigate();
   const location = useLocation();
   const [params] = useSearchParams();
-  const [classLevel, setClassLevel] = useState(() => location.state?.classLevel || params.get('class') || '');
-  const [streamId, setStreamId] = useState(() => location.state?.stream || params.get('stream') || '');
-  const [subject, setSubject] = useState(() => location.state?.subject || params.get('subject') || '');
-  const [type, setType] = useState(() => location.state?.type || params.get('type') || '');
+  const [initial] = useState(() => initialFilters(location, params));
+  const [classLevel, setClassLevel] = useState(initial.classLevel);
+  const [streamId, setStreamId] = useState(initial.streamId);
+  const [subject, setSubject] = useState(initial.subject);
+  const [type, setType] = useState(initial.type);
   const [openKey, setOpenKey] = useState(null);
   const ctl = (key) => ({
     open: openKey === key,
@@ -62,6 +92,15 @@ export default function Notes() {
   const selectedSubject = subjectOptions.find((item) => item.value === subject);
   const selectedType = TYPE_OPTIONS.find((item) => item.value === type);
   const ready = Boolean(CLASS_OPTIONS.some((item) => item.value === classLevel) && stream && selectedSubject && selectedType);
+
+  useEffect(() => {
+    saveSharedFilters({ classLevel, streamId });
+  }, [classLevel, streamId]);
+
+  useEffect(() => {
+    try { localStorage.setItem(NOTES_KEY, JSON.stringify({ subjectContext: `${classLevel}|${streamId}`,
+      subject: selectedSubject?.value || '', type })); } catch { /* storage blocked */ }
+  }, [classLevel, streamId, selectedSubject?.value, type]);
 
   const submit = () => {
     if (!ready) return;
@@ -79,9 +118,9 @@ export default function Notes() {
             <p className="finder__sub">Find notes for your class, stream and subject.</p>
             <div className="finder__grid">
               <Select label="Class" placeholder="Select class" options={CLASS_OPTIONS} value={classLevel}
-                onChange={(value) => { setClassLevel(value); setSubject(''); setOpenKey(streamId ? 'subject' : 'stream'); }} {...ctl('class')} />
+                onChange={(value) => { saveSharedFilters({ classLevel: value }); setClassLevel(value); setSubject(''); setOpenKey(streamId ? 'subject' : 'stream'); }} {...ctl('class')} />
               <Select label="Stream" placeholder="Select stream" options={STREAM_OPTIONS} value={streamId}
-                onChange={(value) => { setStreamId(value); setSubject(''); if (classLevel) setOpenKey('subject'); }} align="right" {...ctl('stream')} />
+                onChange={(value) => { saveSharedFilters({ streamId: value }); setStreamId(value); setSubject(''); if (classLevel) setOpenKey('subject'); }} align="right" {...ctl('stream')} />
               <Select label="Subject" placeholder="Select subject" options={subjectOptions} value={selectedSubject?.value || ''}
                 onChange={(value) => { setSubject(value); setOpenKey('type'); }} disabled={!subjectOptions.length}
                 disabledText="Pick class and stream first" {...ctl('subject')} />
@@ -142,7 +181,8 @@ export function NotesResults() {
   const navigate = useNavigate();
   const [params] = useSearchParams();
   const levelFromPath = classLevel?.replace(/^class-/, '');
-  const baseSelection = noteSelection(levelFromPath, subjectSlug, location.state?.stream || params.get('stream'));
+  const baseSelection = noteSelection(levelFromPath, subjectSlug,
+    location.state?.stream || params.get('stream') || readSharedFilters().streamId);
   const selection = baseSelection && { ...baseSelection, type: view === 'full' ? TYPE_OPTIONS[0] : TYPE_OPTIONS[1] };
   const path = selection ? notesPath(selection.level, subjectSlug, selection.type.value) : '/notes';
   useSeo({
@@ -151,6 +191,13 @@ export function NotesResults() {
     path,
     noindex: !selection,
   });
+  useEffect(() => {
+    if (!selection) return;
+    saveSharedFilters({ classLevel: selection.level, streamId: selection.stream.id });
+    try { localStorage.setItem(NOTES_KEY, JSON.stringify({ subjectContext: `${selection.level}|${selection.stream.id}`,
+      subject: subjectSlug, type: selection.type.value })); }
+    catch { /* storage blocked */ }
+  }, [selection?.level, selection?.stream.id, selection?.type.value, subjectSlug]);
   const [notesState, setNotesState] = useState(() => {
     const key = selection ? `${selection.level}/${subjectSlug}/${selection.type.value}` : '';
     return { status: 'ready', items: (notesSnapshot[key] || []).map((note) => ({

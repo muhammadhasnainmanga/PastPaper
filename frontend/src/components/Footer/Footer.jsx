@@ -25,7 +25,7 @@ export default function Footer() {
         <div className="footer__col">
           <h3>Pages</h3>
           <Link to="/papers">Past Papers</Link>
-          <Link to="/books/class-11">Books</Link>
+          <Link to="/books">Books</Link>
           <Link to="/notes">Notes</Link>
           <Link to="/quiz">MCQs / Quiz</Link>
         </div>

@@ -11,6 +11,7 @@ import { fetchPapers } from "../api/papers.js";
 import "./PaperResults.css";
 import Switch from "../components/Switch/Switch.jsx";
 import { useSeo } from "../hooks/useSeo.js";
+import { readSharedFilters, saveSharedFilters } from '../utils/sharedFilters.js';
 import { subjectYears } from '../seo/catalog.js';
 
 const YEAR_OPTIONS = YEARS.map((y) => ({ value: String(y), label: String(y) }));
@@ -106,7 +107,9 @@ export default function PaperResults({ landing }) {
 
   const [params, setParams] = useSearchParams();
   const classLevel = landing ? String(landing.classLevel) : params.get("class");
-  const stream = STREAMS.find((s) => s.id === (location.state?.stream || params.get("stream")) && (!landing || s.subjects[landing.classLevel].some((n) => slug(n) === landing.slug))) || (landing ? STREAMS.find((s) => s.id === landing.stream) : null);
+  const stream = [location.state?.stream || params.get('stream'), readSharedFilters().streamId, landing?.stream]
+    .map((id) => STREAMS.find((s) => s.id === id && (!landing || s.subjects[landing.classLevel].some((n) => slug(n) === landing.slug))))
+    .find(Boolean) || null;
   const valid = Boolean(
     stream && CLASSES.some((c) => String(c.value) === classLevel),
   );
@@ -176,12 +179,12 @@ export default function PaperResults({ landing }) {
   // keep the finder in sync with what the student last viewed
   useEffect(() => {
     if (!ok) return;
+    saveSharedFilters({ classLevel, streamId: stream.id });
     try {
       localStorage.setItem(
         "pastpaper:last",
         JSON.stringify({
-          class: classLevel,
-          stream: stream.id,
+          subjectContext: `${classLevel}|${stream.id}`,
           subject: subject.value,
           years: yearsSel,
         }),

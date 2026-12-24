@@ -1,8 +1,13 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import './Hero.css';
 import Reveal from '../Reveal/Reveal.jsx';
+import { readSharedFilters, saveSharedFilters } from '../../utils/sharedFilters.js';
 
 export default function Hero() {
+  const [selectedClass, setSelectedClass] = useState(() => Number(readSharedFilters().classLevel) || 11);
+  const chooseClass = (value) => { setSelectedClass(value); saveSharedFilters({ classLevel: value }); };
+
   return (
     <section className="hero">
       <div className="container hero__inner">
@@ -17,9 +22,13 @@ export default function Hero() {
           <Reveal className="hero__actions" delay={460}>
             <div className="hero__class-actions">
               <div className="hero__class-entry">
-                <Link to="/papers/class-11" className="btn btn--dark">Class 11 <span aria-hidden="true">→</span></Link>
+                <Link to="/papers/class-11" onClick={() => chooseClass(11)} className={`btn ${selectedClass === 11 ? 'btn--dark' : 'btn--glass'}`}>
+                  Class 11 {selectedClass === 11 && <span aria-hidden="true">→</span>}
+                </Link>
               </div>
-              <Link to="/papers/class-12" className="btn btn--glass">Class 12</Link>
+              <Link to="/papers/class-12" onClick={() => chooseClass(12)} className={`btn ${selectedClass === 12 ? 'btn--dark' : 'btn--glass'}`}>
+                Class 12 {selectedClass === 12 && <span aria-hidden="true">→</span>}
+              </Link>
             </div>
             <a
               className="hero__whatsapp"

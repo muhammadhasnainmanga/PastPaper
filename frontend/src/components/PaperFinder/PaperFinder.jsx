@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import Select from "../Select/Select.jsx";
 import { CLASSES, STREAMS, YEARS, slug } from "../../data/streams.js";
+import { readSharedFilters, saveSharedFilters } from "../../utils/sharedFilters.js";
 import "./PaperFinder.css";
 
 const CLASS_OPTIONS = CLASSES.map((c) => ({
@@ -41,26 +42,28 @@ export default function PaperFinder({ initialClass }) {
   const location = useLocation();
   const [params] = useSearchParams();
   const [saved] = useState(loadSaved);
+  const [shared] = useState(readSharedFilters);
 
   // A link from Home wins. If there is none, use what the student picked last time.
   const [classLevel, setClassLevel] = useState(() => {
     const fromUrl = initialClass ? String(initialClass) : location.state?.classLevel || params.get("class");
     if (CLASS_OPTIONS.some((o) => o.value === fromUrl)) return fromUrl;
-    return CLASS_OPTIONS.some((o) => o.value === saved.class)
-      ? saved.class
+    return CLASS_OPTIONS.some((o) => o.value === shared.classLevel)
+      ? shared.classLevel
       : "";
   });
   const [streamId, setStreamId] = useState(() => {
     const fromUrl = location.state?.stream || params.get("stream");
     if (STREAMS.some((s) => s.id === fromUrl)) return fromUrl;
-    return STREAMS.some((s) => s.id === saved.stream) ? saved.stream : "";
+    return STREAMS.some((s) => s.id === shared.streamId) ? shared.streamId : "";
   });
   const [subject, setSubject] = useState(() => {
     const fromUrl = location.state?.subject ||
       params.get("subject") || (params.get("subjects") || "").split(",")[0];
     if (fromUrl) return fromUrl;
     // a saved subject only makes sense for the same class and stream
-    const sameGroup = saved.class === classLevel && saved.stream === streamId;
+    const sameGroup = (saved.subjectContext === `${classLevel}|${streamId}`) ||
+      (saved.class === classLevel && saved.stream === streamId);
     return sameGroup && typeof saved.subject === "string" ? saved.subject : "";
   });
   const [years, setYears] = useState(() => {
@@ -100,13 +103,16 @@ export default function PaperFinder({ initialClass }) {
   const canView = ready && Boolean(validSubject);
 
   useEffect(() => {
+    saveSharedFilters({ classLevel, streamId });
+  }, [classLevel, streamId]);
+
+  useEffect(() => {
     if (!classLevel && !streamId) return;
     try {
       localStorage.setItem(
         STORAGE_KEY,
         JSON.stringify({
-          class: classLevel,
-          stream: streamId,
+          subjectContext: `${classLevel}|${streamId}`,
           subject: validSubject,
           years,
         }),
@@ -117,11 +123,14 @@ export default function PaperFinder({ initialClass }) {
   }, [classLevel, streamId, validSubject, years]);
 
   const onClass = (v) => {
+    saveSharedFilters({ classLevel: v });
     setClassLevel(v);
     setSubject(""); // the subject list changes with the class
     setOpenKey(streamId ? "subject" : "stream"); // guide the student to the next step
+    if (initialClass) navigate(`/papers/class-${v}`, { state: { stream: streamId, years } });
   };
   const onStream = (v) => {
+    saveSharedFilters({ streamId: v });
     setStreamId(v);
     setSubject("");
     if (classLevel) setOpenKey("subject");

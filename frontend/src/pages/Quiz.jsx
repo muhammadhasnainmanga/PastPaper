@@ -7,6 +7,7 @@ import { fetchSubjects, fetchSets } from '../api/quiz.js';
 import quizSnapshot from '../data/quizSnapshot.json';
 import '../components/PaperFinder/PaperFinder.css';
 import { useSeo } from '../hooks/useSeo.js';
+import { readSharedFilters, saveSharedFilters } from '../utils/sharedFilters.js';
 
 const CLASS_OPTIONS = CLASSES.map((c) => ({ value: String(c.value), label: c.label }));
 const MODE_OPTIONS = [{ value: 'friendly', label: 'Friendly mode' }, { value: 'exam', label: 'Exam mode' }];
@@ -17,12 +18,6 @@ const MODE_HINT = {
 const STORAGE_KEY = 'pastpaper:quiz-last';
 
 const load = () => { try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {}; } catch { return {}; } };
-function fallbackClass() {
-  try {
-    const c = String(JSON.parse(localStorage.getItem('pastpaper:last') || '{}').class);
-    return CLASS_OPTIONS.some((o) => o.value === c) ? c : '';
-  } catch { return ''; }
-}
 const yearsText = (v) => (!v.length ? 'All years' : v.length <= 3 ? v.join(', ') : `${v.length} years`);
 
 export default function Quiz() {
@@ -42,9 +37,12 @@ export default function Quiz() {
 
   const navigate = useNavigate();
   const [saved] = useState(load);
-  const [classLevel, setClassLevel] = useState(() => routeSubject ? routeClass : location.state?.classLevel || (CLASS_OPTIONS.some((o) => o.value === saved.class) ? saved.class : fallbackClass()));
-  const [subject, setSubject] = useState(() => routeSubject ? subjectSlug : typeof saved.subject === 'string' ? saved.subject : '');
-  const [years, setYears] = useState(() => location.state?.years || (Array.isArray(saved.years) ? saved.years : []));
+  const [shared] = useState(readSharedFilters);
+  const [classLevel, setClassLevel] = useState(() => routeSubject ? routeClass : String(location.state?.classLevel || shared.classLevel || ''));
+  const [subject, setSubject] = useState(() => routeSubject ? subjectSlug
+    : (saved.subjectClass === classLevel || saved.class === classLevel) && typeof saved.subject === 'string' ? saved.subject : '');
+  const [years, setYears] = useState(() => location.state?.years ||
+    ((saved.subjectClass === classLevel || saved.class === classLevel) && saved.subject === subject && Array.isArray(saved.years) ? saved.years : []));
   const [mode, setMode] = useState(() => location.state?.mode || (saved.mode === 'exam' ? 'exam' : 'friendly'));
   const [openKey, setOpenKey] = useState(null);
 
@@ -87,7 +85,11 @@ export default function Quiz() {
   }, [setsKey]);
 
   useEffect(() => {
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ class: classLevel, subject, years, mode })); } catch { /* storage blocked */ }
+    saveSharedFilters({ classLevel });
+  }, [classLevel]);
+
+  useEffect(() => {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ subjectClass: classLevel, subject, years, mode })); } catch { /* storage blocked */ }
   }, [classLevel, subject, years, mode]);
 
   const subjectOptions = useMemo(
@@ -108,6 +110,7 @@ export default function Quiz() {
   const subjectName = subjectOptions.find((o) => o.value === subject)?.label;
 
   const onClass = (v) => {
+    saveSharedFilters({ classLevel: v });
     setClassLevel(v);
     setSubject('');
     setYears([]);

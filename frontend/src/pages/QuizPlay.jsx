@@ -13,6 +13,7 @@ import { CLASSES } from "../data/streams.js";
 import "./QuizPlay.css";
 import RichText from "../components/RichText/RichText.jsx";
 import { useSeo } from "../hooks/useSeo.js";
+import { saveSharedFilters } from '../utils/sharedFilters.js';
 
 const SLUG = /^[a-z]+(?:-[a-z]+)*$/;
 const LETTERS = "ABCDEF";
@@ -33,6 +34,7 @@ export default function QuizPlay() {
   const friendly = mode === "friendly";
   const valid =
     CLASSES.some((c) => String(c.value) === classLevel) && SLUG.test(subject);
+  useEffect(() => { if (valid) saveSharedFilters({ classLevel }); }, [valid, classLevel]);
   const years = useMemo(
     () => yearsRaw.split(",").filter((y) => /^\d{4}$/.test(y)),
     [yearsRaw],

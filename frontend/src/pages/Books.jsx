@@ -10,9 +10,8 @@ import { SITE } from '../seo/context.js';
 import booksSnapshot from '../data/booksSnapshot.json';
 import { useSeo } from '../hooks/useSeo.js';
 import { booksPath } from '../seo/resourceRoutes.js';
+import { readSharedFilters, saveSharedFilters } from '../utils/sharedFilters.js';
 import './Books.css';
-
-const CLASS_KEY = 'pastpaper:books-class';
 
 function Skeleton() {
   return Array.from({ length: 6 }, (_, i) => (
@@ -28,7 +27,8 @@ export default function Books() {
   const { classLevel: classSlug } = useParams();
   const location = useLocation();
   const navigate = useNavigate();
-  const classLevel = classSlug === 'class-12' ? 12 : 11;
+  const classLevel = classSlug === 'class-12' ? 12 : classSlug === 'class-11' ? 11
+    : Number(readSharedFilters().classLevel) || 11;
   useSeo({
     title: `Class ${classLevel} Books Sindh Board | STBB Textbooks Free PDF`,
     description: `Browse Class ${classLevel} Sindh Board textbook PDFs by subject. Read or download available STBB books.`,
@@ -41,7 +41,7 @@ export default function Books() {
   const [retry, setRetry] = useState(0);
 
   useEffect(() => {
-    try { localStorage.setItem(CLASS_KEY, String(classLevel)); } catch { /* storage blocked */ }
+    saveSharedFilters({ classLevel });
   }, [classLevel]);
 
   useEffect(() => {
@@ -55,7 +55,7 @@ export default function Books() {
     return () => ctrl.abort();
   }, [classLevel, retry]);
 
-  if (location.search) return <Navigate to={booksPath(classLevel)} replace />;
+  if (!classSlug || location.search) return <Navigate to={booksPath(classLevel)} replace />;
 
   return (
     <section className="container books">
@@ -66,7 +66,7 @@ export default function Books() {
           <Reveal as="span" variant="line" delay={160}>Books</Reveal>
         </h1>
         <Reveal as="p" delay={260} className="bhead__sub">Downloadable Free PDFs</Reveal>
-        <Reveal delay={340}><ClassToggle value={classLevel} onChange={(value) => navigate(booksPath(value))} /></Reveal>
+        <Reveal delay={340}><ClassToggle value={classLevel} onChange={(value) => { saveSharedFilters({ classLevel: value }); navigate(booksPath(value)); }} /></Reveal>
       </header>
 
       {state.status === 'loading' && <div className="bgrid"><Skeleton /></div>}
