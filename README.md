@@ -44,3 +44,5 @@ If the API runs behind a trusted reverse proxy, set `TRUST_PROXY_HOPS` to its ho
 - `src/components/Background`  grid + floating dots (canvas)
 - `src/components/Navbar`, `Hero`, `ClassToggle`, `StreamsSection` (slider + cards), `Footer`
 - `src/pages`  Home (done), PastPapers and Developer (placeholders)
+
+Live Site: https://pastpaper.hasnainmanga.dev
