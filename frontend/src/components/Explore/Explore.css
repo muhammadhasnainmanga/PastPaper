@@ -51,3 +51,21 @@
     gap: 28px;
   }
 }
+
+.explore__intro h2 { line-height: 1.08; text-wrap: balance; }
+.explore__intro p { line-height: 1.6; }
+.explore__grid { margin-top: 36px; }
+.explore__group h3 { line-height: 1.2; margin-bottom: 10px; }
+.explore__links { column-gap: 8px; }
+.explore__links a {
+  min-height: 44px;
+  padding-inline: 8px;
+  transition: color 160ms ease, transform 160ms ease;
+}
+@media (hover: hover) {
+  .explore__links a:hover {
+    color: var(--green-700);
+    text-decoration: none;
+  }
+}
+.explore__links a:active { transform: scale(0.97); }

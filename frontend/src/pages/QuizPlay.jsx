@@ -53,6 +53,7 @@ export default function QuizPlay() {
   const [questions, setQuestions] = useState([]);
   const [round, setRound] = useState(0); // 0 = first attempt, above 0 = retrying missed ones
   const [idx, setIdx] = useState(0);
+  const [direction, setDirection] = useState(1);
   const [answers, setAnswers] = useState({}); // question id -> chosen option index
   const [checked, setChecked] = useState({}); // friendly mode: question id -> true
   const [finished, setFinished] = useState(false);
@@ -142,7 +143,10 @@ export default function QuizPlay() {
     if (!q || isChecked) return;
     setAnswers((a) => ({ ...a, [q.id]: i }));
   };
-  const go = (d) => setIdx((i) => Math.min(Math.max(i + d, 0), total - 1));
+  const go = (d) => {
+    setDirection(d);
+    setIdx((i) => Math.min(Math.max(i + d, 0), total - 1));
+  };
   const finish = () => {
     setDialog(null);
     setFinished(true);
@@ -322,7 +326,7 @@ export default function QuizPlay() {
         {round > 0 ? " · Retrying missed questions" : ""}
       </p>
 
-      <article className="qcard glass" key={q.id}>
+      <article className="qcard glass qcard--question" data-direction={direction < 0 ? 'back' : 'forward'} key={q.id}>
         <QuestionTags q={q} />
         <h1 className="qbody">
           <RichText text={q.body} />
@@ -420,6 +424,7 @@ export default function QuizPlay() {
                 className={`${answers[x.id] !== undefined ? "is-done" : ""}${i === idx ? " is-current" : ""}`}
                 aria-label={`Question ${i + 1}${answers[x.id] !== undefined ? ", answered" : ""}`}
                 onClick={() => {
+                  setDirection(i < idx ? -1 : 1);
                   setIdx(i);
                   setDialog(null);
                 }}

@@ -23,8 +23,12 @@ export default function SmoothScroll() {
 
     const lenis = new Lenis({ duration: 0.4, autoRaf: true, anchors: true });
     lenisRef.current = lenis;
+    const onLock = (event) => event.detail ? lenis.stop() : lenis.start();
+    if (document.body.style.overflow === 'hidden') lenis.stop();
+    window.addEventListener('pastpaper:scroll-lock', onLock);
 
     return () => {
+      window.removeEventListener('pastpaper:scroll-lock', onLock);
       lenis.destroy();
       lenisRef.current = null;
     };

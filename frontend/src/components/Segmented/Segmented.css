@@ -11,3 +11,20 @@
 }
 .seg__btn:hover:not(.is-active) { color: var(--ink); background: var(--green-50); }
 .seg__btn.is-active { color: #fff; background: var(--dark); box-shadow: 0 6px 14px rgba(21, 51, 42, 0.22); }
+.seg { position: relative; isolation: isolate; }
+.seg__btn { min-height: 44px; }
+.seg[data-indicator="true"]::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: var(--selection-x);
+  top: var(--selection-y);
+  width: var(--selection-w);
+  height: var(--selection-h);
+  border-radius: 12px;
+  background: var(--dark);
+  box-shadow: 0 5px 14px rgba(21, 51, 42, 0.18);
+  transition: left 200ms cubic-bezier(0.22, 1, 0.36, 1), width 200ms ease;
+}
+.seg[data-indicator="true"] .seg__btn.is-active { background: transparent; box-shadow: none; }
+.seg__btn:active { transform: scale(0.97); }

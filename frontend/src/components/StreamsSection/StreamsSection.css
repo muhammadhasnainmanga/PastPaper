@@ -1,4 +1,4 @@
-.streams { padding-top: 24px; padding-bottom: 72px; scroll-margin-top: 80px; }
+.streams { padding-top: 24px; padding-bottom: 72px; scroll-margin-top: 104px; }
 
 .streams__panel {
   display: flex; flex-direction: column; align-items: center;
@@ -156,5 +156,15 @@
   from {
     opacity: 0;
     transform: translateX(-50%) scale(0.84);
+  }
+}
+
+.streams__title { line-height: 1.08; text-wrap: balance; }
+.scard__stats { font-variant-numeric: tabular-nums; }
+@media (hover: hover) {
+  .scard { transition: box-shadow 180ms ease, border-color 180ms ease; }
+  .slide.is-active .scard:hover {
+    border-color: rgba(25, 70, 50, 0.16);
+    box-shadow: 0 20px 40px -24px rgba(25, 70, 50, 0.3);
   }
 }

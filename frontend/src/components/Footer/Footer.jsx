@@ -29,11 +29,6 @@ export default function Footer() {
           <Link to="/notes">Notes</Link>
           <Link to="/quiz">MCQs / Quiz</Link>
         </div>
-        <div className="footer__col">
-          <h3>Board</h3>
-          <a href={LINKS.board} target="_blank" rel="noreferrer">Official board website</a>
-          <p>Karachi, Sindh, Pakistan</p>
-        </div>
       </Reveal>
       <p className="footer__note">Made for Sindh Board students. Not affiliated with the board.</p>
     </footer>

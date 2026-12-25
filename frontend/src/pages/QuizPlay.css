@@ -393,3 +393,23 @@
     gap: 12px;
   }
 }
+
+.qcount, .qtag, .qres__num, .qres__pct, .qpal { font-variant-numeric: tabular-nums; }
+.qexit, .qcount--btn { min-height: 44px; }
+.qopt { transition: border-color 160ms ease, background 160ms ease, transform 160ms ease; }
+button.qopt:not(:disabled):active { transform: scale(0.97); }
+.qopt.is-picked { font-weight: 700; border-width: 2px; }
+.qopt.is-right, .qopt.is-wrong { font-weight: 650; }
+.qbar__fill { transition-duration: 220ms; }
+.qcard { animation-duration: 220ms; }
+.qres__num { animation: score-in 220ms ease-out; }
+@keyframes score-in { from { transform: scale(0.97); } }
+.qres__score { animation: score-in 220ms ease-out; }
+
+.qcard--question { animation: question-in 220ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+.qcard--question[data-direction="back"] { --question-x: -10px; }
+@keyframes question-in {
+  from { opacity: 0.75; transform: translateX(var(--question-x, 10px)); filter: blur(2px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+.qimg { height: auto; }

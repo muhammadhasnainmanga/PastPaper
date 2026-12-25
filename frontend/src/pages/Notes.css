@@ -18,3 +18,6 @@
 .ncard__cover-main > span { font-size: 0.73rem; line-height: 1.2; }
 .ncard__cover-bottom { border-top: 1px solid rgba(31, 115, 80, 0.25); padding-top: 7px; font-size: 0.55rem; font-weight: 800; letter-spacing: 0.1em; color: var(--green-700); }
 @media (max-width: 480px) { .ncard__cover { width: 46%; } }
+
+.ncard__image { max-height: 88%; }
+.notes-results__change { min-height: 44px; }

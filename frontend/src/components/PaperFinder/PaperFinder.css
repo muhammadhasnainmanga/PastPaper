@@ -27,3 +27,5 @@
   .finder__grid { grid-template-columns: 1fr; gap: 16px; }
   .finder__action .btn { width: calc(100% - 32px); }
 }
+.finder__title { line-height: 1.08; text-wrap: balance; }
+.finder__sub { line-height: 1.6; }

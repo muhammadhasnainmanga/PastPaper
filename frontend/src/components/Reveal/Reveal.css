@@ -13,3 +13,18 @@
   transition: transform 1s var(--ease) var(--d, 0ms);
 }
 .reveal--line.is-in > .reveal__inner { transform: none; }
+.reveal--up {
+  opacity: 1;
+  transform: none;
+  transition: opacity 380ms var(--ease) min(var(--d, 0ms), 160ms), transform 380ms var(--ease) min(var(--d, 0ms), 160ms);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reveal--up:not(.is-in) { opacity: 0.75; transform: translateY(8px); }
+}
+.reveal--line > .reveal__inner {
+  transform: none;
+  transition: transform 420ms var(--ease) min(var(--d, 0ms), 160ms);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reveal--line:not(.is-in) > .reveal__inner { transform: translateY(8%); }
+}

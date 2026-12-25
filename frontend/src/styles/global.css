@@ -182,3 +182,26 @@ button {
   backdrop-filter: none;
   background: rgba(255, 255, 255, 0.94);
 }
+
+/* Shared interaction and type rhythm */
+:focus-visible {
+  outline: 2px solid var(--green-700);
+  outline-offset: 3px;
+}
+.btn {
+  white-space: nowrap;
+  transition-duration: 180ms;
+}
+.btn:disabled { cursor: not-allowed; }
+.page { animation: none; }
+.glass {
+  -webkit-backdrop-filter: blur(12px) saturate(150%) !important;
+  backdrop-filter: blur(12px) saturate(150%) !important;
+}
+.dialog__backdrop {
+  -webkit-backdrop-filter: blur(3px) !important;
+  backdrop-filter: blur(3px) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .reveal__inner, .reveal--fade { opacity: 1 !important; transform: none !important; }
+}

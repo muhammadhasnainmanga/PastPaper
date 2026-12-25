@@ -72,3 +72,10 @@
 @media (max-width: 480px) {
   .bcard__plate { aspect-ratio: 16 / 11; }
 }
+.bcard { transition: transform 200ms var(--ease), box-shadow 200ms var(--ease); }
+@media (hover: hover) {
+  .bcard:hover { transform: translateY(-3px); }
+}
+.bcard__cover { transition: transform 200ms var(--ease); }
+.bcard__meta { font-variant-numeric: tabular-nums; }
+.bbtn__dl:active, .bbtn__open:active { transform: scale(0.97); }

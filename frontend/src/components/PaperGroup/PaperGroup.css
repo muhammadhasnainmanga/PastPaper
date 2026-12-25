@@ -109,3 +109,12 @@ a.pbtn__open:hover {
   .prow:not(.is-single) .pbtn__dl { width: auto; height: 38px; border-left: 0; border-top: 1px solid var(--line); }
   .pgroup__title { font-size: 1.1rem; }
 }
+.pgroup { animation-duration: 300ms; animation-delay: calc(min(var(--i, 0), 3) * 40ms); }
+.pgroup__toggle { min-height: 44px; }
+.prow, .pbtn { font-variant-numeric: tabular-nums; }
+.pbtn__dl:active, .pgroup__dlall:active { transform: scale(0.97); }
+.pgroup__body { transition-duration: 220ms; }
+.pgroup__inner { transition-duration: 160ms; }
+@media (max-width: 560px) {
+  .prow:not(.is-single) .pbtn__dl { height: 44px; }
+}

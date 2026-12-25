@@ -7,3 +7,5 @@
   transition: opacity 0.3s ease, transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .toast.is-on { opacity: 1; transform: translate(-50%, 0); }
+.toast { transform: translate(-50%, 8px) scale(0.97); filter: blur(2px); transition: opacity 140ms ease, transform 180ms ease, filter 140ms ease; }
+.toast.is-on { transform: translate(-50%, 0) scale(1); filter: none; transition-duration: 200ms; }

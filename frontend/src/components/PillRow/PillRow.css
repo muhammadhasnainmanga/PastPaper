@@ -147,3 +147,16 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.pill { min-height: 44px; animation-duration: 180ms; }
+.pill--add { width: 44px; }
+.pill--all:active, .pill--add:active { transform: scale(0.97); }
+.pill__x { width: 24px; height: 24px; }
+@media (hover: hover) {
+  .pill__x, .pill:hover .pill__x, .pill:focus-within .pill__x {
+    width: 24px;
+    margin: 0 -6px 0 0;
+    opacity: 1;
+    pointer-events: auto;
+  }
+}

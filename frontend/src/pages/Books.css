@@ -39,3 +39,6 @@
   .bgrid { grid-template-columns: 1fr; gap: 16px; }
   .bskel__plate { aspect-ratio: 16 / 11; }
 }
+.bhead__title { line-height: 1.08; }
+.bgrid { transition-duration: 180ms; }
+.bskel { gap: 14px; }

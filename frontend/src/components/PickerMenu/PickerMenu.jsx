@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { useMedia } from '../../hooks/useMedia.js';
+import { useScrollLock } from '../../hooks/useScrollLock.js';
 import '../Select/Select.css';
 import './PickerMenu.css';
 
@@ -19,6 +20,7 @@ export default function PickerMenu({ title, options, value, onChange, allLabel, 
   const rootRef = useRef(null);
   const menuRef = useRef(null);
   const isSheet = useMedia('(max-width: 640px)');
+  useScrollLock(open && isSheet);
 
   useEffect(() => {
     if (!open) return undefined;
@@ -26,7 +28,12 @@ export default function PickerMenu({ title, options, value, onChange, allLabel, 
       if (rootRef.current?.contains(e.target) || menuRef.current?.contains(e.target)) return;
       setOpen(false);
     };
-    const onKey = (e) => { if (e.key === 'Escape') setOpen(false); };
+    const onKey = (e) => {
+      if (e.key === 'Escape') {
+        setOpen(false);
+        rootRef.current?.querySelector('button')?.focus();
+      }
+    };
     document.addEventListener('pointerdown', onDown);
     document.addEventListener('keydown', onKey);
     return () => {
@@ -34,13 +41,6 @@ export default function PickerMenu({ title, options, value, onChange, allLabel, 
       document.removeEventListener('keydown', onKey);
     };
   }, [open]);
-
-  useEffect(() => {
-    if (!open || !isSheet) return undefined;
-    const prev = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
-    return () => { document.body.style.overflow = prev; };
-  }, [open, isSheet]);
 
   const pick = (v) => {
     const picked = value.includes(v) ? value.filter((x) => x !== v) : [...value, v];
@@ -59,7 +59,7 @@ export default function PickerMenu({ title, options, value, onChange, allLabel, 
           <div className="select__sheet-title">{title}</div>
         </>
       )}
-      <div className="select__list">
+      <div className="select__list" data-lenis-prevent>
         <button type="button" role="option" aria-selected={!value.length}
           className={`select__opt${!value.length ? ' is-on' : ''}`} onClick={() => onChange([])}>
           <span className="select__mark is-box">{!value.length && <Check />}</span>

@@ -212,3 +212,7 @@
       background: rgba(255, 255, 255, 0.7); border: 1px solid var(--line);
     }
   }
+
+.rhead__title { line-height: 1.08; text-wrap: balance; }
+.rgroups { min-height: 190px; transition-duration: 180ms; }
+.rhead__change, .rcontrols__toggle { min-height: 44px; }

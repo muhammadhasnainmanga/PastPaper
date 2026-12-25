@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { useScrollLock } from '../../hooks/useScrollLock.js';
 import './Select.css';
 
 const sameSet = (a, b) => a.length === b.length && a.every((x) => b.includes(x));
@@ -38,6 +39,7 @@ export default function Select({
   const rootRef = useRef(null);
   const menuRef = useRef(null);   // only used for the portal'd sheet
   const isSheet = useIsSheet();
+  useScrollLock(open && isSheet);
 
   // close on outside click or Escape
   useEffect(() => {
@@ -47,7 +49,12 @@ export default function Select({
       if (rootRef.current?.contains(t) || menuRef.current?.contains(t)) return;
       onToggle(false);
     };
-    const onKey = (e) => { if (e.key === 'Escape') onToggle(false); };
+    const onKey = (e) => {
+      if (e.key === 'Escape') {
+        onToggle(false);
+        rootRef.current?.querySelector('.select__trigger')?.focus();
+      }
+    };
     document.addEventListener('pointerdown', onDown);
     document.addEventListener('keydown', onKey);
     return () => {
@@ -55,14 +62,6 @@ export default function Select({
       document.removeEventListener('keydown', onKey);
     };
   }, [open, onToggle]);
-
-  // stop the page behind the sheet from scrolling
-  useEffect(() => {
-    if (!open || !isSheet) return undefined;
-    const prev = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
-    return () => { document.body.style.overflow = prev; };
-  }, [open, isSheet]);
 
   const labelOf = (v) => options.find((o) => o.value === v)?.label;
   const isOn = (v) => (multiple ? value.includes(v) : value === v);
@@ -98,7 +97,7 @@ export default function Select({
         </>
       )}
 
-      <div className="select__list">
+      <div className="select__list" data-lenis-prevent>
         {multiple && allLabel && (
           <button type="button" role="option" aria-selected={!value.length}
             className={`select__opt${!value.length ? ' is-on' : ''}`} onClick={() => onChange([])}>

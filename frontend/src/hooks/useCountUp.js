@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 
 // counts from 0 to `target` once `start` becomes true
-export function useCountUp(target, start, duration = 1600) {
+export function useCountUp(target, start, duration = 450) {
   const [value, setValue] = useState(0);
 
   useEffect(() => {

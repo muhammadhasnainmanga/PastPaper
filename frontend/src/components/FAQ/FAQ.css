@@ -88,3 +88,15 @@
     padding: 0 20px 22px;
   }
 }
+
+.faq h2 { line-height: 1.08; text-wrap: balance; }
+.faq__item { transition: border-color 180ms ease, box-shadow 180ms ease; }
+.faq__panel, .faq__item.is-open .faq__panel {
+  transition-duration: 220ms, 160ms, 0s;
+}
+.faq__chevron { transition-duration: 220ms; }
+.faq__question:focus-visible { outline-offset: -4px; }
+@supports (interpolate-size: allow-keywords) {
+  .faq__panel { display: block; height: 0; interpolate-size: allow-keywords; transition: height 220ms ease, opacity 160ms ease, visibility 0s linear 220ms; }
+  .faq__item.is-open .faq__panel { height: auto; transition: height 220ms ease, opacity 160ms ease, visibility 0s; }
+}
