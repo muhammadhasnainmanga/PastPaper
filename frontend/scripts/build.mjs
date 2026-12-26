@@ -56,6 +56,5 @@ for (const [path, title, description] of [
   await mkdir(dirname(file), { recursive: true });
   await writeFile(file, page({ html: '', seo: { path, title, description, noindex: true } }));
 }
-const lastmod = new Date().toISOString().slice(0, 10);
-await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${routes.map((path) => `  <url><loc>${SITE}${path}</loc><lastmod>${lastmod}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${routes.map((path) => `  <url><loc>${SITE}${path}</loc></url>`).join('\n')}\n</urlset>\n`);
 console.log(`Prerendered ${routes.length} indexable pages, utility routes and a 404 page.`);
