@@ -1,0 +1,126 @@
+.whatsapp-guide {
+  position: fixed;
+  right: max(20px, env(safe-area-inset-right, 0px));
+  bottom: max(20px, env(safe-area-inset-bottom, 0px));
+  z-index: 80;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.whatsapp-guide__prompt {
+  position: relative;
+  min-width: 198px;
+  padding: 10px 36px 10px 13px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 12px 30px rgba(25, 70, 50, 0.12);
+  color: var(--ink);
+  font-size: 0.84rem;
+  line-height: 1.4;
+  animation: guide-appear 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.whatsapp-guide__prompt p {
+  font-weight: 650;
+}
+
+.whatsapp-guide__prompt a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  color: var(--green-700);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.whatsapp-guide__close {
+  position: absolute;
+  top: 7px;
+  right: 8px;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  color: var(--ink-soft);
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.whatsapp-guide__close:hover {
+  color: var(--ink);
+  background: var(--green-50);
+}
+
+.whatsapp-guide__button {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  color: #fff;
+  background: #20b66b;
+  box-shadow: 0 12px 26px rgba(25, 70, 50, 0.24);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+  animation: whatsapp-gentle-float 4.2s ease-in-out infinite;
+}
+
+.whatsapp-guide__button svg {
+  width: 29px;
+  height: 29px;
+  fill: currentColor;
+}
+
+.whatsapp-guide__button:hover {
+  animation-play-state: paused;
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px rgba(25, 70, 50, 0.28);
+}
+
+.whatsapp-guide__button:active,
+.whatsapp-guide__close:active {
+  transform: scale(0.97);
+}
+
+@keyframes whatsapp-gentle-float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -2px; }
+}
+
+@keyframes guide-appear {
+  from { opacity: 0; transform: translateY(5px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (max-width: 480px) {
+  .whatsapp-guide {
+    right: max(12px, env(safe-area-inset-right, 0px));
+    bottom: max(12px, env(safe-area-inset-bottom, 0px));
+    gap: 6px;
+  }
+
+  .whatsapp-guide__prompt {
+    min-width: 176px;
+    padding: 8px 32px 8px 11px;
+    font-size: 0.76rem;
+  }
+
+  .whatsapp-guide__button {
+    width: 46px;
+    height: 46px;
+  }
+
+  .whatsapp-guide__button svg {
+    width: 25px;
+    height: 25px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-guide__prompt { animation: none; }
+  .whatsapp-guide__button { animation: none; transition: none; }
+}
