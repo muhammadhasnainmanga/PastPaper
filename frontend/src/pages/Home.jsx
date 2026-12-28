@@ -5,6 +5,7 @@ import { useSeo } from '../hooks/useSeo.js';
 import { warmUpApi } from '../api/config.js';
 import { SITE } from '../seo/context.js';
 import Explore from '../components/Explore/Explore.jsx';
+import WhatsAppGuide from '../components/WhatsAppGuide/WhatsAppGuide.jsx';
 
 export default function Home() {
   useEffect(() => { void warmUpApi(); }, []);
@@ -21,6 +22,7 @@ export default function Home() {
       <Hero />
       <StreamsSection />
       <Explore />
+      <WhatsAppGuide />
     </>
   );
 }
