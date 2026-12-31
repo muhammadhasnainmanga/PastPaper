@@ -16,8 +16,7 @@ const trackerEndpoint = import.meta.env.VITE_TRACKER_ENDPOINT ||
 export function trackLocal(event) {
   if (!trackerEndpoint) return;
   const body = JSON.stringify(event);
-  if (navigator.sendBeacon?.(trackerEndpoint, new Blob([body], { type: 'text/plain' }))) return;
-  fetch(trackerEndpoint, { method: 'POST', body, headers: { 'Content-Type': 'text/plain' }, keepalive: true }).catch(() => {});
+  fetch(trackerEndpoint, { method: 'POST', mode: 'cors', body, headers: { 'Content-Type': 'text/plain' }, keepalive: true }).catch(() => {});
 }
 
 export function installLocalLinkTracking() {
