@@ -1,13 +1,14 @@
 import { STREAMS, slug } from '../data/streams.js';
 import { toast } from '../components/Toast/Toast.jsx';
 import { API_BASE } from './config.js';
+import { trackedApiFetch } from '../utils/analytics.js';
 
 // false = fake books made here, true = real calls to your Node.js server
 export const BOOKS_SERVER_READY = true;
 
 export async function fetchBooks({ classLevel, signal }) {
   if (BOOKS_SERVER_READY) {
-    const res = await fetch(`${API_BASE}/books?class=${classLevel}`, { signal });
+    const res = await trackedApiFetch(`${API_BASE}/books?class=${classLevel}`, { signal }, 'book', 'catalog');
     if (!res.ok) throw new Error(`Books request failed (${res.status})`);
     const data = await res.json();
     return {

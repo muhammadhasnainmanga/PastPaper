@@ -1,11 +1,12 @@
 import { STREAMS, YEARS, slug } from '../data/streams.js';
 import { API_BASE } from './config.js';
+import { trackedApiFetch } from '../utils/analytics.js';
 
 // false = fake quiz data made here, true = real calls to your Node.js server
 export const QUIZ_SERVER_READY = true;
 
 async function get(path, signal) {
-  const res = await fetch(`${API_BASE}${path}`, { signal });
+  const res = await trackedApiFetch(`${API_BASE}${path}`, { signal }, 'quiz', 'content');
   if (!res.ok) throw new Error(`Quiz request failed (${res.status})`);
   return res.json();
 }

@@ -1,6 +1,7 @@
 import { STREAMS, YEARS, slug } from '../data/streams.js';
 import { toast } from '../components/Toast/Toast.jsx';
 import { API_BASE } from './config.js';
+import { trackedApiFetch } from '../utils/analytics.js';
 
 // ───────────────────────── SERVER SWITCH ─────────────────────────
 // false = fake data generated here so you can build the UI.
@@ -13,7 +14,7 @@ export async function fetchPapers({ classLevel, streamId, subjects, years, signa
     if (subjects.length) qs.set('subjects', subjects.join(','));
     if (years.length) qs.set('years', years.join(','));
     if (original) qs.set('original', '1');
-    const res = await fetch(`${API_BASE}/papers?${qs}`, { signal });
+    const res = await trackedApiFetch(`${API_BASE}/papers?${qs}`, { signal }, 'paper', 'catalog');
     if (!res.ok) throw new Error(`Papers request failed (${res.status})`);
     return res.json();
   }

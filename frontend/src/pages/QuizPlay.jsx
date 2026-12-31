@@ -14,6 +14,7 @@ import "./QuizPlay.css";
 import RichText from "../components/RichText/RichText.jsx";
 import { useSeo } from "../hooks/useSeo.js";
 import { saveSharedFilters } from '../utils/sharedFilters.js';
+import { trackLocal } from '../utils/analytics.js';
 
 const SLUG = /^[a-z]+(?:-[a-z]+)*$/;
 const LETTERS = "ABCDEF";
@@ -150,6 +151,7 @@ export default function QuizPlay() {
   const finish = () => {
     setDialog(null);
     setFinished(true);
+    trackLocal({ type: 'quiz_complete', resourceId: mode });
     try {
       localStorage.removeItem(storageKey);
     } catch {
