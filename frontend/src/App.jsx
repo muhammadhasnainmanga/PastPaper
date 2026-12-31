@@ -1,4 +1,6 @@
+import { useEffect, useRef } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
+import { installLocalLinkTracking, trackLocal } from './utils/analytics.js';
 import SmoothScroll from './components/SmoothScroll.jsx';
 import Background from './components/Background/Background.jsx';
 import Navbar from './components/Navbar/Navbar.jsx';
@@ -16,6 +18,13 @@ import { ClassPapers, SubjectPapers, NotFound } from './pages/StudyPages.jsx';
 
 export default function App() {
   const location = useLocation();
+  const previousSection = useRef(null);
+  useEffect(() => installLocalLinkTracking(), []);
+  useEffect(() => {
+    const section = location.pathname === '/' ? 'Home' : ({ papers: 'Papers', books: 'Books', notes: 'Notes', quiz: 'Quiz', developer: 'Developer' })[location.pathname.split('/')[1]];
+    if (section && section !== previousSection.current) trackLocal({ type: 'page_view', page: section });
+    previousSection.current = section;
+  }, [location.pathname]);
   return (
     <>
       <Background />

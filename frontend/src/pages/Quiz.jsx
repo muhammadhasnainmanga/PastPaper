@@ -8,6 +8,7 @@ import quizSnapshot from '../data/quizSnapshot.json';
 import '../components/PaperFinder/PaperFinder.css';
 import { useSeo } from '../hooks/useSeo.js';
 import { readSharedFilters, saveSharedFilters } from '../utils/sharedFilters.js';
+import { trackLocal } from '../utils/analytics.js';
 
 const CLASS_OPTIONS = CLASSES.map((c) => ({ value: String(c.value), label: c.label }));
 const MODE_OPTIONS = [{ value: 'friendly', label: 'Friendly mode' }, { value: 'exam', label: 'Exam mode' }];
@@ -127,6 +128,7 @@ export default function Quiz() {
     if (!ready) return;
     const qs = new URLSearchParams({ class: classLevel, subject, mode });
     if (years.length) qs.set('years', years.join(','));
+    trackLocal({ type: 'quiz_start' });
     navigate(`/quiz/play?${qs.toString()}`);
   };
 
